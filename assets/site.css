@@ -64,3 +64,4 @@ svg.pixel-item image{image-rendering:pixelated}
    atlas tiles in the letterbox when the larger model preview uses a wider card. */
 .item-render svg.pixel-item{width:min(100%,240px);height:auto;aspect-ratio:1 / 1;max-width:100%;max-height:none;justify-self:center}
 @media(max-width:760px){.item-render svg.pixel-item{width:min(100%,150px)}}
+/* Keep the square atlas viewport for isolated item previews. */
