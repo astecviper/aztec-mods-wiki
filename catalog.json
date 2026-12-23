@@ -1,0 +1,874 @@
+[
+  {
+    "slug": "core",
+    "name": "Core",
+    "category": "Foundation",
+    "status": "upcoming",
+    "symbol": "core",
+    "color": "#9ad6bb",
+    "cf": "aztecvipers-aztec-core",
+    "art": "https://media.forgecdn.net/attachments/description/1896303/description_831225b1-70bc-442a-93df-ee5658a2fd6d.gif",
+    "summary": "A shared foundation for Aztec's menus, machine upgrades, compatibility and save migrations.",
+    "overview": "Aztec's Core brings the portfolio together. Instead of duplicating common upgrade and menu logic across individual mods, compatible releases share a foundation. Core also provides extension points for the botanical collection.",
+    "start": [
+      "Install the Core file matching the Minecraft version and mod loader of the Aztec mods you plan to use.",
+      "For an existing world, make a backup and update all installed Aztec mods together. Do not mix unrelated old standalone and new Core-required files.",
+      "Check the individual files on CurseForge before updating: the new Core-required portfolio is not the same as the earlier standalone releases."
+    ],
+    "sections": [
+      {
+        "id": "shared-upgrades",
+        "title": "Shared Machine Upgrades",
+        "paragraph": "Core supplies common upgrade items. Machines accept the upgrades relevant to their features; for example, speed upgrades can be shared across supported machine families. New speed and fuel-efficiency progressions reach Tier V where applicable.",
+        "bullets": [
+          "Items tied only to absent consumer mods are hidden from the creative catalog in the new releases; existing saved items are not deliberately deleted.",
+          "Different machines keep their own processing behavior and applicable upgrade types."
+        ]
+      },
+      {
+        "id": "welcome",
+        "title": "Welcome And Update Notices",
+        "paragraph": "The planned Core menu introduces the installed portfolio and its other projects in a Minecraft-style layout. Welcome and update notices are designed to be optional rather than interrupt gameplay.",
+        "bullets": [
+          "Dismissible welcome display.",
+          "Version-aware update notices are a framework feature; a remote release list must be available before remote checking can operate."
+        ]
+      },
+      {
+        "id": "botanical-api",
+        "title": "Botanical Extension API",
+        "paragraph": "Compatible plant and painting extensions register actual leaf or flower artwork rather than blindly reusing a model as a flat picture. Wild World's Monstera artwork retains its existing appearance.",
+        "bullets": [
+          "Use author-supplied artwork with a relevant display model.",
+          "The proper versions of the consumer mods must be installed; check the developer documentation when the API releases."
+        ]
+      },
+      {
+        "id": "world-migration",
+        "title": "Save Migration",
+        "paragraph": "The upcoming portfolio standardizes its identifiers with the aztecs_ namespace family. Core provides explicit mappings for older identifiers rather than guessing at renamed content.",
+        "bullets": [
+          "Back up your world and update all installed Aztec mods as one matching set.",
+          "A missing provider can prevent safe world loading. Restore the matching mods rather than forcing a load.",
+          "Keep the previous world backup and matching mod versions until you verify the update."
+        ]
+      }
+    ],
+    "related": [
+      "sorting-system",
+      "upgraded-furnaces",
+      "void-miner"
+    ]
+  },
+  {
+    "slug": "sorting-system",
+    "name": "Sorting System",
+    "category": "Automation",
+    "status": "standalone",
+    "symbol": "sorting",
+    "color": "#eabb76",
+    "cf": "aztecvipers-sorting-system",
+    "summary": "Connect the storage you already have and route incoming items to configured containers.",
+    "overview": "Connect physical chests and other supported containers using Sorting Conduits and Extraction Conduits. The Sorting Barrel acts as the network's controller and temporarily holds items while they are distributed.",
+    "start": [
+      "Place a Sorting Barrel.",
+      "Connect destination storage using Sorting Conduits, then configure its item filters and priority through container settings.",
+      "Add an Extraction Conduit to a source inventory, or put items directly into the Sorting Barrel.",
+      "Review the connected storage list and configure overflow for items without a matching destination."
+    ],
+    "sections": [
+      {
+        "id": "tiers",
+        "title": "Sorting Barrel Tiers",
+        "paragraph": "Four tiers increase the available buffer slots and default connection limits.",
+        "table": {
+          "head": [
+            "Tier",
+            "Buffer Slots",
+            "Default Connections / Direction"
+          ],
+          "rows": [
+            [
+              "Regular",
+              "27",
+              "32"
+            ],
+            [
+              "Iron",
+              "54",
+              "64"
+            ],
+            [
+              "Gold",
+              "84",
+              "96"
+            ],
+            [
+              "Diamond",
+              "108",
+              "128"
+            ]
+          ]
+        },
+        "bullets": [
+          "Gold and Diamond use wider, single-grid inventories in current updated builds. Connection limits can be configured."
+        ]
+      },
+      {
+        "id": "routing",
+        "title": "Conduits And Routing",
+        "paragraph": "Sorting Conduits deliver items to destinations. Extraction Conduits move items from a source inventory into the system. Destination filters determine what can go where, while priority chooses between multiple matching destinations.",
+        "bullets": [
+          "Set overflow storage for unmatched items.",
+          "Use copy/paste on filter settings to replicate configurations.",
+          "The connected storage list lets you locate and configure the relevant container."
+        ]
+      },
+      {
+        "id": "container-sorting",
+        "title": "Organize Containers",
+        "paragraph": "Container sorting can group items by name, quantity, mod or category/type, and can follow the barrel's default. Category behavior is designed to recognize existing item families and compatible modded items.",
+        "bullets": [
+          "Automatic sorting can run when a configured container is closed.",
+          "Manual mode lets you initiate sorting deliberately from the Sorting Barrel.",
+          "Moving or swapping containers should preserve contents and settings; capacity checks protect against overfilling."
+        ]
+      },
+      {
+        "id": "mod-compatibility",
+        "title": "Modded Storage Compatibility",
+        "paragraph": "Recent builds include support for Sophisticated Storage, including double chests and tiered containers where supported. The correct storage inventory must be recognized as one container before configuring it.",
+        "bullets": [
+          "If a container is upgraded, check that the network still recognizes the correct position and combined storage.",
+          "The upcoming Core-dependent release uses shared machine upgrades. Existing published versions may differ."
+        ]
+      }
+    ],
+    "related": [
+      "upgraded-furnaces",
+      "void-miner",
+      "xp-storage"
+    ],
+    "art": "assets/cards/sorting-system.gif",
+    "still": "assets/cards/sorting-system-still.png"
+  },
+  {
+    "slug": "xp-storage",
+    "name": "XP Storage",
+    "category": "Automation",
+    "status": "standalone",
+    "symbol": "xp",
+    "color": "#b6e875",
+    "cf": "aztecvipers-xp-storage",
+    "summary": "Store experience in obelisks, share it through Nexus networks and draw on it while enchanting.",
+    "overview": "XP Storage provides obelisks for collecting and withdrawing experience. Nexus Obelisks add networked shared storage, with public or password-protected private networks.",
+    "start": [
+      "Place an XP Obelisk and use its menu to deposit or withdraw experience.",
+      "To share storage, create or join a Nexus network in the Nexus Obelisk menu.",
+      "Choose the appropriate public or private option. Private network connections require the correct password."
+    ],
+    "sections": [
+      {
+        "id": "nexus",
+        "title": "Nexus Networks",
+        "paragraph": "A Nexus network makes its stored experience accessible through compatible links. Use the network list to select a network; when a private network is selected, enter its password.",
+        "bullets": [
+          "Choose public or private when creating a network.",
+          "Configured network and ownership limits depend on the server's settings.",
+          "New connections from a compatible machine to a private network require authorization."
+        ]
+      },
+      {
+        "id": "enchanting",
+        "title": "Enchanting With A Nexus",
+        "paragraph": "A nearby Nexus Obelisk can supply enchanting power when the player's enchanting link is enabled. Compatible builds charge for the selected enchantment and return unused borrowed experience to the network.",
+        "bullets": [
+          "Keep the Nexus within its supported link range of the enchanting table.",
+          "Enable the enchanting link in the relevant interface.",
+          "The combined level display and enchanting-power indicator help distinguish available XP from the level required for the enchantment."
+        ]
+      },
+      {
+        "id": "integration",
+        "title": "Compatible Machines",
+        "paragraph": "Compatible Upgraded Furnaces and Mobworks' Mob Reaper can optionally deposit XP to a Nexus network. Select the existing network through each machine's network controls."
+      }
+    ],
+    "related": [
+      "upgraded-furnaces",
+      "mobworks",
+      "core"
+    ],
+    "art": "assets/cards/xp-storage.gif",
+    "still": "assets/cards/xp-storage-still.png"
+  },
+  {
+    "slug": "upgraded-furnaces",
+    "name": "Upgraded Furnaces",
+    "category": "Automation",
+    "status": "standalone",
+    "symbol": "furnace",
+    "color": "#e1a16d",
+    "cf": "aztecvipers-upgraded-furnaces",
+    "summary": "Six familiar furnace tiers with more smelting slots, speed upgrades and recoverable XP.",
+    "overview": "Move from a vanilla furnace to copper, iron, gold, emerald, diamond and netherite tiers. Each tier adds an input slot and an output slot while boosting the machine's capacity.",
+    "start": [
+      "Craft the tier you can afford, beginning with Copper.",
+      "Put items to smelt in the input slots and suitable fuel in the fuel slot.",
+      "Collect the resulting items and select the XP withdrawal control when you want the stored experience.",
+      "If you have a compatible Nexus Obelisk, use Network to link the furnace instead."
+    ],
+    "sections": [
+      {
+        "id": "tiers",
+        "title": "Furnace Tiers",
+        "paragraph": "Furnaces retain the vanilla-style arrow and fire display. Their tier is reflected by the materials and colored corners.",
+        "table": {
+          "head": [
+            "Tier",
+            "Input Slots",
+            "Output Slots"
+          ],
+          "rows": [
+            [
+              "Copper",
+              "2",
+              "2"
+            ],
+            [
+              "Iron",
+              "3",
+              "3"
+            ],
+            [
+              "Gold",
+              "4",
+              "4"
+            ],
+            [
+              "Emerald",
+              "5",
+              "5"
+            ],
+            [
+              "Diamond",
+              "6",
+              "6"
+            ],
+            [
+              "Netherite",
+              "7",
+              "7"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "upgrades",
+        "title": "Upgrades And Efficiency",
+        "paragraph": "The original versions use dedicated speed and fuel-efficiency upgrades; later Core-dependent releases share equivalent upgrade items across compatible machines.",
+        "bullets": [
+          "Speed upgrades reduce processing time.",
+          "Fuel-efficiency upgrades extend the usefulness of fuel.",
+          "The new Core-dependent release extends the applicable upgrade families to Tier V. Older standalone files may have fewer tiers."
+        ]
+      },
+      {
+        "id": "xp",
+        "title": "Recover Experience",
+        "paragraph": "The furnace stores XP from smelting. Take it manually, or connect a compatible Nexus network for automatic deposit. Linking to a private network requires its password in supported versions."
+      }
+    ],
+    "related": [
+      "xp-storage",
+      "sorting-system",
+      "core"
+    ],
+    "art": "assets/cards/upgraded-furnaces.gif",
+    "still": "assets/cards/upgraded-furnaces-still.png"
+  },
+  {
+    "slug": "void-miner",
+    "name": "Void Miner",
+    "category": "Automation",
+    "status": "upcoming",
+    "symbol": "void",
+    "color": "#d4abf5",
+    "cf": "aztecs-void-miner",
+    "art": "https://media.forgecdn.net/attachments/description/1896303/description_916b7364-43ec-4a5b-b974-b8349926f184.gif",
+    "summary": "Fuel a compact portal-powered miner to discover stone, ores, gems and mineral formations.",
+    "overview": "Void Miner is a planned mid-to-late-game machine. It simulates mining a resource-bearing dimension and deposits its output into the inventory below. With a compatible Nether upgrade, it can switch to Nether resources.",
+    "start": [
+      "Craft a Void Miner Core, then craft the Void Miner itself.",
+      "Place the miner directly above a suitable receiving container. The machine requires an output destination.",
+      "Put suitable furnace fuel into its ten fuel slots.",
+      "Install upgrades for speed, efficiency, fortune or luck as your progression allows."
+    ],
+    "sections": [
+      {
+        "id": "crafting",
+        "title": "Crafting The Miner",
+        "paragraph": "The planned recipes deliberately require exploration and harder-to-obtain ingredients. The first recipe uses a Blast Furnace, diamonds and Echo Shards; the second uses Obsidian, Deepslate, Amethyst Shards and the Void Miner Core.",
+        "recipes": [
+          {
+            "title": "Void Miner Core",
+            "cells": [
+              "D",
+              "E",
+              "D",
+              "",
+              "B",
+              "",
+              "D",
+              "E",
+              "D"
+            ],
+            "legend": [
+              [
+                "D",
+                "Diamond"
+              ],
+              [
+                "E",
+                "Echo Shard"
+              ],
+              [
+                "B",
+                "Blast Furnace"
+              ]
+            ]
+          },
+          {
+            "title": "Void Miner",
+            "cells": [
+              "O",
+              "D",
+              "O",
+              "A",
+              "C",
+              "A",
+              "O",
+              "D",
+              "O"
+            ],
+            "legend": [
+              [
+                "O",
+                "Obsidian"
+              ],
+              [
+                "D",
+                "Deepslate"
+              ],
+              [
+                "A",
+                "Amethyst Shard"
+              ],
+              [
+                "C",
+                "Void Miner Core"
+              ]
+            ]
+          }
+        ],
+        "bullets": [
+          "Recipes describe the upcoming qualified release. Verify the recipe in your installed game or recipe viewer when published."
+        ]
+      },
+      {
+        "id": "upgrades",
+        "title": "Upgrade Families",
+        "table": {
+          "head": [
+            "Upgrade",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Speed",
+              "Faster resource-processing cycles"
+            ],
+            [
+              "Fuel Efficiency",
+              "More work per unit of fuel"
+            ],
+            [
+              "Fortune",
+              "Potentially greater yield from applicable finds"
+            ],
+            [
+              "Luck",
+              "Greater chance of valuable discoveries"
+            ],
+            [
+              "Nether",
+              "Switch the resource dimension"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "resources",
+        "title": "Resource Formations",
+        "paragraph": "The planned miner can discover related resources together, such as an amethyst geode with calcite rather than only isolated gems. Resource selection is designed to include compatible modded ores and gems. Fortune affects applicable quantity; Luck influences rarity rather than guaranteeing a rare find."
+      },
+      {
+        "id": "storage",
+        "title": "Storage And Output",
+        "paragraph": "Connect a valid receiving inventory directly below. An absent or full receiver can prevent useful processing. Check output room before leaving a miner running."
+      }
+    ],
+    "related": [
+      "core",
+      "sorting-system",
+      "upgraded-furnaces"
+    ]
+  },
+  {
+    "slug": "mobworks",
+    "name": "Mobworks",
+    "category": "Automation",
+    "status": "standalone",
+    "symbol": "mobworks",
+    "color": "#8ebac7",
+    "cf": "aztecvipers-mobworks",
+    "summary": "Design practical mob farms with a Lure, Reaper, slippery surfaces and pass-through blocks.",
+    "overview": "Mobworks adds a configurable suite for mob farms. The Mob Lure attracts mobs, the Mob Reaper applies sword-based attacks, the Slick Workbench produces slippery blocks, and Phantom Blocks help shape mob paths.",
+    "start": [
+      "Place a Mob Lure near the area you want to manage.",
+      "Open its filter and work-area controls. Select the mobs and area you want it to affect.",
+      "Place a Mob Reaper where your farm collects mobs; install a suitable sword and configure its own filter and work area.",
+      "Provide storage or collection for drops, and withdraw or network the accumulated XP."
+    ],
+    "sections": [
+      {
+        "id": "lure",
+        "title": "Mob Lure",
+        "paragraph": "The lure can attract selected nearby mobs. Its optional increased-spawning behavior is separate from its attraction filter.",
+        "bullets": [
+          "Open Work Area and disable Increase Spawning if you only want attraction, then apply the setting.",
+          "Use the supported range and quantity upgrades to extend the machine's behavior."
+        ]
+      },
+      {
+        "id": "reaper",
+        "title": "Mob Reaper",
+        "paragraph": "The reaper uses a sword in its weapon slot and applies attacks to permitted mobs. Its searchable filter includes compatible modded entities; entities without registered eggs use display-only fallback icons.",
+        "bullets": [
+          "Range upgrades extend the attack area; set the work area within the applicable range.",
+          "Compatible sword enchantments, including Mending, can participate in the reaper's operation.",
+          "The machine can collect XP orbs and store XP; compatible Nexus versions allow automatic deposit."
+        ]
+      },
+      {
+        "id": "slick",
+        "title": "Slick Workbench",
+        "paragraph": "The bench coats suitable blocks to prevent spiders and cave spiders from climbing their marked surfaces. Coated blocks preserve their original appearance and receive a Slick name.",
+        "bullets": [
+          "A Phantom Membrane supplies eight coating charges in the updated standalone implementation.",
+          "Processing pauses while there is no valid input or space for output."
+        ]
+      },
+      {
+        "id": "phantom",
+        "title": "Phantom Block",
+        "paragraph": "Mobs treat the block as a pathing obstacle while being able to pass through it. Players normally collide with the block and can pass through while sneaking.",
+        "bullets": [
+          "Useful for guiding farm movement.",
+          "Check clearance and camera-facing appearance when placing it."
+        ]
+      }
+    ],
+    "related": [
+      "xp-storage",
+      "sorting-system",
+      "core"
+    ],
+    "art": "assets/cards/mobworks.gif",
+    "still": "assets/cards/mobworks-still.png"
+  },
+  {
+    "slug": "tree-pots",
+    "name": "Tree Pots",
+    "category": "Botanical",
+    "status": "standalone",
+    "symbol": "tree",
+    "color": "#b1d998",
+    "cf": "aztecvipers-tree-pots",
+    "summary": "Grow compact miniature trees inside tiered pots and harvest their resources over time.",
+    "overview": "Tree Pots provides compact tree growth without needing a large conventional farm. The pots grow trees and can send harvests to compatible storage placed below them.",
+    "start": [
+      "Place a Tree Pot in a suitable location.",
+      "Open its menu and add the supported growing inputs for your desired tree.",
+      "Place a supported inventory below if you want the harvest collected automatically.",
+      "Use compatible upgrades to improve the pot's performance."
+    ],
+    "sections": [
+      {
+        "id": "growth",
+        "title": "Growing A Tree",
+        "paragraph": "Tree growth happens through the pot's own state and menu rather than by requiring the full tree to occupy the world. Follow the available sapling and growing-medium slots in the installed version."
+      },
+      {
+        "id": "harvest",
+        "title": "Harvest And Storage",
+        "paragraph": "Place a receiving container below the pot for supported automatic harvest transfer. Monitor it for available capacity, especially in automated networks."
+      },
+      {
+        "id": "upgrades",
+        "title": "Pot Upgrades",
+        "paragraph": "Tree Pots has upgrade slots and tiered progression. Compatible new Core-dependent releases use common upgrade items; older standalone releases may have separate Tree Pots-specific upgrades."
+      }
+    ],
+    "related": [
+      "decorative-pots",
+      "wild-world",
+      "sorting-system"
+    ],
+    "art": "assets/cards/tree-pots.gif",
+    "still": "assets/cards/tree-pots-still.png"
+  },
+  {
+    "slug": "decorative-pots",
+    "name": "Decorative Pots",
+    "category": "Botanical",
+    "status": "standalone",
+    "symbol": "pot",
+    "color": "#dc9a83",
+    "cf": "aztecvipers-decorative-pots",
+    "summary": "Decorate your base with characterful little pots, wall planters and hanging planters.",
+    "overview": "Decorative Pots expands plant display options beyond a standard flower pot, including animal-inspired models and hanging or wall-mounted forms.",
+    "start": [
+      "Choose a planter from the available recipes in your installed version.",
+      "Place it on an appropriate surface or use the hanging/wall form where supported.",
+      "Add a compatible plant and inspect its position, especially in the hanging variants."
+    ],
+    "sections": [
+      {
+        "id": "designs",
+        "title": "Pot Styles",
+        "paragraph": "Available designs include tiny tabletop pots and larger character-inspired planters. The planter type changes its display shape, so choose the form that fits the furniture or wall you are building."
+      },
+      {
+        "id": "plants",
+        "title": "Plant Compatibility",
+        "paragraph": "Compatible plants can be displayed in the planters. Wild World expands the botanical options when its matching version is installed.",
+        "bullets": [
+          "Decorative plant displays are separate from Tree Pots' automated tree harvesting.",
+          "Future Core extension support is designed to use author-supplied images and display metadata for additional modded plants."
+        ]
+      },
+      {
+        "id": "hanging",
+        "title": "Hanging And Wall Planters",
+        "paragraph": "Use the intended hanging or wall placement and keep its mounting area clear. If a rope or mounting behavior looks incorrect, verify the installed mod version; different releases may change placement behavior."
+      }
+    ],
+    "related": [
+      "wild-world",
+      "botanical-paintings",
+      "tree-pots"
+    ],
+    "art": "assets/cards/decorative-pots.gif",
+    "still": "assets/cards/decorative-pots-still.png"
+  },
+  {
+    "slug": "botanical-paintings",
+    "name": "Botanical Paintings",
+    "category": "Botanical",
+    "status": "standalone",
+    "symbol": "painting",
+    "color": "#d2c485",
+    "cf": "aztecvipers-botanical-paintings",
+    "summary": "Frame favorite leaves and flowers, from simple botanical prints to rare Monstera artwork.",
+    "overview": "Botanical Paintings turns botanical artwork into small frames that fit naturally into Minecraft interiors. Combine leaves, flowers and themed displays across walls, shelves and planting rooms.",
+    "start": [
+      "Choose an available framed botanical artwork through the installed recipe or creative catalog.",
+      "Place the framed item against a suitable wall.",
+      "Create a gallery by combining different leaf and flower subjects."
+    ],
+    "sections": [
+      {
+        "id": "leaf-prints",
+        "title": "Leaf And Flower Prints",
+        "paragraph": "Individual botanical prints preserve a leaf or flower's distinct shape and markings. Build mixed galleries or match frames with plants already displayed in your base."
+      },
+      {
+        "id": "monstera",
+        "title": "Wild World Monstera Frames",
+        "paragraph": "The four Wild World Monstera paintings correspond to the plant's green, white, gold and mint varieties. New compatible Core-dependent releases register those frames only when Wild World is available, retaining the original artwork."
+      },
+      {
+        "id": "compatibility",
+        "title": "Author-Supplied Artwork",
+        "paragraph": "The upcoming Core integration lets mod authors supply artwork intentionally for botanical paintings, rather than deriving a picture from an arbitrary block model. This is designed to keep plant images consistent."
+      }
+    ],
+    "related": [
+      "wild-world",
+      "decorative-pots",
+      "core"
+    ],
+    "art": "assets/cards/botanical-paintings.gif",
+    "still": "assets/cards/botanical-paintings-still.png"
+  },
+  {
+    "slug": "wild-world",
+    "name": "Wild World",
+    "category": "Botanical",
+    "status": "standalone",
+    "symbol": "leaf",
+    "color": "#80c59c",
+    "cf": "aztecviperss-wild-world",
+    "summary": "Explore for distinctive botanical discoveries, including four recognizable Monstera variants.",
+    "overview": "Wild World expands the plants you can discover and display. Its Monstera collection includes green foliage and several variegated leaf varieties, intended to fit Minecraft's vanilla-inspired aesthetics.",
+    "start": [
+      "Explore for naturally occurring plants and collect them according to the behavior of your installed version.",
+      "Bring your discoveries back for decorative displays.",
+      "Install matching versions of Decorative Pots and Botanical Paintings if you want the companion planter and framed-art options."
+    ],
+    "sections": [
+      {
+        "id": "monstera",
+        "title": "Monstera Collection",
+        "paragraph": "Four varieties are distinguished by their foliage: green, white, gold and mint. The exact generation conditions depend on the installed version; explore appropriate biomes and consult current release notes."
+      },
+      {
+        "id": "displays",
+        "title": "Pots And Botanical Prints",
+        "paragraph": "The plants are designed to complement the Decorative Pots and Botanical Paintings collections. New Core-dependent integration keeps the existing Monstera models and artwork while registering the compatible displays through the common extension framework."
+      }
+    ],
+    "related": [
+      "decorative-pots",
+      "botanical-paintings",
+      "tree-pots"
+    ],
+    "art": "assets/cards/wild-world.gif",
+    "still": "assets/cards/wild-world-still.png"
+  },
+  {
+    "slug": "wood-variants",
+    "name": "Wood Variants",
+    "category": "Building",
+    "status": "standalone",
+    "symbol": "wood",
+    "color": "#e4bb89",
+    "cf": "aztecvipers-wood-variants",
+    "art": "https://media.forgecdn.net/attachments/description/1896303/description_d8c5f157-a27c-4755-8402-b63d2cebe583.gif",
+    "summary": "Match functional everyday blocks and furnishings to the wood palette of your build.",
+    "overview": "Wood Variants adds wood-themed versions of common Minecraft items and functional blocks. The collection includes 12 families and up to 13 wood types, with the available palette depending on Minecraft version.",
+    "start": [
+      "Select a compatible vanilla item or block and one plank of the wood type you want.",
+      "Combine them in a crafting grid using the supported shapeless recipe.",
+      "Place the resulting wood variant normally. Use matching finishes if you want connected double chests."
+    ],
+    "sections": [
+      {
+        "id": "families",
+        "title": "Variant Families",
+        "paragraph": "The collection includes crafting tables, chests, trapped chests, barrels, ladders, beehives, lecterns, campfires, soul campfires, armor stands, item frames and glow item frames."
+      },
+      {
+        "id": "wood-types",
+        "title": "Available Finishes",
+        "paragraph": "Earlier 26.x versions have twelve finishes; Minecraft 26.3 and later include the additional Poplar palette. This yields 144 or 156 variants respectively."
+      },
+      {
+        "id": "functional",
+        "title": "Vanilla-Like Function",
+        "paragraph": "Variants preserve the recognizable purpose of their original items. Matching same-wood chests can form doubles; trapped chests retain their redstone behavior; campfires and soul campfires retain their respective effects.",
+        "bullets": [
+          "The subtle red tint near a trapped chest's clasp identifies it without changing the clasp itself.",
+          "Bamboo campfires use clean bamboo-specific styling rather than recolored log artwork."
+        ]
+      }
+    ],
+    "related": [
+      "decorative-pots",
+      "botanical-paintings",
+      "sorting-system"
+    ]
+  },
+  {
+    "slug": "runebands",
+    "name": "Runebands",
+    "category": "Adventure",
+    "status": "standalone",
+    "symbol": "ring",
+    "color": "#b9a9ed",
+    "cf": "aztecvipers-runebands",
+    "summary": "Discover collectible enchanted rings for exploration, combat, mobility and everyday magic.",
+    "overview": "Runebands introduces loot-discovered rings and expandable ring-slot capacity. Each ring grants a particular passive effect or ability, with a selection of craftable upgrades for some discovered rings.",
+    "start": [
+      "Explore and obtain rings through their supported loot sources.",
+      "Equip a discovered ring using the ring-slot interface or the supported right-click equipping controls.",
+      "Unlock additional ring slots as you progress, up to six where supported.",
+      "Inspect ring tooltips to understand its ability, conditions and possible upgrades."
+    ],
+    "sections": [
+      {
+        "id": "ring-families",
+        "title": "Ring Families",
+        "paragraph": "Rings cover a wide range of play styles. Select a set that complements your current activity instead of treating every ring as a simple statistical upgrade.",
+        "table": {
+          "head": [
+            "Family",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Exploration",
+              "Water Walking, Night Vision, Return"
+            ],
+            [
+              "Mobility",
+              "Flight, Long Reach, Trailblazer"
+            ],
+            [
+              "Survival",
+              "Fire Resistance, Extra Health, Regeneration"
+            ],
+            [
+              "Gathering",
+              "Magnetism, Fortune, Fishing"
+            ],
+            [
+              "Combat",
+              "Moonfang, Storm Catcher"
+            ],
+            [
+              "Companions",
+              "Summoned creatures that follow and support you"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "progression",
+        "title": "Ring Upgrades",
+        "paragraph": "Many base rings are loot-only; supported upgraded rings consume the preceding ring. Recent progression includes additional Storm Catcher charges, extra health tiers and Moonfang upgrades.",
+        "bullets": [
+          "The upgraded ring path depends on which ring you discover.",
+          "Consult the item's tooltip or the installed recipe viewer for the correct recipe and tier."
+        ]
+      },
+      {
+        "id": "companions",
+        "title": "Companions And Effects",
+        "paragraph": "Companion rings summon allies. Some recent builds adjust allied targeting so friendly defenders do not treat companions as hostile mobs. Updated ring-only effects can remain active without cluttering the potion-effect HUD; actual potions retain their own display."
+      },
+      {
+        "id": "movement",
+        "title": "Water Walking",
+        "paragraph": "Water Walking helps you traverse water. A recent correction permits safe water entry on a sufficiently long fall, allowing the water to cushion that landing rather than forcibly holding the player at its surface."
+      }
+    ],
+    "related": [
+      "cinderspawn",
+      "keepsake-totems",
+      "core"
+    ],
+    "art": "assets/cards/runebands.gif",
+    "still": "assets/cards/runebands-still.png"
+  },
+  {
+    "slug": "cinderspawn",
+    "name": "Cinderspawn",
+    "category": "Adventure",
+    "status": "standalone",
+    "symbol": "cinder",
+    "color": "#f0a08a",
+    "cf": "aztecvipers-cinderspawn",
+    "summary": "Hunt a rare skeleton sorcerer and earn unusual magical rewards from the Badlands.",
+    "overview": "The Cinderspawn is an elite ranged sorcerer found in the Badlands. Its magic includes fire-based attacks, movement and deceptive effects that make it more than an ordinary skeleton encounter.",
+    "start": [
+      "Explore the Badlands after dark in a version where the encounter is enabled.",
+      "Prepare ordinary armor, healing and appropriate equipment for a rare hostile mob encounter.",
+      "After defeating one, inspect your rewards. The exact loot chances depend on the installed release."
+    ],
+    "sections": [
+      {
+        "id": "encounter",
+        "title": "The Sorcerer Encounter",
+        "paragraph": "The Cinderspawn combines ranged magic with movement and short-range defenses. Its appearance is that of a tattered skeletal mage carrying a staff."
+      },
+      {
+        "id": "loot",
+        "title": "Unique Rewards",
+        "paragraph": "Possible rewards include the Cinderheart and the sorcerer's staff, as well as ordinary bones. Cinderhearts grant additional maximum health in supported versions up to their configured limit.",
+        "bullets": [
+          "Staff and Cinderheart are separate rewards with their own mechanics.",
+          "With compatible Runebands installed, additional Cinderspawn-themed rings may be available as rare drops."
+        ]
+      },
+      {
+        "id": "difficulty",
+        "title": "Difficulty And Compatibility",
+        "paragraph": "Recent versions avoid spawning the Cinderspawn on Peaceful difficulty and improve behavior and visibility in multiplayer. Match the server and client versions, and review the release changelog for precise compatibility."
+      }
+    ],
+    "related": [
+      "runebands",
+      "keepsake-totems",
+      "core"
+    ],
+    "art": "assets/cards/cinderspawn.gif",
+    "still": "assets/cards/cinderspawn-still.png"
+  },
+  {
+    "slug": "keepsake-totems",
+    "name": "Keepsake Totems",
+    "category": "Adventure",
+    "status": "standalone",
+    "symbol": "totem",
+    "color": "#edce83",
+    "cf": "aztecvipers-keepsake-totems",
+    "summary": "Choose a keepsake that protects your inventory, your experience or both when you die.",
+    "overview": "Keepsake Totems offer a more deliberate way to protect your progress. Different keepsakes have different preservation effects, so select the right one for your planned adventure.",
+    "start": [
+      "Obtain or craft the supported keepsake for the kind of protection you want.",
+      "Check the item's tooltip and activation requirements in the installed version.",
+      "Carry the keepsake according to its instructions before taking on an adventure."
+    ],
+    "sections": [
+      {
+        "id": "effects",
+        "title": "Keepsake Effects",
+        "table": {
+          "head": [
+            "Protection",
+            "What It Preserves"
+          ],
+          "rows": [
+            [
+              "Inventory",
+              "Your items"
+            ],
+            [
+              "Experience",
+              "Your XP"
+            ],
+            [
+              "Combined",
+              "Both inventory and XP"
+            ]
+          ]
+        },
+        "paragraph": "Protection is conditional on the keepsake's actual activation requirements. Refer to the current item's tooltip for its specific effect."
+      },
+      {
+        "id": "planning",
+        "title": "Prepare For Adventures",
+        "paragraph": "Consider which progress would be hardest to recover before choosing a keepsake. XP Storage and Runebands offer separate ways to support exploration and survival."
+      }
+    ],
+    "related": [
+      "xp-storage",
+      "runebands",
+      "cinderspawn"
+    ],
+    "art": "assets/cards/keepsake-totems.gif",
+    "still": "assets/cards/keepsake-totems-still.png"
+  }
+]
