@@ -8,6 +8,17 @@
   const empty=document.getElementById('empty-state');
   let selected='all';
   function normalize(s){return s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'');}
+  const allowMotion=()=>typeof window.matchMedia==='function'&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function showCard(card,visible){
+    const wasHidden=card.hidden;
+    card.hidden=!visible;
+    if(!visible){card.classList?.remove('is-appearing');return;}
+    if(wasHidden&&allowMotion()){
+      card.classList?.add('is-appearing');
+      card.addEventListener('animationend',()=>card.classList?.remove('is-appearing'),{once:true});
+    }
+  }
+
   function filter(){
     if(!field)return;
     const terms=normalize(field.value).trim().split(/\s+/).filter(Boolean);
@@ -15,7 +26,7 @@
     for(const card of cards){
       const query=normalize(card.dataset.search||'');
       const visible=(selected==='all'||selected===card.dataset.group)&&terms.every(term=>query.includes(term));
-      card.hidden=!visible;
+      showCard(card,visible);
       if(visible) shown++;
     }
     if(status) status.textContent=shown===cards.length?'All '+shown+' mods':shown+' of '+cards.length+' mods';
@@ -33,6 +44,32 @@
       if(e.key==='Escape'&&document.activeElement===field){field.value='';filter();}
     });
     filter();
+  }
+  // Registry index: searchable by display name, full registry ID, mod, and type.
+  const itemField=document.getElementById('item-search');
+  if(itemField){
+    const itemCards=[...document.querySelectorAll('[data-item-card]')];
+    const kindField=document.getElementById('item-kind');
+    const modField=document.getElementById('item-mod');
+    const itemCount=document.getElementById('item-count');
+    const itemEmpty=document.getElementById('item-empty');
+    function filterItems(){
+      const terms=normalize(itemField.value).trim().split(/\s+/).filter(Boolean);
+      let visible=0;
+      for(const card of itemCards){
+        const ok=(!kindField||kindField.value==='all'||kindField.value===card.dataset.kind)&&(!modField||modField.value==='all'||modField.value===card.dataset.mod)&&terms.every(t=>normalize(card.dataset.search||'').includes(t));
+        showCard(card,ok);if(ok)visible++;
+      }
+      itemCount.textContent=visible+' of '+itemCards.length+' entries';
+      itemEmpty.hidden=visible!==0;
+    }
+    itemField.addEventListener('input',filterItems);kindField?.addEventListener('change',filterItems);modField?.addEventListener('change',filterItems);
+    document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();itemField.focus();}if(e.key==='Escape'&&document.activeElement===itemField){itemField.value='';filterItems();}});
+    filterItems();
+  }
+  for(const img of document.querySelectorAll('.pixel-item')){
+    const fail=()=>{img.replaceWith(Object.assign(document.createElement('span'),{className:'item-art-missing',textContent:'?'}));};
+    img.addEventListener('error',fail,{once:true});if(img.complete&&img.naturalWidth===0)fail();
   }
   // If a CDN asset becomes unavailable, retain its non-deceptive illustrated fallback.
   for(const img of document.querySelectorAll('.art img')){
