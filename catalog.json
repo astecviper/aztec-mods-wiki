@@ -3,7 +3,7 @@
     "slug": "core",
     "name": "Core",
     "category": "Foundation",
-    "status": "upcoming",
+    "status": "released",
     "symbol": "core",
     "color": "#9ad6bb",
     "cf": "aztecvipers-aztec-core",
@@ -46,13 +46,13 @@
             [
               "II",
               "2",
-              "2",
+              "1",
               "2"
             ],
             [
               "III",
               "3",
-              "3",
+              "1",
               "3"
             ]
           ]
@@ -61,8 +61,8 @@
           "Find the three stations and both fuels in the Carbon Refining creative tab.",
           "Craft Carbon Kiln I with eight Iron Ingots surrounding a Blast Furnace. Carbon Kiln II uses eight Gold Ingots surrounding Kiln I, and Carbon Kiln III uses eight Diamonds surrounding Kiln II.",
           "Place coal or charcoal in an input slot and iron nuggets in the charge slot. Four coal or charcoal produce one Refined Carbon. The base cycle is 400 ticks (20 seconds); one iron nugget supplies four base refining charges.",
-          "Use the furnace-style progress arrow and separate iron-nugget charge meter. Charges are not spent while idle or when output is blocked.",
-          "Every tier refines one batch at a time. Higher tiers add input, charge and output storage rather than parallel processing.",
+          "Use the furnace-style progress arrow and separate iron-nugget charge meter. The internal press moves vertically during refining and rests when idle or blocked. Charges are not spent while idle or when output is blocked.",
+          "Every tier refines one batch at a time. Higher tiers add coal/charcoal input and output storage rather than parallel processing; all tiers share one iron-nugget slot.",
           "Shared Speed Upgrades I–V multiply refining speed by 1.25×, 1.5×, 2×, 2.5× and 3× respectively.",
           "Shared Fuel Efficiency Upgrades I–V extend each iron nugget to 5, 6, 8, 10 and 12 batches respectively.",
           "The Carbon Kiln itself qualifies Core to show both Speed and Fuel Efficiency I–V in the upgrade catalog, even without Upgraded Furnaces or Void Miner. Unrelated consumer-only upgrades remain conditional.",
@@ -139,7 +139,7 @@
       {
         "id": "world-migration",
         "title": "Save Migration",
-        "paragraph": "The upcoming portfolio standardizes its identifiers with the aztecs_ namespace family. Core provides explicit mappings for older identifiers rather than guessing at renamed content.",
+        "paragraph": "The Core-based portfolio standardizes its identifiers with the aztecs_ namespace family. Core provides explicit mappings for older identifiers rather than guessing at renamed content.",
         "bullets": [
           "Back up your world and update all installed Aztec mods as one matching set.",
           "A missing provider can prevent safe world loading. Restore the matching mods rather than forcing a load.",
@@ -157,7 +157,7 @@
     "slug": "sorting-system",
     "name": "Sorting System",
     "category": "Automation",
-    "status": "standalone",
+    "status": "core-released",
     "symbol": "sorting",
     "color": "#eabb76",
     "cf": "aztecvipers-sorting-system",
@@ -233,7 +233,7 @@
         "paragraph": "Recent builds include support for Sophisticated Storage, including double chests and tiered containers where supported. The correct storage inventory must be recognized as one container before configuring it.",
         "bullets": [
           "If a container is upgraded, check that the network still recognizes the correct position and combined storage.",
-          "The upcoming Core-dependent release uses shared machine upgrades. Existing published versions may differ."
+          "Core-dependent releases use shared machine upgrades. Older standalone versions may differ."
         ]
       }
     ],
@@ -249,7 +249,7 @@
     "slug": "xp-storage",
     "name": "XP Storage",
     "category": "Automation",
-    "status": "standalone",
+    "status": "core-released",
     "symbol": "xp",
     "color": "#b6e875",
     "cf": "aztecvipers-xp-storage",
@@ -299,7 +299,7 @@
     "slug": "upgraded-furnaces",
     "name": "Upgraded Furnaces",
     "category": "Automation",
-    "status": "standalone",
+    "status": "core-released",
     "symbol": "furnace",
     "color": "#e1a16d",
     "cf": "aztecvipers-upgraded-furnaces",
@@ -371,7 +371,7 @@
         "title": "Carbon Kiln And Refined Carbon Fuel",
         "paragraph": "The next Core update introduces the Carbon Kiln, a separate workstation for turning coal or charcoal into Refined Carbon. The station belongs to Core rather than to Upgraded Furnaces, and does not require Void Miner.",
         "bullets": [
-          "Craft a Carbon Kiln using the matching Core release. Add coal or charcoal and iron nuggets to its input slots, then collect the Refined Carbon from its output.",
+          "Craft a Carbon Kiln using the matching Core release. Add coal or charcoal to its input slots and iron nuggets to its single charge slot, then collect the Refined Carbon from its output.",
           "Place Refined Carbon or a Refined Carbon Block into the upgraded furnace's normal fuel slot. Their base fuel values are 9,600 and 86,400 ticks respectively (48 and 432 standard furnace smelts).",
           "Your upgraded furnace's applicable speed and fuel-efficiency upgrades affect its actual smelting throughput and fuel usage. Kiln upgrades affect refining separately.",
           "Planned Core 1.2.0 is not released. If installed, Botanical Paintings, Decorative Pots, Keepsake Totems and Wild World need their matching compatible updates too; earlier exact Core 1.1.0-pinned files cannot be mixed with Core 1.2.0.",
@@ -506,7 +506,7 @@
         "title": "Carbon Kiln And Refined Carbon Fuel",
         "paragraph": "The next Core update adds the Carbon Kiln and Refined Carbon. They appear with the matching Core update, even if Upgraded Furnaces is not installed, so a setup with just Void Miner and its required Core can refine and use the same fuel.",
         "bullets": [
-          "Use the Core-owned Carbon Kiln with coal or charcoal and iron nuggets. Collect its Refined Carbon, then place the fuel or Refined Carbon Block in any of the miner's ten fuel slots.",
+          "Use the Core-owned Carbon Kiln with coal or charcoal in its input slots and iron nuggets in its single charge slot. Collect its Refined Carbon, then place the fuel or Refined Carbon Block in any of the miner's ten fuel slots.",
           "Refined Carbon provides 9,600 base fuel ticks; the Refined Carbon Block provides 86,400. These are fuel-duration values, not fixed numbers of mined resources.",
           "The miner's own speed and fuel-efficiency upgrades determine actual work performed. A valid receiving inventory below is still required.",
           "Planned Core 1.2.0 is not released. If installed, Botanical Paintings, Decorative Pots, Keepsake Totems and Wild World need their matching compatible updates too; earlier exact Core 1.1.0-pinned files cannot be mixed with Core 1.2.0.",
@@ -587,7 +587,7 @@
     "slug": "mobworks",
     "name": "Mobworks",
     "category": "Automation",
-    "status": "standalone",
+    "status": "core-released",
     "symbol": "mobworks",
     "color": "#8ebac7",
     "cf": "aztecvipers-mobworks",
@@ -650,7 +650,7 @@
     "slug": "tree-pots",
     "name": "Tree Pots",
     "category": "Botanical",
-    "status": "standalone",
+    "status": "core-released",
     "symbol": "tree",
     "color": "#b1d998",
     "cf": "aztecvipers-tree-pots",
@@ -691,7 +691,7 @@
     "slug": "decorative-pots",
     "name": "Decorative Pots",
     "category": "Botanical",
-    "status": "standalone",
+    "status": "core-released",
     "symbol": "pot",
     "color": "#dc9a83",
     "cf": "aztecvipers-decorative-pots",
@@ -735,7 +735,7 @@
     "slug": "botanical-paintings",
     "name": "Botanical Paintings",
     "category": "Botanical",
-    "status": "standalone",
+    "status": "core-released",
     "symbol": "painting",
     "color": "#d2c485",
     "cf": "aztecvipers-botanical-paintings",
@@ -760,7 +760,7 @@
       {
         "id": "compatibility",
         "title": "Author-Supplied Artwork",
-        "paragraph": "The upcoming Core integration lets mod authors supply artwork intentionally for botanical paintings, rather than deriving a picture from an arbitrary block model. This is designed to keep plant images consistent."
+        "paragraph": "The Core integration lets mod authors supply artwork intentionally for botanical paintings, rather than deriving a picture from an arbitrary block model. This is designed to keep plant images consistent."
       }
     ],
     "related": [
@@ -775,7 +775,7 @@
     "slug": "wild-world",
     "name": "Wild World",
     "category": "Botanical",
-    "status": "standalone",
+    "status": "core-released",
     "symbol": "leaf",
     "color": "#80c59c",
     "cf": "aztecviperss-wild-world",
@@ -810,7 +810,7 @@
     "slug": "wood-variants",
     "name": "Wood Variants",
     "category": "Building",
-    "status": "standalone",
+    "status": "core-released",
     "symbol": "wood",
     "color": "#e4bb89",
     "cf": "aztecvipers-wood-variants",
@@ -853,7 +853,7 @@
     "slug": "runebands",
     "name": "Runebands",
     "category": "Adventure",
-    "status": "standalone",
+    "status": "core-released",
     "symbol": "ring",
     "color": "#b9a9ed",
     "cf": "aztecvipers-runebands",
@@ -935,7 +935,7 @@
     "slug": "cinderspawn",
     "name": "Cinderspawn",
     "category": "Adventure",
-    "status": "standalone",
+    "status": "core-released",
     "symbol": "cinder",
     "color": "#f0a08a",
     "cf": "aztecvipers-cinderspawn",
@@ -979,7 +979,7 @@
     "slug": "keepsake-totems",
     "name": "Keepsake Totems",
     "category": "Adventure",
-    "status": "standalone",
+    "status": "core-released",
     "symbol": "totem",
     "color": "#edce83",
     "cf": "aztecvipers-keepsake-totems",
