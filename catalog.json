@@ -26,6 +26,99 @@
         ]
       },
       {
+        "id": "carbon-kiln",
+        "title": "Carbon Kiln And Refined Carbon",
+        "paragraph": "The next Core update introduces the Carbon Kiln and Refined Carbon as Core-owned content. They are available with the matching Core update alone, without Upgraded Furnaces or Void Miner. Both compatible machines and vanilla furnaces can burn the refined fuel.",
+        "table": {
+          "head": [
+            "Kiln Tier",
+            "Coal/Charcoal Input Slots",
+            "Iron Nugget Slots",
+            "Output Slots"
+          ],
+          "rows": [
+            [
+              "I",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "II",
+              "2",
+              "2",
+              "2"
+            ],
+            [
+              "III",
+              "3",
+              "3",
+              "3"
+            ]
+          ]
+        },
+        "bullets": [
+          "Find the three stations and both fuels in the Carbon Refining creative tab.",
+          "Craft Carbon Kiln I with eight Iron Ingots surrounding a Blast Furnace. Carbon Kiln II uses eight Gold Ingots surrounding Kiln I, and Carbon Kiln III uses eight Diamonds surrounding Kiln II.",
+          "Place coal or charcoal in an input slot and iron nuggets in the charge slot. Four coal or charcoal produce one Refined Carbon. The base cycle is 400 ticks (20 seconds); one iron nugget supplies four base refining charges.",
+          "Use the furnace-style progress arrow and separate iron-nugget charge meter. Charges are not spent while idle or when output is blocked.",
+          "Every tier refines one batch at a time. Higher tiers add input, charge and output storage rather than parallel processing.",
+          "Shared Speed Upgrades I–V multiply refining speed by 1.25×, 1.5×, 2×, 2.5× and 3× respectively.",
+          "Shared Fuel Efficiency Upgrades I–V extend each iron nugget to 5, 6, 8, 10 and 12 batches respectively.",
+          "The Carbon Kiln itself qualifies Core to show both Speed and Fuel Efficiency I–V in the upgrade catalog, even without Upgraded Furnaces or Void Miner. Unrelated consumer-only upgrades remain conditional.",
+          "Refined Carbon provides 9,600 fuel ticks (48 standard furnace smelts). Craft nine into a Refined Carbon Block for 86,400 ticks (432 standard furnace smelts), or craft the block back into nine Refined Carbon. These are base values before consumer-machine upgrades.",
+          "Core 1.2.0 is planned, not released. If you have Botanical Paintings, Decorative Pots, Keepsake Totems or Wild World installed, update any of those installed mods together to matching Core 1.2.0-compatible files. Earlier exact Core 1.1.0-pinned builds do not accept Core 1.2.0. Wait if the matching updates are not available.",
+          "Forward migration and restart of existing Core-based saves were verified in the staged native NeoForge tests. Back up before updating and verify a copy of your own world first. Do not downgrade Core after placing a Carbon Kiln or storing Refined Carbon or a Refined Carbon Block: older Core versions do not recognize the new registry IDs. To return to the old version, restore your untouched pre-update backup instead of opening the upgraded world."
+        ],
+        "links": [
+          {
+            "slug": "core",
+            "namespace": "aztecs_core",
+            "item": "carbon_kiln",
+            "anchor": "recipes",
+            "label": "Carbon Kiln I Recipe"
+          },
+          {
+            "slug": "core",
+            "namespace": "aztecs_core",
+            "item": "carbon_kiln_2",
+            "anchor": "recipes",
+            "label": "Carbon Kiln II Recipe"
+          },
+          {
+            "slug": "core",
+            "namespace": "aztecs_core",
+            "item": "carbon_kiln_3",
+            "anchor": "recipes",
+            "label": "Carbon Kiln III Recipe"
+          },
+          {
+            "slug": "core",
+            "namespace": "aztecs_core",
+            "item": "refined_carbon",
+            "anchor": "obtaining",
+            "label": "Refined Carbon: Obtaining And Uses"
+          },
+          {
+            "slug": "core",
+            "namespace": "aztecs_core",
+            "item": "refined_carbon_block",
+            "anchor": "recipes",
+            "label": "Refined Carbon Block Recipe"
+          },
+          {
+            "slug": "upgraded-furnaces",
+            "anchor": "refined-carbon-fuel",
+            "label": "Use Refined Carbon In Upgraded Furnaces"
+          },
+          {
+            "slug": "void-miner",
+            "anchor": "refined-carbon-fuel",
+            "label": "Use Refined Carbon In Void Miner"
+          }
+        ]
+      },
+      {
         "id": "welcome",
         "title": "Welcome And Update Notices",
         "paragraph": "The planned Core menu introduces the installed portfolio and its other projects in a Minecraft-style layout. Welcome and update notices are designed to be optional rather than interrupt gameplay.",
@@ -274,6 +367,39 @@
         ]
       },
       {
+        "id": "refined-carbon-fuel",
+        "title": "Carbon Kiln And Refined Carbon Fuel",
+        "paragraph": "The next Core update introduces the Carbon Kiln, a separate workstation for turning coal or charcoal into Refined Carbon. The station belongs to Core rather than to Upgraded Furnaces, and does not require Void Miner.",
+        "bullets": [
+          "Craft a Carbon Kiln using the matching Core release. Add coal or charcoal and iron nuggets to its input slots, then collect the Refined Carbon from its output.",
+          "Place Refined Carbon or a Refined Carbon Block into the upgraded furnace's normal fuel slot. Their base fuel values are 9,600 and 86,400 ticks respectively (48 and 432 standard furnace smelts).",
+          "Your upgraded furnace's applicable speed and fuel-efficiency upgrades affect its actual smelting throughput and fuel usage. Kiln upgrades affect refining separately.",
+          "Planned Core 1.2.0 is not released. If installed, Botanical Paintings, Decorative Pots, Keepsake Totems and Wild World need their matching compatible updates too; earlier exact Core 1.1.0-pinned files cannot be mixed with Core 1.2.0.",
+          "Back up your world before updating. Forward migration and restart passed staged native NeoForge tests, but once you place a Carbon Kiln or store the new fuel, do not downgrade Core on that save. Older Core does not recognize these new IDs; restore your pre-update backup if you need to revert."
+        ],
+        "links": [
+          {
+            "slug": "core",
+            "anchor": "carbon-kiln",
+            "label": "Carbon Kiln Setup And Tier Details"
+          },
+          {
+            "slug": "core",
+            "namespace": "aztecs_core",
+            "item": "refined_carbon",
+            "anchor": "obtaining",
+            "label": "Refined Carbon Item Guide"
+          },
+          {
+            "slug": "core",
+            "namespace": "aztecs_core",
+            "item": "refined_carbon_block",
+            "anchor": "recipes",
+            "label": "Refined Carbon Block Recipe"
+          }
+        ]
+      },
+      {
         "id": "xp",
         "title": "Recover Experience",
         "paragraph": "The furnace stores XP from smelting. Take it manually, or connect a compatible Nexus network for automatic deposit. Linking to a private network requires its password in supported versions."
@@ -373,6 +499,39 @@
         ],
         "bullets": [
           "Recipes describe the upcoming qualified release. Verify the recipe in your installed game or recipe viewer when published."
+        ]
+      },
+      {
+        "id": "refined-carbon-fuel",
+        "title": "Carbon Kiln And Refined Carbon Fuel",
+        "paragraph": "The next Core update adds the Carbon Kiln and Refined Carbon. They appear with the matching Core update, even if Upgraded Furnaces is not installed, so a setup with just Void Miner and its required Core can refine and use the same fuel.",
+        "bullets": [
+          "Use the Core-owned Carbon Kiln with coal or charcoal and iron nuggets. Collect its Refined Carbon, then place the fuel or Refined Carbon Block in any of the miner's ten fuel slots.",
+          "Refined Carbon provides 9,600 base fuel ticks; the Refined Carbon Block provides 86,400. These are fuel-duration values, not fixed numbers of mined resources.",
+          "The miner's own speed and fuel-efficiency upgrades determine actual work performed. A valid receiving inventory below is still required.",
+          "Planned Core 1.2.0 is not released. If installed, Botanical Paintings, Decorative Pots, Keepsake Totems and Wild World need their matching compatible updates too; earlier exact Core 1.1.0-pinned files cannot be mixed with Core 1.2.0.",
+          "Back up your world before updating. Forward migration and restart passed staged native NeoForge tests, but once you place a Carbon Kiln or store the new fuel, do not downgrade Core on that save. Older Core does not recognize these new IDs; restore your pre-update backup if you need to revert."
+        ],
+        "links": [
+          {
+            "slug": "core",
+            "anchor": "carbon-kiln",
+            "label": "Carbon Kiln Setup And Tier Details"
+          },
+          {
+            "slug": "core",
+            "namespace": "aztecs_core",
+            "item": "refined_carbon",
+            "anchor": "obtaining",
+            "label": "Refined Carbon Item Guide"
+          },
+          {
+            "slug": "core",
+            "namespace": "aztecs_core",
+            "item": "refined_carbon_block",
+            "anchor": "recipes",
+            "label": "Refined Carbon Block Recipe"
+          }
         ]
       },
       {

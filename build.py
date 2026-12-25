@@ -3,7 +3,7 @@ from html import escape
 import json
 
 ROOT=Path(__file__).resolve().parent
-MODS=json.loads((ROOT/'catalog.json').read_text())
+MODS=json.loads((ROOT/'catalog.json').read_text(encoding='utf-8'))
 MOD_BY_SLUG={m['slug']:m for m in MODS}
 GROUPS=['Foundation','Automation','Botanical','Building','Adventure']
 GROUP_DESCRIPTIONS={
@@ -131,6 +131,15 @@ def section(s):
     if s.get('table'):out+=render_table(s['table'])
     if s.get('recipes'):out+='<div class="recipe-list">'+''.join(recipe(r) for r in s['recipes'])+'</div>'
     if s.get('bullets'):out+='<ul>'+''.join(f'<li>{h(x)}</li>' for x in s['bullets'])+'</ul>'
+    if s.get('links'):
+        def section_link(link):
+            url=modlink('../../',link['slug'])
+            if link.get('item'):
+                url+='items/'+link['namespace']+'/'+link['item']+'/'
+            if link.get('anchor'):
+                url+='#'+link['anchor']
+            return f'<li><a href="{h(url)}">{h(link["label"])}</a></li>'
+        out+='<ul>'+''.join(section_link(link) for link in s['links'])+'</ul>'
     return out+'</section>'
 def modpage(m):
     p='../../'
