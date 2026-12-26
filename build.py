@@ -109,7 +109,7 @@ def homepage():
     ts=''.join(f'<a class="guide-tile" href="{guidelink("",slug)}">{icon(svg)}<span><strong>{h(title)}</strong><small>{h(desc)}</small></span><span class="tile-arrow" aria-hidden="true">→</span></a>' for slug,svg,title,desc in tiles)
     btns='<button class="filter-btn" type="button" data-category="all" aria-pressed="true">All</button>'+''.join(f'<button class="filter-btn" type="button" data-category="{h(g)}" aria-pressed="false">{h(g)}</button>' for g in GROUPS)
     cards=''.join(modcard(m) for m in MODS)
-    return shell('Aztec Mods Wiki — Minecraft Mod Collection','Official documentation for the Aztec Minecraft mod collection. Explore machine automation, botanical collections, building variants and adventure mods.','','home',f'''
+    return shell('Aztec Mods Wiki: Minecraft Mod Collection','Official documentation for the Aztec Minecraft mod collection. Explore machine automation, botanical collections, building variants and adventure mods.','','home',f'''
     <section class="hero"><div><p class="eyebrow">The Aztec Minecraft Collection</p><h1>Build. Explore.<br><span>Discover More.</span></h1><p>Everything you need to get started with Aztec's Minecraft mods, from compact automation and botanical collections to powerful rings and rare encounters.</p><div class="hero-actions"><a class="btn primary" href="#catalog">Explore All Mods <span class="arrow" aria-hidden="true">↓</span></a><a class="btn outline" href="{guidelink("",'getting-started')}">Start Here <span class="arrow" aria-hidden="true">→</span></a></div></div>{hero_art()}</section>
     <div class="guide-strip" aria-label="Helpful guides">{ts}</div>
     <section id="catalog" aria-labelledby="mods-heading"><div class="section-heading"><h2 id="mods-heading">Explore The Mods</h2><span id="result-count" role="status" aria-live="polite">All {len(MODS)} mods</span></div>
@@ -151,7 +151,7 @@ def modpage(m):
     related=''.join(f'<a href="{modlink(p,s)}" class="related-card">Aztec’s {h(MOD_BY_SLUG[s]["name"])} <span>{h(MOD_BY_SLUG[s]["category"])} →</span></a>' for s in m['related'])
     contents=[('overview','Overview'),('getting-started','Getting Started')]+[(x['id'],x['title']) for x in m['sections']]+[('installation-compatibility','Installation & Compatibility'),('related','Related Mods')]
     toc=''.join(f'<a href="#{h(id)}">{h(title)}</a>' for id,title in contents)
-    return shell(f'Aztec’s {m["name"]} — Aztec Wiki',m['summary'],p,m['slug'],f'''
+    return shell(f'Aztec’s {m["name"]}: Aztec Wiki',m['summary'],p,m['slug'],f'''
     {breadcrumb(p,m['name'],m['category'])}<div class="article-grid"><article class="article"><header class="article-header"><p class="eyebrow">{h(m['category'])} &nbsp;·&nbsp; Mod Documentation</p><h1>Aztec’s {h(m['name'])}</h1><p class="lead">{h(m['summary'])}</p><div class="article-actions">{action}<a href="{guidelink(p,'compatibility')}" class="btn light">Installation Guide →</a></div>{art(m,p)}</header>
     <div class="notice {'upcoming' if not current else ''}"><strong>{'Release Status:' if current else 'Upcoming Release:'}</strong> {h(avail)}</div>
     <section><h2 id="overview">Overview</h2><p>{h(m['overview'])}</p></section>
@@ -160,7 +160,7 @@ def modpage(m):
     <section><h2 id="related">Related Mods</h2><div class="related-list">{related}</div></section></article><aside class="toc" aria-label="On this page"><h2>On This Page</h2>{toc}</aside></div>''')
 def guidepage(slug,title,description,body):
     p='../../'
-    return shell(f'{title} — Aztec Wiki',description,p,slug,f'{breadcrumb(p,title)}<article class="guide"><header class="guide-header"><p class="eyebrow">Player Guides</p><h1>{h(title)}</h1><p class="lead">{h(description)}</p></header>{body}</article>')
+    return shell(f'{title}: Aztec Wiki',description,p,slug,f'{breadcrumb(p,title)}<article class="guide"><header class="guide-header"><p class="eyebrow">Player Guides</p><h1>{h(title)}</h1><p class="lead">{h(description)}</p></header>{body}</article>')
 def make_guides():
     p='../../'
     d={}
@@ -199,6 +199,6 @@ write(Path('index.html'),homepage())
 for mod in MODS:write(Path('mods')/mod['slug']/'index.html',modpage(mod))
 for slug,page in make_guides().items():write(Path('guides')/slug/'index.html',page)
 write(Path('assets/favicon.svg'),emblem().replace('<svg width','<svg xmlns="http://www.w3.org/2000/svg" width',1))
-write(Path('404.html'),shell('Page Not Found — Aztec Wiki','Return to the Aztec Mods Wiki.','./','none','<section class="guide"><h1>Page Not Found</h1><p>This page may have moved. <a href="./">Browse the mod catalog</a>.</p></section>'))
+write(Path('404.html'),shell('Page Not Found: Aztec Wiki','Return to the Aztec Mods Wiki.','./','none','<section class="guide"><h1>Page Not Found</h1><p>This page may have moved. <a href="./">Browse the mod catalog</a>.</p></section>'))
 write(Path('.nojekyll'),'')
 print('Built',len(list(ROOT.glob('**/index.html'))),'pages plus 404')
