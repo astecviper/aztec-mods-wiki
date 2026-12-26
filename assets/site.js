@@ -57,13 +57,13 @@
       const terms=normalize(itemField.value).trim().split(/\s+/).filter(Boolean);
       let visible=0;
       for(const card of itemCards){
-        const ok=(!kindField||kindField.value==='all'||kindField.value===card.dataset.kind)&&(!modField||modField.value==='all'||modField.value===card.dataset.mod)&&terms.every(t=>normalize(card.dataset.search||'').includes(t));
+        const ok=(!kindField||kindField.value==='all'||kindField.value===card.dataset.kind)&&(!modField||modField.value==='all'||modField.value===card.dataset.mod)&&statusOk(card)&&terms.every(t=>normalize(card.dataset.search||'').includes(t));
         showCard(card,ok);if(ok)visible++;
       }
       itemCount.textContent=visible+' of '+itemCards.length+' entries';
       itemEmpty.hidden=visible!==0;
     }
-    itemField.addEventListener('input',filterItems);kindField?.addEventListener('change',filterItems);modField?.addEventListener('change',filterItems);
+    const statusField=document.getElementById('item-status');function statusOk(card){if(!statusField||statusField.value==='all')return true;const label=(card.querySelector('.item-card-status')||{}).textContent||card.dataset.search||'';if(statusField.value==='legacy')return label.includes('Legacy');if(statusField.value==='upcoming')return label.includes('Upcoming');return label.includes('Published');}itemField.addEventListener('input',filterItems);kindField?.addEventListener('change',filterItems);modField?.addEventListener('change',filterItems);statusField?.addEventListener('change',filterItems);
     document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();itemField.focus();}if(e.key==='Escape'&&document.activeElement===itemField){itemField.value='';filterItems();}});
     filterItems();
   }
@@ -73,7 +73,7 @@
   }
   // If a CDN asset becomes unavailable, retain its non-deceptive illustrated fallback.
   for(const img of document.querySelectorAll('.art img')){
-    const fail=()=>{img.style.display='none';};
+    const fail=()=>{img.style.display='none';img.closest('.art')?.classList.add('art-failed');};
     img.addEventListener('error',fail);if(img.complete&&img.naturalWidth===0)fail();
   }
   const sections=[...document.querySelectorAll('article h2[id]')];
@@ -82,4 +82,23 @@
     const update=()=>{let current=sections[0].id;for(const s of sections)if(s.getBoundingClientRect().top<=120)current=s.id;for(const a of links){if(a.hash==='#'+current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');}};
     document.addEventListener('scroll',update,{passive:true});update();
   }
+
+  const wikiField=document.getElementById('wiki-search');
+  if(wikiField){
+    const results=document.getElementById('wiki-search-results');
+    const count=document.getElementById('wiki-search-count');
+    const prefix=wikiField.closest('main')? '../' : '';
+    fetch(prefix+'assets/search-index.json').then(r=>r.json()).then(index=>{
+      function run(){
+        const terms=normalize(wikiField.value).trim().split(/\s+/).filter(Boolean);
+        if(!terms.length){results.innerHTML='';count.textContent='Type to search.';return;}
+        const hits=index.filter(item=>terms.every(t=>normalize(item.title+' '+item.text).includes(t))).slice(0,80);
+        count.textContent=hits.length+' result'+(hits.length===1?'':'s');
+        results.innerHTML=hits.map(item=>'<a href="'+prefix+item.url+'"><strong>'+item.title+'</strong><small>'+item.url+'</small></a>').join('');
+      }
+      wikiField.addEventListener('input',run);
+      document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==wikiField&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();wikiField.focus();}});
+    }).catch(()=>{count.textContent='Search index could not be loaded. Open this preview through a local web server.';});
+  }
 })();
+
