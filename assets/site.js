@@ -45,6 +45,183 @@
     });
     filter();
   }
+
+  function optionId(selectId,value){return selectId+'-opt-'+value;}
+  function enhanceNativeSelect(select){
+    if(!select||select.dataset.enhanced==='true')return;
+    const wrap=select.closest('.select-filter')||select.parentElement;
+    const selectId=select.id;
+    if(!selectId||!wrap)return;
+    const labelText=(wrap.childNodes[0]&&wrap.childNodes[0].textContent||select.getAttribute('aria-label')||'Filter').trim();
+    const labelId=selectId+'-label';
+    const buttonId=selectId+'-button';
+    const listId=selectId+'-list';
+    const selected=select.selectedOptions[0]||select.options[0];
+    const holder=document.createElement('div');
+    holder.className=wrap.classList.contains('select-filter')?'select-filter':'select-filter';
+    const label=document.createElement('span');
+    label.className='select-filter-label';
+    label.id=labelId;
+    label.textContent=labelText.replace(selected?selected.textContent:'','').trim()||labelText;
+    const menu=document.createElement('div');
+    menu.className='menu-select';
+    const input=document.createElement('input');
+    input.type='hidden';
+    input.id=selectId;
+    input.value=select.value;
+    const button=document.createElement('button');
+    button.type='button';
+    button.className='menu-select-button';
+    button.id=buttonId;
+    button.setAttribute('aria-haspopup','listbox');
+    button.setAttribute('aria-expanded','false');
+    button.setAttribute('aria-controls',listId);
+    button.setAttribute('aria-labelledby',labelId+' '+buttonId+'-value');
+    const valueEl=document.createElement('span');
+    valueEl.className='menu-select-value';
+    valueEl.id=buttonId+'-value';
+    valueEl.textContent=selected?selected.textContent:'';
+    button.append(valueEl);
+    const list=document.createElement('ul');
+    list.className='menu-select-list';
+    list.id=listId;
+    list.setAttribute('role','listbox');
+    list.hidden=true;
+    list.tabIndex=-1;
+    list.setAttribute('aria-labelledby',labelId);
+    for(const option of select.options){
+      const item=document.createElement('li');
+      item.setAttribute('role','option');
+      item.id=optionId(selectId,option.value);
+      item.dataset.value=option.value;
+      item.setAttribute('aria-selected',String(option.value===select.value));
+      item.textContent=option.textContent;
+      list.append(item);
+    }
+    menu.append(input,button,list);
+    holder.append(label,menu);
+    wrap.replaceWith(holder);
+    select.dataset.enhanced='true';
+  }
+  for(const select of document.querySelectorAll('.select-filter select, select#item-status, select#item-mod, select#item-kind'))enhanceNativeSelect(select);
+
+  const menuSelects=[...document.querySelectorAll('.menu-select')];
+  let openMenu=null;
+  function menuParts(menu){
+    return {
+      input:menu.querySelector('input[type="hidden"]'),
+      button:menu.querySelector('.menu-select-button'),
+      list:menu.querySelector('.menu-select-list'),
+      valueEl:menu.querySelector('.menu-select-value'),
+      options:[...menu.querySelectorAll('[role="option"]')]
+    };
+  }
+  function setActive(menu,option){
+    const {list,options}=menuParts(menu);
+    for(const item of options)item.classList.toggle('is-active',item===option);
+    if(option){
+      list.setAttribute('aria-activedescendant',option.id);
+      option.scrollIntoView({block:'nearest'});
+    }else list.removeAttribute('aria-activedescendant');
+  }
+  function closeMenu(menu,restoreFocus){
+    if(!menu)return;
+    const {button,list}=menuParts(menu);
+    list.hidden=true;
+    button.setAttribute('aria-expanded','false');
+    menu.classList.remove('is-open');
+    if(openMenu===menu)openMenu=null;
+    if(restoreFocus)button.focus();
+  }
+  function openMenuSelect(menu,prefer){
+    if(openMenu&&openMenu!==menu)closeMenu(openMenu,false);
+    const {button,list,input,options}=menuParts(menu);
+    list.hidden=false;
+    button.setAttribute('aria-expanded','true');
+    menu.classList.add('is-open');
+    openMenu=menu;
+    const current=options.find(option=>option.dataset.value===input.value)||options[0];
+    setActive(menu,prefer||current);
+    list.focus();
+  }
+  function chooseOption(menu,option){
+    if(!option)return;
+    const {input,valueEl,options}=menuParts(menu);
+    const next=option.dataset.value;
+    const changed=input.value!==next;
+    input.value=next;
+    valueEl.textContent=option.textContent;
+    for(const item of options)item.setAttribute('aria-selected',String(item===option));
+    closeMenu(menu,true);
+    if(changed)input.dispatchEvent(new Event('change',{bubbles:true}));
+  }
+  function moveActive(menu,delta){
+    const {list,options}=menuParts(menu);
+    const current=options.find(option=>option.id===list.getAttribute('aria-activedescendant'))||options.find(option=>option.getAttribute('aria-selected')==='true')||options[0];
+    const index=Math.max(0,options.indexOf(current));
+    const next=options[Math.min(options.length-1,Math.max(0,index+delta))];
+    setActive(menu,next);
+  }
+  for(const menu of menuSelects){
+    const {button,list,options,input}=menuParts(menu);
+    if(!button||!list||!input)continue;
+    const longest=Math.max(0,...options.map(option=>option.textContent.length));
+    button.style.minWidth=(longest+4)+'ch';
+    button.addEventListener('click',()=>{
+      if(openMenu===menu)closeMenu(menu,true);
+      else openMenuSelect(menu);
+    });
+    button.addEventListener('keydown',e=>{
+      if(e.key==='ArrowDown'||e.key==='ArrowUp'||e.key==='Enter'||e.key===' '){
+        e.preventDefault();
+        openMenuSelect(menu);
+        if(e.key==='ArrowUp')moveActive(menu,-1);
+        if(e.key==='ArrowDown')moveActive(menu,1);
+      }
+    });
+    list.addEventListener('keydown',e=>{
+      if(e.key==='Escape'){e.preventDefault();closeMenu(menu,true);return;}
+      if(e.key==='Tab'){closeMenu(menu,false);return;}
+      if(e.key==='ArrowDown'){e.preventDefault();moveActive(menu,1);return;}
+      if(e.key==='ArrowUp'){e.preventDefault();moveActive(menu,-1);return;}
+      if(e.key==='Home'){e.preventDefault();setActive(menu,options[0]);return;}
+      if(e.key==='End'){e.preventDefault();setActive(menu,options[options.length-1]);return;}
+      if(e.key==='Enter'||e.key===' '){
+        e.preventDefault();
+        const active=options.find(option=>option.id===list.getAttribute('aria-activedescendant'));
+        chooseOption(menu,active);
+        return;
+      }
+      if(e.key.length===1&&!e.ctrlKey&&!e.metaKey&&!e.altKey){
+        const needle=e.key.toLowerCase();
+        const start=options.findIndex(option=>option.id===list.getAttribute('aria-activedescendant'));
+        const ordered=options.slice(start+1).concat(options.slice(0,start+1));
+        const match=ordered.find(option=>option.textContent.toLowerCase().startsWith(needle));
+        if(match){e.preventDefault();setActive(menu,match);}
+      }
+    });
+    list.addEventListener('click',e=>{
+      const option=e.target.closest('[role="option"]');
+      if(option)chooseOption(menu,option);
+    });
+    list.addEventListener('mousemove',e=>{
+      const option=e.target.closest('[role="option"]');
+      if(option)setActive(menu,option);
+    });
+  }
+  document.addEventListener('click',e=>{
+    if(openMenu&&!openMenu.contains(e.target))closeMenu(openMenu,false);
+  });
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&openMenu){e.preventDefault();closeMenu(openMenu,true);}
+  });
+
+  function typingTarget(el){
+    if(!el)return false;
+    if(['INPUT','TEXTAREA','SELECT'].includes(el.tagName))return true;
+    return Boolean(el.closest&&el.closest('.menu-select'));
+  }
+
   // Registry index: searchable by display name, full registry ID, mod, and type.
   const itemField=document.getElementById('item-search');
   if(itemField){
@@ -64,7 +241,7 @@
       itemEmpty.hidden=visible!==0;
     }
     const statusField=document.getElementById('item-status');function statusOk(card){if(!statusField||statusField.value==='all')return true;const label=(card.querySelector('.item-card-status')||{}).textContent||card.dataset.search||'';if(statusField.value==='legacy')return label.includes('Legacy');if(statusField.value==='upcoming')return label.includes('Upcoming');return label.includes('Published');}itemField.addEventListener('input',filterItems);kindField?.addEventListener('change',filterItems);modField?.addEventListener('change',filterItems);statusField?.addEventListener('change',filterItems);
-    document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();itemField.focus();}if(e.key==='Escape'&&document.activeElement===itemField){itemField.value='';filterItems();}});
+    document.addEventListener('keydown',e=>{if(e.key==='/'&&!typingTarget(document.activeElement)&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();itemField.focus();}if(e.key==='Escape'&&document.activeElement===itemField){itemField.value='';filterItems();}});
     filterItems();
   }
   for(const img of document.querySelectorAll('.pixel-item')){
@@ -97,8 +274,7 @@
         results.innerHTML=hits.map(item=>'<a href="'+prefix+item.url+'"><strong>'+item.title+'</strong><small>'+item.url+'</small></a>').join('');
       }
       wikiField.addEventListener('input',run);
-      document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==wikiField&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();wikiField.focus();}});
+      document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==wikiField&&!typingTarget(document.activeElement)){e.preventDefault();wikiField.focus();}});
     }).catch(()=>{count.textContent='Search index could not be loaded. Open this preview through a local web server.';});
   }
 })();
-
