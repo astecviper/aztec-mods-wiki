@@ -28,7 +28,7 @@
       {
         "id": "carbon-kiln",
         "title": "Carbon Kiln And Refined Carbon",
-        "paragraph": "The next Core update introduces the Carbon Kiln and Refined Carbon as Core-owned content. They are available with the matching Core update alone, without Upgraded Furnaces or Void Miner. Both compatible machines and vanilla furnaces can burn the refined fuel.",
+        "paragraph": "Core 1.2.0 introduces the Carbon Kiln and Refined Carbon as Core-owned content, now available on CurseForge. They work with Core 1.2.0 alone, without Upgraded Furnaces or Void Miner. Vanilla furnaces and compatible versions of the other machines can burn the refined fuel.",
         "table": {
           "head": [
             "Kiln Tier",
@@ -67,8 +67,8 @@
           "Shared Fuel Efficiency Upgrades I–V extend each iron nugget to 5, 6, 8, 10 and 12 batches respectively.",
           "The Carbon Kiln itself qualifies Core to show both Speed and Fuel Efficiency I–V in the upgrade catalog, even without Upgraded Furnaces or Void Miner. Unrelated consumer-only upgrades remain conditional.",
           "Refined Carbon provides 9,600 fuel ticks (48 standard furnace smelts). Craft nine into a Refined Carbon Block for 86,400 ticks (432 standard furnace smelts), or craft the block back into nine Refined Carbon. These are base values before consumer-machine upgrades.",
-          "Core 1.2.0 is planned, not released. If you have Botanical Paintings, Decorative Pots, Keepsake Totems or Wild World installed, update any of those installed mods together to matching Core 1.2.0-compatible files. Earlier exact Core 1.1.0-pinned builds do not accept Core 1.2.0. Wait if the matching updates are not available.",
-          "Forward migration and restart of existing Core-based saves were verified in the staged native NeoForge tests. Back up before updating and verify a copy of your own world first. Do not downgrade Core after placing a Carbon Kiln or storing Refined Carbon or a Refined Carbon Block: older Core versions do not recognize the new registry IDs. To return to the old version, restore your untouched pre-update backup instead of opening the upgraded world."
+          "Core 1.2.0 is released. If you have Botanical Paintings, Decorative Pots, Keepsake Totems or Wild World installed, keep your current matching Core 1.1.0 set until the corresponding compatible updates are publicly available. Earlier exact Core 1.1.0-pinned builds do not accept Core 1.2.0.",
+          "Forward migration and restart of existing Core-based saves were verified across all 26 supported Minecraft and loader profiles. Back up before updating and verify a copy of your own world first. Do not downgrade Core after placing a Carbon Kiln or storing Refined Carbon or a Refined Carbon Block: older Core versions do not recognize the new registry IDs. To return to the old version, restore your untouched pre-update backup instead of opening the upgraded world."
         ],
         "links": [
           {
@@ -228,6 +228,18 @@
         ]
       },
       {
+        "id": "learn-new-items",
+        "title": "Learn New Items",
+        "paragraph": "Sorting System 1.1.3 adds an optional per-container Learn New Items setting. It is off by default. Enable it in the individual linked chest settings to teach that destination filter when you successfully deposit an item manually.",
+        "bullets": [
+          "Learning adds new item types to the existing filter; it does not replace the filter or remove entries.",
+          "Hoppers, sorting conduits and extraction conduits do not teach the filter. An unsuccessful deposit or removing an item does not add a rule.",
+          "A recognized double chest shares one setting and filter across both halves. The setting and learned filters persist after saving and reloading.",
+          "Overflow destinations and incompatible explicit cable allow filters cannot learn automatically; their existing rules are preserved. Use the on-screen guidance to resolve the setting.",
+          "Sorting System 1.1.3 is available for the supported 26.x combinations and was tested with both Core 1.1.0 and 1.2.0. Keep the rest of your installed mod set compatible."
+        ]
+      },
+      {
         "id": "mod-compatibility",
         "title": "Modded Storage Compatibility",
         "paragraph": "Recent builds include support for Sophisticated Storage, including double chests and tiered containers where supported. The correct storage inventory must be recognized as one container before configuring it.",
@@ -369,13 +381,13 @@
       {
         "id": "refined-carbon-fuel",
         "title": "Carbon Kiln And Refined Carbon Fuel",
-        "paragraph": "The next Core update introduces the Carbon Kiln, a separate workstation for turning coal or charcoal into Refined Carbon. The station belongs to Core rather than to Upgraded Furnaces, and does not require Void Miner.",
+        "paragraph": "Core 1.2.0 now provides the Carbon Kiln, a separate workstation for turning coal or charcoal into Refined Carbon. The station belongs to Core rather than to Upgraded Furnaces. The matching Upgraded Furnaces 1.0.2 update is awaiting public release; the instructions below describe that compatible set.",
         "bullets": [
           "Craft a Carbon Kiln using the matching Core release. Add coal or charcoal to its input slots and iron nuggets to its single charge slot, then collect the Refined Carbon from its output.",
           "Place Refined Carbon or a Refined Carbon Block into the upgraded furnace's normal fuel slot. Their base fuel values are 9,600 and 86,400 ticks respectively (48 and 432 standard furnace smelts).",
           "Your upgraded furnace's applicable speed and fuel-efficiency upgrades affect its actual smelting throughput and fuel usage. Kiln upgrades affect refining separately.",
-          "Planned Core 1.2.0 is not released. If installed, Botanical Paintings, Decorative Pots, Keepsake Totems and Wild World need their matching compatible updates too; earlier exact Core 1.1.0-pinned files cannot be mixed with Core 1.2.0.",
-          "Back up your world before updating. Forward migration and restart passed staged native NeoForge tests, but once you place a Carbon Kiln or store the new fuel, do not downgrade Core on that save. Older Core does not recognize these new IDs; restore your pre-update backup if you need to revert."
+          "Core 1.2.0 is public, but wait until the matching consumer update and any other installed Core 1.2.0-compatible updates are available. Earlier exact Core 1.1.0-pinned files cannot be mixed with Core 1.2.0.",
+          "Back up your world before updating. Forward migration and restart passed qualification across all 26 supported Minecraft and loader profiles, but once you place a Carbon Kiln or store the new fuel, do not downgrade Core on that save. Older Core does not recognize these new IDs; restore your pre-update backup if you need to revert."
         ],
         "links": [
           {
@@ -504,13 +516,13 @@
       {
         "id": "refined-carbon-fuel",
         "title": "Carbon Kiln And Refined Carbon Fuel",
-        "paragraph": "The next Core update adds the Carbon Kiln and Refined Carbon. They appear with the matching Core update, even if Upgraded Furnaces is not installed, so a setup with just Void Miner and its required Core can refine and use the same fuel.",
+        "paragraph": "Core 1.2.0 now provides the Carbon Kiln and Refined Carbon. Once the compatible Void Miner 1.0.1 release is public, a setup with just Void Miner and its required Core can refine and use the same fuel. Void Miner is still awaiting moderation; the instructions below describe the qualified upcoming release.",
         "bullets": [
           "Use the Core-owned Carbon Kiln with coal or charcoal in its input slots and iron nuggets in its single charge slot. Collect its Refined Carbon, then place the fuel or Refined Carbon Block in any of the miner's ten fuel slots.",
           "Refined Carbon provides 9,600 base fuel ticks; the Refined Carbon Block provides 86,400. These are fuel-duration values, not fixed numbers of mined resources.",
           "The miner's own speed and fuel-efficiency upgrades determine actual work performed. A valid receiving inventory below is still required.",
-          "Planned Core 1.2.0 is not released. If installed, Botanical Paintings, Decorative Pots, Keepsake Totems and Wild World need their matching compatible updates too; earlier exact Core 1.1.0-pinned files cannot be mixed with Core 1.2.0.",
-          "Back up your world before updating. Forward migration and restart passed staged native NeoForge tests, but once you place a Carbon Kiln or store the new fuel, do not downgrade Core on that save. Older Core does not recognize these new IDs; restore your pre-update backup if you need to revert."
+          "Core 1.2.0 is public, but wait until the matching consumer update and any other installed Core 1.2.0-compatible updates are available. Earlier exact Core 1.1.0-pinned files cannot be mixed with Core 1.2.0.",
+          "Back up your world before updating. Forward migration and restart passed qualification across all 26 supported Minecraft and loader profiles, but once you place a Carbon Kiln or store the new fuel, do not downgrade Core on that save. Older Core does not recognize these new IDs; restore your pre-update backup if you need to revert."
         ],
         "links": [
           {
