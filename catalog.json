@@ -429,13 +429,13 @@
     "slug": "void-miner",
     "name": "Void Miner",
     "category": "Automation",
-    "status": "upcoming",
+    "status": "core-released",
     "symbol": "void",
     "color": "#d4abf5",
     "cf": "aztecs-void-miner",
     "art": "https://media.forgecdn.net/attachments/description/1896303/description_916b7364-43ec-4a5b-b974-b8349926f184.gif",
     "summary": "Fuel a compact portal-powered miner to discover stone, ores, gems and mineral formations.",
-    "overview": "Void Miner is a planned mid-to-late-game machine. It simulates mining a resource-bearing dimension and deposits its output into the inventory below. With a compatible Nether upgrade, it can switch to Nether resources.",
+    "overview": "Void Miner is a mid-to-late-game machine. It simulates mining a resource-bearing dimension and deposits its output into the inventory below. With a compatible Nether upgrade, it can switch to Nether resources.",
     "start": [
       "Craft a Void Miner Core, then craft the Void Miner itself.",
       "Place the miner directly above a suitable receiving container. The machine requires an output destination.",
@@ -446,7 +446,7 @@
       {
         "id": "crafting",
         "title": "Crafting The Miner",
-        "paragraph": "The planned recipes deliberately require exploration and harder-to-obtain ingredients. The first recipe uses a Blast Furnace, diamonds and Echo Shards; the second uses Obsidian, Deepslate, Amethyst Shards and the Void Miner Core.",
+        "paragraph": "The recipes deliberately require exploration and harder-to-obtain ingredients. The first recipe uses a Blast Furnace, diamonds and Echo Shards; the second uses Obsidian, Deepslate, Amethyst Shards and the Void Miner Core.",
         "recipes": [
           {
             "title": "Void Miner Core",
@@ -510,18 +510,18 @@
           }
         ],
         "bullets": [
-          "Recipes describe the upcoming qualified release. Verify the recipe in your installed game or recipe viewer when published."
+          "Verify recipes in your installed game or recipe viewer for your exact release."
         ]
       },
       {
         "id": "refined-carbon-fuel",
         "title": "Carbon Kiln And Refined Carbon Fuel",
-        "paragraph": "Core 1.2.0 now provides the Carbon Kiln and Refined Carbon. Void Miner is held and is not a public download. The instructions below describe the held release.",
+        "paragraph": "Core 1.2.0 now provides the Carbon Kiln and Refined Carbon. Void Miner 1.0.1 supports the shared fuel from Core 1.2.0. The Carbon Kiln remains available without Upgraded Furnaces.",
         "bullets": [
           "Use the Core-owned Carbon Kiln with coal or charcoal in its input slots and iron nuggets in its single charge slot. Collect its Refined Carbon, then place the fuel or Refined Carbon Block in any of the miner's ten fuel slots.",
           "Refined Carbon provides 9,600 base fuel ticks; the Refined Carbon Block provides 86,400. These are fuel-duration values, not fixed numbers of mined resources.",
           "The miner's own speed and fuel-efficiency upgrades determine actual work performed. A valid receiving inventory below is still required.",
-          "Core 1.2.0 is public. Void Miner remains held and is not a public download. Older exact Core 1.1.0-pinned files cannot be mixed with Core 1.2.0.",
+          "Core 1.2.0 is public. Void Miner 1.0.1 is public and accepts Refined Carbon and Refined Carbon Blocks with Core 1.2.0. Older exact Core 1.1.0-pinned files cannot be mixed with Core 1.2.0.",
           "Back up your world before updating. Forward migration and restart passed qualification across all 26 supported Minecraft and loader profiles, but once you place a Carbon Kiln or store the new fuel, do not downgrade Core on that save. Older Core does not recognize these new IDs; restore your pre-update backup if you need to revert."
         ],
         "links": [
@@ -581,7 +581,7 @@
       {
         "id": "resources",
         "title": "Resource Formations",
-        "paragraph": "The planned miner can discover related resources together, such as an amethyst geode with calcite rather than only isolated gems. Resource selection is designed to include compatible modded ores and gems. Fortune affects applicable quantity; Luck influences rarity rather than guaranteeing a rare find."
+        "paragraph": "The miner can discover related resources together, such as an amethyst geode with calcite rather than only isolated gems. Resource selection is designed to include compatible modded ores and gems. Fortune affects applicable quantity; Luck influences rarity rather than guaranteeing a rare find."
       },
       {
         "id": "storage",
