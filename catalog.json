@@ -151,7 +151,142 @@
       "sorting-system",
       "upgraded-furnaces",
       "void-miner"
-    ]
+    ],
+    "next_release": {
+      "version": "1.3.0",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "carbon-kiln-automation",
+          "title": "Carbon Kiln: Faster Refining And Automation",
+          "paragraph": "Core 1.3.0 refines four coal or charcoal into one Refined Carbon in 300 ticks (15 seconds) at base speed, compared with 400 ticks (20 seconds) in Core 1.2.0. The iron nugget remains the charge material and the existing fuel-efficiency and speed upgrades still apply.",
+          "bullets": [
+            "Speed I–V reduce the base cycle to 12, 10, 7.5, 6, and 5 seconds respectively at 20 TPS.",
+            "Top: insert coal or charcoal. Horizontal faces: insert iron nuggets. Bottom: extract Refined Carbon. Automation does not take upgrade cards or charge ingredients as finished output.",
+            "Tier I–III add storage rather than parallel refineries. One Refined Carbon burns for 9,600 ticks; nine craft into a block worth 86,400 ticks."
+          ]
+        },
+        {
+          "id": "dimension-upgrades",
+          "title": "Dimension Upgrade Cards",
+          "paragraph": "Core 1.3.0 supplies three shared dimension cards when Void Miner is installed. A card identifies the resource dimension an individual worker searches. Every worker needs a valid card, even in Overworld mode.",
+          "bullets": [
+            "Overworld Dimension Upgrade (aztecs_core:overworld_upgrade); Nether Upgrade (aztecs_core:nether_upgrade); End Dimension Upgrade (aztecs_core:end_upgrade).",
+            "The Nether card retains its existing registry identity. The two new cards are Core-owned items."
+          ],
+          "recipes": [
+            {
+              "title": "Overworld Dimension Upgrade",
+              "cells": [
+                "O",
+                "I",
+                "O",
+                "S",
+                "D",
+                "R",
+                "O",
+                "I",
+                "O"
+              ],
+              "legend": [
+                [
+                  "O",
+                  "Obsidian"
+                ],
+                [
+                  "I",
+                  "Iron Ingot"
+                ],
+                [
+                  "S",
+                  "Stone"
+                ],
+                [
+                  "D",
+                  "Deepslate"
+                ],
+                [
+                  "R",
+                  "Redstone Dust"
+                ]
+              ]
+            },
+            {
+              "title": "Nether Upgrade",
+              "cells": [
+                "O",
+                "B",
+                "O",
+                "Q",
+                "F",
+                "R",
+                "O",
+                "B",
+                "O"
+              ],
+              "legend": [
+                [
+                  "O",
+                  "Obsidian"
+                ],
+                [
+                  "B",
+                  "Blaze Rod"
+                ],
+                [
+                  "Q",
+                  "Block of Quartz"
+                ],
+                [
+                  "F",
+                  "Magma Cream"
+                ],
+                [
+                  "R",
+                  "Redstone Block"
+                ]
+              ]
+            },
+            {
+              "title": "End Dimension Upgrade",
+              "cells": [
+                "O",
+                "B",
+                "O",
+                "Q",
+                "F",
+                "R",
+                "O",
+                "B",
+                "O"
+              ],
+              "legend": [
+                [
+                  "O",
+                  "Obsidian"
+                ],
+                [
+                  "B",
+                  "Ender Pearl"
+                ],
+                [
+                  "Q",
+                  "End Stone"
+                ],
+                [
+                  "F",
+                  "Chorus Fruit"
+                ],
+                [
+                  "R",
+                  "Redstone Block"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "sorting-system",
@@ -255,7 +390,47 @@
       "xp-storage"
     ],
     "art": "assets/cards/sorting-system.gif",
-    "still": "assets/cards/sorting-system-still.png"
+    "still": "assets/cards/sorting-system-still.png",
+    "next_release": {
+      "version": "1.2.0",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "workstation-conduit",
+          "title": "Workstation Conduit",
+          "paragraph": "Sorting System 1.2.0 renames Furnace Cable to Workstation Conduit. Its existing furnace_conduit registry ID and saved connections remain intact. A single conduit can operate the recognized machine’s logical inputs and outputs from any attached face.",
+          "bullets": [
+            "Select the logical input/output group in its settings. Equivalent machine slots are grouped together. Vanilla furnace-family machines expose ingredients, fuel and results; supported Aztec machines expose their appropriate groups.",
+            "Inputs: select valid items in the filter and choose Max Stock or a fixed stock target. Empty input filters insert nothing. The filter uses the same icon grid, drag selection and green selected-state indicator as ordinary container filters.",
+            "Outputs: extract finished results automatically unless a filter limits the results allowed back into storage. Empty output filters allow every valid result. Existing manual/redstone and permission controls still apply.",
+            "Ordinary extraction conduits on recognized machines extract only confirmed bottom-side outputs. Unknown machines are not treated as valid inventories.",
+            "Supported examples include vanilla furnaces, Upgraded Furnaces, Carbon Kilns and the Slick Workbench. Void Miner deposits mined resources directly into a receiving inventory below."
+          ]
+        },
+        {
+          "id": "network-crafting",
+          "title": "Craft With Your Storage Network",
+          "paragraph": "Connect a crafting table to a sorting network to use accessible ingredients from your inventory and connected storage. A stock index makes available recipes appear without waiting for a full item catalog.",
+          "bullets": [
+            "The regular recipe book includes available network ingredients. Network Items opens a searchable list with item icons and quantities.",
+            "Choose a recipe or transfer it into the crafting grid. Ingredients are removed from real inventories once on the server; stale or unavailable stock cannot be duplicated. Named and component-bearing stacks retain their identity.",
+            "The separate nine-slot return inventory below the normal crafting UI feeds the Sorting Barrel’s ordinary queue. It follows its speed, batch, routing, priority, filters, learning and overflow configuration. Unroutable items remain retrievable.",
+            "Optional JEI recipe transfer works with matching supported JEI builds. Use the recipe transfer action at a connected table. Without JEI, the native recipe book works normally. REI and EMI integration is not advertised.",
+            "Eligible unlocked Sophisticated Storage chests, barrels and shulker boxes contribute stock through supported interfaces. Locked or protected storage and upgrade slots do not. A recognized double chest counts once."
+          ]
+        },
+        {
+          "id": "storage-search-and-facades",
+          "title": "Find Items And Identify Facade Covers",
+          "paragraph": "The Storage list searches by item as well as by container name or location. A container matches when it holds the searched item or has that item in its configured filter.",
+          "bullets": [
+            "Use Highlight on a matching storage entry to locate its connected container. No matching containers appears only for an empty result.",
+            "The Facade Cover retains its frame while the center previews the associated block texture, cropped rather than squeezed to fit.",
+            "With Wood Variants installed, matching Sorting Barrel conversions preserve barrel tier, contents and linked settings. Choose the recipe for the available wood finish."
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "xp-storage",
@@ -305,7 +480,25 @@
       "core"
     ],
     "art": "assets/cards/xp-storage.gif",
-    "still": "assets/cards/xp-storage-still.png"
+    "still": "assets/cards/xp-storage-still.png",
+    "next_release": {
+      "version": "1.2.0",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "anvil-nexus",
+          "title": "Use Nexus Experience At An Anvil",
+          "paragraph": "XP Storage 1.2.0 extends the existing enchanting-network permission to nearby anvils. When the appropriate Nexus network is enabled for enchanting, an eligible anvil within the 15-block connection range draws its repair, rename or enchant-combination cost from that network.",
+          "bullets": [
+            "Join or authorize the network first. Private networks retain password and membership protections.",
+            "Enable Use for Enchanting in the network settings; there is no separate Use Nexus toggle at an anvil. The anvil shows the network name, level and experience bar in its header.",
+            "Normal vanilla item combination, level requirements and Too Expensive restrictions remain. Taking a valid result charges the exact XP cost from the network. Player XP is not used for that operation.",
+            "If the linked balance or network becomes unavailable, the operation cannot silently fall back to personal XP. Restore the connection or change the network setting deliberately.",
+            "Enchanting and anvils share the available experience pool; multiple players cannot spend the same XP twice."
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "upgraded-furnaces",
@@ -423,7 +616,23 @@
       "core"
     ],
     "art": "assets/cards/upgraded-furnaces.gif",
-    "still": "assets/cards/upgraded-furnaces-still.png"
+    "still": "assets/cards/upgraded-furnaces-still.png",
+    "next_release": {
+      "version": "1.0.3",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "sided-automation",
+          "title": "Sided Automation And Sorting Networks",
+          "paragraph": "Upgraded Furnaces 1.0.3 exposes sided inventory automation across all six furnace tiers. Higher tiers group the ingredient and result slots behind their respective logical inputs and outputs.",
+          "bullets": [
+            "Top: raw cooking or smelting ingredients. Side faces: furnace fuel, including compatible Refined Carbon. Bottom: finished results from all output slots.",
+            "Upgrade slots are protected; fuel and upgrade items do not act as general output extraction.",
+            "With Sorting System 1.2.0 installed, connect a Workstation Conduit and configure valid input and fuel filters plus automatic finished-output extraction. The mods work independently."
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "void-miner",
@@ -593,7 +802,134 @@
       "core",
       "sorting-system",
       "upgraded-furnaces"
-    ]
+    ],
+    "next_release": {
+      "version": "1.1.0",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "dimension-workers",
+          "title": "Dimension Cards And Parallel Miner Tiers",
+          "paragraph": "Void Miner 1.1.0 requires a crafted dimension card for every active worker, including a Tier I miner working in the Overworld. Each installed card runs an independent cycle and directs its resources to a receiving inventory below.",
+          "bullets": [
+            "Tier I has one card slot, Tier II two, and Tier III three. Workers run simultaneously at normal per-worker processing speed, rather than rotating through the cards.",
+            "All workers share the fuel inventory and installed Speed, Fuel Efficiency, Fortune and Luck upgrades. Each consumes fuel separately and requires a valid card and available output capacity.",
+            "Choose Overworld, Nether or End using the Core 1.3.0 dimension cards. Empty card slots cannot mine; no default Overworld worker is free.",
+            "All tiers retain the ten-slot fuel inventory and shared upgrade row, with additional card slots for higher tiers."
+          ],
+          "table": {
+            "head": [
+              "Tier",
+              "Workers / Slots",
+              "Registry ID"
+            ],
+            "rows": [
+              [
+                "I",
+                "1",
+                "aztecs_void_miner:void_miner"
+              ],
+              [
+                "II",
+                "2",
+                "aztecs_void_miner:void_miner_2"
+              ],
+              [
+                "III",
+                "3",
+                "aztecs_void_miner:void_miner_3"
+              ]
+            ]
+          },
+          "recipes": [
+            {
+              "title": "Void Miner II",
+              "cells": [
+                "O",
+                "E",
+                "O",
+                "D",
+                "M",
+                "D",
+                "O",
+                "E",
+                "O"
+              ],
+              "legend": [
+                [
+                  "O",
+                  "Obsidian"
+                ],
+                [
+                  "E",
+                  "Eye of Ender"
+                ],
+                [
+                  "D",
+                  "Diamond"
+                ],
+                [
+                  "M",
+                  "Void Miner (Tier I)"
+                ]
+              ]
+            },
+            {
+              "title": "Void Miner III",
+              "cells": [
+                "O",
+                "E",
+                "O",
+                "D",
+                "M",
+                "D",
+                "O",
+                "E",
+                "O"
+              ],
+              "legend": [
+                [
+                  "O",
+                  "Crying Obsidian"
+                ],
+                [
+                  "E",
+                  "Echo Shard"
+                ],
+                [
+                  "D",
+                  "Netherite Scrap"
+                ],
+                [
+                  "M",
+                  "Void Miner II"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dimension-resources",
+          "title": "Prospecting Across Vanilla And Modded Biomes",
+          "paragraph": "Prospecting includes eligible ores and gems in registered vanilla and modded biomes associated with the selected dimension. Geode deposits may include mature amethyst clusters and related formations.",
+          "bullets": [
+            "Overworld cards access eligible Overworld materials; Nether cards access eligible Nether ores, including rare Ancient Debris; End cards access End Stone and eligible modded End resources. Unrelated custom dimensions do not leak into these pools.",
+            "Modded ores are selected when the generator or registered biome data exposes an eligible prospecting feature; not every modded generator is detectable.",
+            "Fortune increases applicable output quantities and Luck adjusts rarity. Ancient Debris is a rare Nether result that Fortune does not multiply. Exact yield varies with geological pools, mods and upgrades."
+          ]
+        },
+        {
+          "id": "sided-fuel",
+          "title": "Fuel Input And Shared Output",
+          "paragraph": "Feed valid furnace fuel into the ten fuel slots through the top or horizontal faces. All active workers deposit mined resources into the receiving inventory directly below.",
+          "bullets": [
+            "The bottom face never accepts fuel. It exposes spent fuel remainders where appropriate, not a regular stored mining-result slot.",
+            "Connect sorting storage to the receiving inventory to distribute mined results. A blocked destination pauses useful processing; paid pending output remains stable instead of rolling another item on each retry.",
+            "A Workstation Conduit cannot replace the required receiving inventory."
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "mobworks",
@@ -656,7 +992,23 @@
       "core"
     ],
     "art": "assets/cards/mobworks.gif",
-    "still": "assets/cards/mobworks-still.png"
+    "still": "assets/cards/mobworks-still.png",
+    "next_release": {
+      "version": "1.0.2",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "slick-automation",
+          "title": "Automate The Slick Workbench",
+          "paragraph": "Mobworks 1.0.2 exposes the Slick Workbench’s sided inventory without exposing upgrades.",
+          "bullets": [
+            "Insert an eligible block from the top; extract the completed Slick block from the bottom. Keep Phantom Membranes and available output space ready.",
+            "With Sorting System 1.2.0 installed, use a Workstation Conduit on a recognized Slick Workbench to select valid input filters and route completed blocks back to your network.",
+            "Mob Lure and Mob Reaper already provide searchable mob-selection controls in their own settings, rather than using a separate mob-head filter."
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "tree-pots",
@@ -697,7 +1049,18 @@
       "sorting-system"
     ],
     "art": "assets/cards/tree-pots.gif",
-    "still": "assets/cards/tree-pots-still.png"
+    "still": "assets/cards/tree-pots-still.png",
+    "next_release": {
+      "version": "1.0.7",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "compatibility-update",
+          "title": "Compatibility And Safe Updates",
+          "paragraph": "Tree Pots 1.0.7 aligns Core integration and loader compatibility with the collection. Existing pots retain their growth and harvest mechanics. Install the matching file for your Minecraft and loader version; follow the exact requirements for optional integration."
+        }
+      ]
+    }
   },
   {
     "slug": "decorative-pots",
@@ -741,7 +1104,22 @@
       "tree-pots"
     ],
     "art": "assets/cards/decorative-pots.gif",
-    "still": "assets/cards/decorative-pots-still.png"
+    "still": "assets/cards/decorative-pots-still.png",
+    "next_release": {
+      "version": "1.3.3",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "core-compatibility-update",
+          "title": "Core Compatibility Bridge",
+          "paragraph": "The 1.3.3 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. The bridge accepts compatible Core 1.1.0, 1.2.0 and 1.3.0 combinations on matching qualified Minecraft and loader files.",
+          "bullets": [
+            "Update this mod alongside other installed Aztec mods before moving to Core 1.3.0. Older files may still have exact Core pins, and changing those pins is not a safe substitute for installing the correct release.",
+            "Back up the world before switching versions. Existing content retains its migration paths."
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "botanical-paintings",
@@ -781,7 +1159,22 @@
       "core"
     ],
     "art": "assets/cards/botanical-paintings.gif",
-    "still": "assets/cards/botanical-paintings-still.png"
+    "still": "assets/cards/botanical-paintings-still.png",
+    "next_release": {
+      "version": "1.3.2",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "core-compatibility-update",
+          "title": "Core Compatibility Bridge",
+          "paragraph": "The 1.3.2 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. The bridge accepts compatible Core 1.1.0, 1.2.0 and 1.3.0 combinations on matching qualified Minecraft and loader files.",
+          "bullets": [
+            "Update this mod alongside other installed Aztec mods before moving to Core 1.3.0. Older files may still have exact Core pins, and changing those pins is not a safe substitute for installing the correct release.",
+            "Back up the world before switching versions. Existing content retains its migration paths."
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "wild-world",
@@ -816,7 +1209,22 @@
       "tree-pots"
     ],
     "art": "assets/cards/wild-world.gif",
-    "still": "assets/cards/wild-world-still.png"
+    "still": "assets/cards/wild-world-still.png",
+    "next_release": {
+      "version": "1.3.2",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "core-compatibility-update",
+          "title": "Core Compatibility Bridge",
+          "paragraph": "The 1.3.2 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. The bridge accepts compatible Core 1.1.0, 1.2.0 and 1.3.0 combinations on matching qualified Minecraft and loader files.",
+          "bullets": [
+            "Update this mod alongside other installed Aztec mods before moving to Core 1.3.0. Older files may still have exact Core pins, and changing those pins is not a safe substitute for installing the correct release.",
+            "Back up the world before switching versions. Existing content retains its migration paths."
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "wood-variants",
@@ -859,7 +1267,25 @@
       "decorative-pots",
       "botanical-paintings",
       "sorting-system"
-    ]
+    ],
+    "next_release": {
+      "version": "1.1.0",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "bookshelves",
+          "title": "Wooden Bookshelves That Power Enchanting",
+          "paragraph": "Wood Variants 1.1.0 adds matching bookshelves to the existing wood families. Each gives the same enchanting power as a vanilla bookshelf, so a room built from mixed wood finishes still powers the enchanting table.",
+          "bullets": [
+            "Craft a vanilla Bookshelf with the corresponding wood planks (or Bamboo Planks) to convert it to that finish.",
+            "Oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, pale oak, crimson, warped and bamboo are supported where the wood exists. Poplar is included on Minecraft 26.3 and later where that wood is registered.",
+            "Position shelves as in vanilla: leave the required empty gap around the enchanting table. Each shelf provides one enchanting-power unit. Obstructions can block it.",
+            "Bookshelves drop books unless mined with Silk Touch. The variants use vanilla-style behavior and creative items remain grouped by wood finish.",
+            "With Sorting System installed, supported conversions let all four Sorting Barrel tiers match compatible wood variants without losing linked contents or filters."
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "runebands",
@@ -941,7 +1367,18 @@
       "core"
     ],
     "art": "assets/cards/runebands.gif",
-    "still": "assets/cards/runebands-still.png"
+    "still": "assets/cards/runebands-still.png",
+    "next_release": {
+      "version": "1.2.3",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "compatibility-update",
+          "title": "Core And Combat Compatibility",
+          "paragraph": "Runebands 1.2.3 aligns combat and companion integration with the matching Core build. Existing rings, sockets and companion behavior remain available. Use the compatible accessory/Curios requirement listed for your exact loader; not all loader and accessory versions expose the same APIs."
+        }
+      ]
+    }
   },
   {
     "slug": "cinderspawn",
@@ -985,7 +1422,23 @@
       "core"
     ],
     "art": "assets/cards/cinderspawn.gif",
-    "still": "assets/cards/cinderspawn-still.png"
+    "still": "assets/cards/cinderspawn-still.png",
+    "next_release": {
+      "version": "0.1.4",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "cinderheart-trade",
+          "title": "Trade Spare Cinderhearts",
+          "paragraph": "Cinderspawn 0.1.4 gives spare Cinderhearts a use after reaching the permanent health cap. A Master Cleric can purchase a Cinderheart for 20 emeralds, up to two trades per restock.",
+          "bullets": [
+            "A Master Cleric selects trades from its expanded vanilla pool. Not every Master Cleric will offer this trade.",
+            "The original Cinderheart still grants 2.5 permanent hearts per use, up to four uses (+10 hearts total). Trading a spare heart does not increase the limit.",
+            "The new offer does not replace the full vanilla trade list."
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "keepsake-totems",
@@ -1040,6 +1493,21 @@
       "cinderspawn"
     ],
     "art": "assets/cards/keepsake-totems.gif",
-    "still": "assets/cards/keepsake-totems-still.png"
+    "still": "assets/cards/keepsake-totems-still.png",
+    "next_release": {
+      "version": "1.0.5",
+      "availability": "under-final-validation",
+      "sections": [
+        {
+          "id": "core-compatibility-update",
+          "title": "Core Compatibility Bridge",
+          "paragraph": "The 1.0.5 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. The bridge accepts compatible Core 1.1.0, 1.2.0 and 1.3.0 combinations on matching qualified Minecraft and loader files.",
+          "bullets": [
+            "Update this mod alongside other installed Aztec mods before moving to Core 1.3.0. Older files may still have exact Core pins, and changing those pins is not a safe substitute for installing the correct release.",
+            "Back up the world before switching versions. Existing content retains its migration paths."
+          ]
+        }
+      ]
+    }
   }
 ]

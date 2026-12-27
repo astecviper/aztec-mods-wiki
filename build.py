@@ -102,7 +102,7 @@ def breadcrumb(prefix,last,mid=None):
 def status(m):
     return '<span class="status-tag upcoming">Upcoming Release</span>' if m['status']=='upcoming' else ('<span class="status-tag">Core 1.1.0 Available</span>' if m['status']=='released' else '<span class="status-tag">Core-based Update Available</span>')
 def modcard(m,prefix=''):
-    query=' '.join([m['name'],m['summary'],m['category'],m['overview']]+[x['title']+' '+x.get('paragraph','') for x in m['sections']])
+    query=' '.join([m['name'],m['summary'],m['category'],m['overview']]+[x['title']+' '+x.get('paragraph','') for x in m['sections']+m.get('next_release',{}).get('sections',[])])
     return f'''<a class="mod-card" href="{modlink(prefix,m['slug'])}" data-mod-card data-group="{h(m['category'])}" data-search="{h(query)}">{art(m,prefix)}<div class="card-body"><div class="card-meta"><span class="category-tag">{h(m['category'])}</span>{status(m)}</div><h3>Aztec's {h(m['name'])}</h3><p>{h(m['summary'])}</p><div class="card-link"><span>Read Documentation</span><span aria-hidden="true">→</span></div></div></a>'''
 def homepage():
     tiles=[('getting-started','book','Getting Started','Install and explore your first mod.'),('compatibility','shield','Updating Safely','Versions, Core and world backups.'),('troubleshooting','tools','Need Help?','Common issues and quick checks.')]
@@ -147,14 +147,18 @@ def modpage(m):
     avail=('Core 1.1.0 and 1.2.0 are available on CurseForge. Core 1.2.0 includes Carbon Kilns and Refined Carbon. Botanical Paintings 1.3.1, Decorative Pots 1.3.2, Keepsake Totems 1.0.4, and Wild World 1.3.1 accept Core 1.1.0 or 1.2.0.' if m['status']=='released' else 'Core-dependent releases are available on CurseForge. Older standalone releases remain separate; check the requirements on the specific file.' if current else 'This project is being prepared for its first public release. The documentation describes the upcoming release and the download may not yet be available.')
     action=external(cf(m)+('/files' if current else ''),'View on CurseForge','btn') if current else external(cf(m),'View Project When Available','btn')
     steps=''.join(f'<li>{h(x)}</li>' for x in m['start'])
-    sections=''.join(section(s) for s in m['sections'])
+    next_release=m.get('next_release',{})
+    release_sections=next_release.get('sections',[])
+    version=next_release.get('version','')
+    next_notice=(f'<div class="notice"><strong>Release {h(version)} Guide:</strong> This guide includes the full {h(version)} update below. It is undergoing final compatibility validation and is not yet publicly released; check the current file requirements.</div>' if next_release.get('availability')=='under-final-validation' else '')
+    sections=''.join(section(s) for s in m['sections']+release_sections)
     related=''.join(f'<a href="{modlink(p,s)}" class="related-card">Aztec’s {h(MOD_BY_SLUG[s]["name"])} <span>{h(MOD_BY_SLUG[s]["category"])} →</span></a>' for s in m['related'])
-    contents=[('overview','Overview'),('getting-started','Getting Started')]+[(x['id'],x['title']) for x in m['sections']]+[('installation-compatibility','Installation & Compatibility'),('related','Related Mods')]
+    contents=[('overview','Overview'),('getting-started','Getting Started')]+[(x['id'],x['title']) for x in m['sections']+release_sections]+[('installation-compatibility','Installation & Compatibility'),('related','Related Mods')]
     toc=''.join(f'<a href="#{h(id)}">{h(title)}</a>' for id,title in contents)
     return shell(f'Aztec’s {m["name"]}: Aztec Wiki',m['summary'],p,m['slug'],f'''
     {breadcrumb(p,m['name'],m['category'])}<div class="article-grid"><article class="article"><header class="article-header"><p class="eyebrow">{h(m['category'])} &nbsp;·&nbsp; Mod Documentation</p><h1>Aztec’s {h(m['name'])}</h1><p class="lead">{h(m['summary'])}</p><div class="article-actions">{action}<a href="{guidelink(p,'compatibility')}" class="btn light">Installation Guide →</a></div>{art(m,p)}</header>
     <div class="notice {'upcoming' if not current else ''}"><strong>{'Release Status:' if current else 'Upcoming Release:'}</strong> {h(avail)}</div>
-    <section><h2 id="overview">Overview</h2><p>{h(m['overview'])}</p></section>
+    {next_notice}<section><h2 id="overview">Overview</h2><p>{h(m['overview'])}</p></section>
     <section><h2 id="getting-started">Getting Started</h2><ol class="steps">{steps}</ol></section>{sections}
     <section><h2 id="installation-compatibility">Installation And Compatibility</h2><p>Use a mod file matching your Minecraft version, mod loader and server/client setup. Earlier standalone files can have different dependencies from the current Core-required releases.</p><p>Before migrating an existing world to the Core-based portfolio, create a backup and update all installed Aztec mods together to a matching release. See our <a href="{guidelink(p,'compatibility')}">compatibility guide</a> for details.</p></section>
     <section><h2 id="related">Related Mods</h2><div class="related-list">{related}</div></section></article><aside class="toc" aria-label="On this page"><h2>On This Page</h2>{toc}</aside></div>''')
