@@ -472,12 +472,36 @@
         "id": "integration",
         "title": "Compatible Machines",
         "paragraph": "Compatible Upgraded Furnaces and Mobworks' Mob Reaper can optionally deposit XP to a Nexus network. Select the existing network through each machine's network controls."
+      },
+      {
+        "id": "experience-tether",
+        "title": "Experience Tether Ring And XP Storage",
+        "paragraph": "The Experience Tether Ring from Runebands sends collected experience orbs directly into a linked ordinary XP Obelisk while the ring is equipped. XP Storage must be installed alongside Runebands. The ring links to the normal XP Obelisk block, not a Nexus XP Obelisk or a Nexus network.",
+        "bullets": [
+          "Hold the Experience Tether Ring and use it on an XP Obelisk to link it. The item tooltip shows the linked block’s coordinates and dimension; use the ring on another ordinary XP Obelisk to change its link.",
+          "Equip the linked ring in an available ring slot, then collect XP orbs as usual. Successful deposits go to the obelisk instead of the player’s experience bar; the ring does not move XP already stored in the player.",
+          "The linked block must remain present, loaded and able to accept the XP. The link can reach another dimension if the destination chunk is already loaded; it does not force-load chunks. If the link is unusable or the destination cannot accept the full deposit, normal XP pickup is retained."
+        ],
+        "links": [
+          {
+            "slug": "runebands",
+            "namespace": "aztecs_runebands",
+            "item": "experience_tether_ring",
+            "label": "Experience Tether Ring item guide"
+          },
+          {
+            "slug": "runebands",
+            "anchor": "experience-tether",
+            "label": "Runebands integration guide"
+          }
+        ]
       }
     ],
     "related": [
       "upgraded-furnaces",
       "mobworks",
-      "core"
+      "core",
+      "runebands"
     ],
     "art": "assets/cards/xp-storage.gif",
     "still": "assets/cards/xp-storage-still.png",
@@ -1359,12 +1383,36 @@
         "id": "movement",
         "title": "Water Walking",
         "paragraph": "Water Walking helps you traverse water. A recent correction permits safe water entry on a sufficiently long fall, allowing the water to cushion that landing rather than forcibly holding the player at its surface."
+      },
+      {
+        "id": "experience-tether",
+        "title": "Experience Tether Ring And XP Storage",
+        "paragraph": "The Experience Tether Ring from Runebands sends collected experience orbs directly into a linked ordinary XP Obelisk while the ring is equipped. XP Storage must be installed alongside Runebands. The ring links to the normal XP Obelisk block, not a Nexus XP Obelisk or a Nexus network.",
+        "bullets": [
+          "Hold the Experience Tether Ring and use it on an XP Obelisk to link it. The item tooltip shows the linked block’s coordinates and dimension; use the ring on another ordinary XP Obelisk to change its link.",
+          "Equip the linked ring in an available ring slot, then collect XP orbs as usual. Successful deposits go to the obelisk instead of the player’s experience bar; the ring does not move XP already stored in the player.",
+          "The linked block must remain present, loaded and able to accept the XP. The link can reach another dimension if the destination chunk is already loaded; it does not force-load chunks. If the link is unusable or the destination cannot accept the full deposit, normal XP pickup is retained."
+        ],
+        "links": [
+          {
+            "slug": "runebands",
+            "namespace": "aztecs_runebands",
+            "item": "experience_tether_ring",
+            "label": "Experience Tether Ring item guide"
+          },
+          {
+            "slug": "xp-storage",
+            "anchor": "experience-tether",
+            "label": "XP Storage integration guide"
+          }
+        ]
       }
     ],
     "related": [
       "cinderspawn",
       "keepsake-totems",
-      "core"
+      "core",
+      "xp-storage"
     ],
     "art": "assets/cards/runebands.gif",
     "still": "assets/cards/runebands-still.png",
