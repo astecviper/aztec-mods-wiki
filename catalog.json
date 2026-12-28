@@ -154,7 +154,7 @@
     ],
     "next_release": {
       "version": "1.3.0",
-      "availability": "under-final-validation",
+      "availability": "rolling-out",
       "sections": [
         {
           "id": "carbon-kiln-automation",
@@ -285,7 +285,20 @@
             }
           ]
         }
-      ]
+      ],
+      "public_targets": [
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666479,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666479",
+          "sha256": "2e77047455acecb7290549f0c2f8f8da4ab3c32e5e22ed150a60eb1e6fa59182"
+        }
+      ],
+      "remaining": "Other Core 1.3.0 builds are pending; new dependent versions remain pending."
     }
   },
   {
@@ -1124,7 +1137,7 @@
       {
         "id": "core-compatibility-update",
         "title": "Core Compatibility Bridge",
-        "paragraph": "The 1.3.3 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is not yet public.",
+        "paragraph": "The 1.3.3 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending.",
         "bullets": [
           "Update this mod alongside other installed Aztec mods before moving to Core 1.3.0. Older files may still have exact Core pins, and changing those pins is not a safe substitute for installing the correct release.",
           "Back up the world before switching versions. Existing content retains its migration paths.",
@@ -1144,7 +1157,7 @@
       "availability": "public",
       "count": 21,
       "target_scope": "The release has 21 public JARs: seven Fabric targets (shared with Quilt through 26.3), seven Forge and seven NeoForge. Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 are covered on Fabric, Forge and NeoForge; Quilt 26.4 and 26.4.1 are excluded.",
-      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is not yet public."
+      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending."
     }
   },
   {
@@ -1181,7 +1194,7 @@
       {
         "id": "core-compatibility-update",
         "title": "Core Compatibility Bridge",
-        "paragraph": "The 1.3.2 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is not yet public.",
+        "paragraph": "The 1.3.2 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending.",
         "bullets": [
           "Update this mod alongside other installed Aztec mods before moving to Core 1.3.0. Older files may still have exact Core pins, and changing those pins is not a safe substitute for installing the correct release.",
           "Back up the world before switching versions. Existing content retains its migration paths.",
@@ -1201,7 +1214,7 @@
       "availability": "public",
       "count": 21,
       "target_scope": "The release has 21 public JARs: seven Fabric targets (shared with Quilt through 26.3), seven Forge and seven NeoForge. Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 are covered on Fabric, Forge and NeoForge; Quilt 26.4 and 26.4.1 are excluded.",
-      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is not yet public."
+      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending."
     }
   },
   {
@@ -1233,7 +1246,7 @@
       {
         "id": "core-compatibility-update",
         "title": "Core Compatibility Bridge",
-        "paragraph": "The 1.3.2 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is not yet public.",
+        "paragraph": "The 1.3.2 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending.",
         "bullets": [
           "Update this mod alongside other installed Aztec mods before moving to Core 1.3.0. Older files may still have exact Core pins, and changing those pins is not a safe substitute for installing the correct release.",
           "Back up the world before switching versions. Existing content retains its migration paths.",
@@ -1253,7 +1266,7 @@
       "availability": "public",
       "count": 21,
       "target_scope": "The release has 21 public JARs: seven Fabric targets (shared with Quilt through 26.3), seven Forge and seven NeoForge. Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 are covered on Fabric, Forge and NeoForge; Quilt 26.4 and 26.4.1 are excluded.",
-      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is not yet public."
+      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending."
     }
   },
   {
@@ -1437,7 +1450,7 @@
       "availability": "public",
       "count": 21,
       "target_scope": "The release has 21 public JARs: seven Fabric targets (shared with Quilt through 26.3), seven Forge and seven NeoForge. Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 are covered on Fabric, Forge and NeoForge; Quilt 26.4 and 26.4.1 are excluded.",
-      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is not yet public."
+      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending."
     }
   },
   {
@@ -1549,7 +1562,7 @@
       {
         "id": "core-compatibility-update",
         "title": "Core Compatibility Bridge",
-        "paragraph": "The 1.0.5 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is not yet public.",
+        "paragraph": "The 1.0.5 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending.",
         "bullets": [
           "Update this mod alongside other installed Aztec mods before moving to Core 1.3.0. Older files may still have exact Core pins, and changing those pins is not a safe substitute for installing the correct release.",
           "Back up the world before switching versions. Existing content retains its migration paths.",
@@ -1569,7 +1582,7 @@
       "availability": "public",
       "count": 21,
       "target_scope": "The release has 21 public JARs: seven Fabric targets (shared with Quilt through 26.3), seven Forge and seven NeoForge. Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 are covered on Fabric, Forge and NeoForge; Quilt 26.4 and 26.4.1 are excluded.",
-      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is not yet public."
+      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending."
     }
   }
 ]
