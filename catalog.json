@@ -145,6 +145,135 @@
           "A missing provider can prevent safe world loading. Restore the matching mods rather than forcing a load.",
           "Keep the previous world backup and matching mod versions until you verify the update."
         ]
+      },
+      {
+        "id": "carbon-kiln-automation",
+        "title": "Carbon Kiln: Faster Refining And Automation",
+        "paragraph": "Core 1.3.0 refines four coal or charcoal into one Refined Carbon in 300 ticks (15 seconds) at base speed, compared with 400 ticks (20 seconds) in Core 1.2.0. The iron nugget remains the charge material and the existing fuel-efficiency and speed upgrades still apply.",
+        "bullets": [
+          "Speed I–V reduce the base cycle to 12, 10, 7.5, 6, and 5 seconds respectively at 20 TPS.",
+          "Top: insert coal or charcoal. Horizontal faces: insert iron nuggets. Bottom: extract Refined Carbon. Automation does not take upgrade cards or charge ingredients as finished output.",
+          "Tier I–III add storage rather than parallel refineries. One Refined Carbon burns for 9,600 ticks; nine craft into a block worth 86,400 ticks."
+        ]
+      },
+      {
+        "id": "dimension-upgrades",
+        "title": "Dimension Upgrade Cards",
+        "paragraph": "Core 1.3.0 supplies three shared dimension cards when Void Miner is installed. A card identifies the resource dimension an individual worker searches. Every worker needs a valid card, even in Overworld mode.",
+        "bullets": [
+          "Overworld Dimension Upgrade (aztecs_core:overworld_upgrade); Nether Upgrade (aztecs_core:nether_upgrade); End Dimension Upgrade (aztecs_core:end_upgrade).",
+          "The Nether card retains its existing registry identity. The two new cards are Core-owned items."
+        ],
+        "recipes": [
+          {
+            "title": "Overworld Dimension Upgrade",
+            "cells": [
+              "O",
+              "I",
+              "O",
+              "S",
+              "D",
+              "R",
+              "O",
+              "I",
+              "O"
+            ],
+            "legend": [
+              [
+                "O",
+                "Obsidian"
+              ],
+              [
+                "I",
+                "Iron Ingot"
+              ],
+              [
+                "S",
+                "Stone"
+              ],
+              [
+                "D",
+                "Deepslate"
+              ],
+              [
+                "R",
+                "Redstone Dust"
+              ]
+            ]
+          },
+          {
+            "title": "Nether Upgrade",
+            "cells": [
+              "O",
+              "B",
+              "O",
+              "Q",
+              "F",
+              "R",
+              "O",
+              "B",
+              "O"
+            ],
+            "legend": [
+              [
+                "O",
+                "Obsidian"
+              ],
+              [
+                "B",
+                "Blaze Rod"
+              ],
+              [
+                "Q",
+                "Block of Quartz"
+              ],
+              [
+                "F",
+                "Magma Cream"
+              ],
+              [
+                "R",
+                "Redstone Block"
+              ]
+            ]
+          },
+          {
+            "title": "End Dimension Upgrade",
+            "cells": [
+              "O",
+              "B",
+              "O",
+              "Q",
+              "F",
+              "R",
+              "O",
+              "B",
+              "O"
+            ],
+            "legend": [
+              [
+                "O",
+                "Obsidian"
+              ],
+              [
+                "B",
+                "Ender Pearl"
+              ],
+              [
+                "Q",
+                "End Stone"
+              ],
+              [
+                "F",
+                "Chorus Fruit"
+              ],
+              [
+                "R",
+                "Redstone Block"
+              ]
+            ]
+          }
+        ]
       }
     ],
     "related": [
@@ -152,141 +281,53 @@
       "upgraded-furnaces",
       "void-miner"
     ],
-    "next_release": {
+    "published_release": {
       "version": "1.3.0",
-      "availability": "rolling-out",
-      "sections": [
+      "availability": "public",
+      "count": 21,
+      "target_scope": "21 public JARs cover Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 on Fabric, Forge and NeoForge, sharing Fabric/Quilt files through 26.3 only. Quilt 26.4 and 26.4.1 are excluded.",
+      "core_requirement": "Foundation: no Core dependency. Match the file to your Minecraft version and loader. The new dependent versions remain pending.",
+      "public_targets": [
         {
-          "id": "carbon-kiln-automation",
-          "title": "Carbon Kiln: Faster Refining And Automation",
-          "paragraph": "Core 1.3.0 refines four coal or charcoal into one Refined Carbon in 300 ticks (15 seconds) at base speed, compared with 400 ticks (20 seconds) in Core 1.2.0. The iron nugget remains the charge material and the existing fuel-efficiency and speed upgrades still apply.",
-          "bullets": [
-            "Speed I–V reduce the base cycle to 12, 10, 7.5, 6, and 5 seconds respectively at 20 TPS.",
-            "Top: insert coal or charcoal. Horizontal faces: insert iron nuggets. Bottom: extract Refined Carbon. Automation does not take upgrade cards or charge ingredients as finished output.",
-            "Tier I–III add storage rather than parallel refineries. One Refined Carbon burns for 9,600 ticks; nine craft into a block worth 86,400 ticks."
-          ]
+          "minecraft": "26.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666603,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666603",
+          "sha256": "e9206510a5433b34767cb1948c9d4a791c5b15ce4ca6dfb5c5bc634dbb348e0c"
         },
         {
-          "id": "dimension-upgrades",
-          "title": "Dimension Upgrade Cards",
-          "paragraph": "Core 1.3.0 supplies three shared dimension cards when Void Miner is installed. A card identifies the resource dimension an individual worker searches. Every worker needs a valid card, even in Overworld mode.",
-          "bullets": [
-            "Overworld Dimension Upgrade (aztecs_core:overworld_upgrade); Nether Upgrade (aztecs_core:nether_upgrade); End Dimension Upgrade (aztecs_core:end_upgrade).",
-            "The Nether card retains its existing registry identity. The two new cards are Core-owned items."
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
           ],
-          "recipes": [
-            {
-              "title": "Overworld Dimension Upgrade",
-              "cells": [
-                "O",
-                "I",
-                "O",
-                "S",
-                "D",
-                "R",
-                "O",
-                "I",
-                "O"
-              ],
-              "legend": [
-                [
-                  "O",
-                  "Obsidian"
-                ],
-                [
-                  "I",
-                  "Iron Ingot"
-                ],
-                [
-                  "S",
-                  "Stone"
-                ],
-                [
-                  "D",
-                  "Deepslate"
-                ],
-                [
-                  "R",
-                  "Redstone Dust"
-                ]
-              ]
-            },
-            {
-              "title": "Nether Upgrade",
-              "cells": [
-                "O",
-                "B",
-                "O",
-                "Q",
-                "F",
-                "R",
-                "O",
-                "B",
-                "O"
-              ],
-              "legend": [
-                [
-                  "O",
-                  "Obsidian"
-                ],
-                [
-                  "B",
-                  "Blaze Rod"
-                ],
-                [
-                  "Q",
-                  "Block of Quartz"
-                ],
-                [
-                  "F",
-                  "Magma Cream"
-                ],
-                [
-                  "R",
-                  "Redstone Block"
-                ]
-              ]
-            },
-            {
-              "title": "End Dimension Upgrade",
-              "cells": [
-                "O",
-                "B",
-                "O",
-                "Q",
-                "F",
-                "R",
-                "O",
-                "B",
-                "O"
-              ],
-              "legend": [
-                [
-                  "O",
-                  "Obsidian"
-                ],
-                [
-                  "B",
-                  "Ender Pearl"
-                ],
-                [
-                  "Q",
-                  "End Stone"
-                ],
-                [
-                  "F",
-                  "Chorus Fruit"
-                ],
-                [
-                  "R",
-                  "Redstone Block"
-                ]
-              ]
-            }
-          ]
-        }
-      ],
-      "public_targets": [
+          "file_id": 10666635,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666635",
+          "sha256": "39ad7af55b4a571cdaebf65ab51ce60fbb83edb6c5eb43a716520802e88c02d5"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666693,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666693",
+          "sha256": "ba6e9f3b85295c8857cc49221a7224bcec4b7ae580e7a762184f15aab1b04090"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666777,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666777",
+          "sha256": "d60647b6d6df44f717bfd59b11a5aae8902a88dc15714733b666ab90f19579ac"
+        },
         {
           "minecraft": "26.3",
           "loaders": [
@@ -296,9 +337,152 @@
           "file_id": 10666479,
           "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666479",
           "sha256": "2e77047455acecb7290549f0c2f8f8da4ab3c32e5e22ed150a60eb1e6fa59182"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666892,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666892",
+          "sha256": "5225640697a06dea1556b88a8ee2e578e2a8eaa21e9406e429e918acace67483"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666908,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666908",
+          "sha256": "803148038ce58f82ebc69e62388a8023eb37d2272dc1eb8f90735ed29740cabb"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666610,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666610",
+          "sha256": "1f34532ecbefc4d0d3d44f4edfc1a5682356795cda0635a9e6d1d2ff779776ec"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666653,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666653",
+          "sha256": "159f1844a36fd26ea975be0b018dfbc58f6470a9ca231930898c1a0b38913ce6"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666714,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666714",
+          "sha256": "88d98f51d605063127b82fe23ef1adc014cc4658a6dd34c5e969e168d56a5e2b"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666813,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666813",
+          "sha256": "261482538021a9429aed066d6c3d7019fe1756fb11eebb90bcf20f2bd95e0d2c"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666845,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666845",
+          "sha256": "c54f0a8626ba194216884c4dc1831951bc2231e163bf0274cd8ce200ed5f19be"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666900,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666900",
+          "sha256": "60270d45699c1263e4a71291a3678a72c02ea281f7418a2952896e9d3c3090ba"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666623,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666623",
+          "sha256": "a46ac0e8dc257dd503a89bb751ce33f79b9bfb32ab4dbdc5c485f7a3c89c174f"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666674,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666674",
+          "sha256": "ee677acf180eabd513b17f25398f0cf0511097920e229a1074fc640555812009"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666732,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666732",
+          "sha256": "55384cac97bb74a81134dec906c79864b74e452a414ce4e0d3bac99830f501d9"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666832,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666832",
+          "sha256": "3ca544f4c18289d1803231cbf3ea7ab82b9c99fb56594739acb9f14d22286776"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666877,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666877",
+          "sha256": "e74d42d6a6de33c2d761c84e61fce8f8a576d4f6e429b0b78a402d03084c71a9"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666906,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666906",
+          "sha256": "13d0bf9ee65c95f6b3299a06ddf4007c37badd97bc1e1ff19e0a295143bad4ba"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666914,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666914",
+          "sha256": "aa12d6ed0ebdbb7ff82360219a54a5251d5f73fe2d3d5dc7f73ba155493f7dfb"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666918,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666918",
+          "sha256": "c72fa9dcbecc4824f5c11e5e6c58d23a4ad0a9b7ddfd5f0359ae68a1361230b1"
         }
-      ],
-      "remaining": "Other Core 1.3.0 builds are pending; new dependent versions remain pending."
+      ]
     }
   },
   {
@@ -1137,7 +1321,7 @@
       {
         "id": "core-compatibility-update",
         "title": "Core Compatibility Bridge",
-        "paragraph": "The 1.3.3 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending.",
+        "paragraph": "The 1.3.3 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is public for all 21 verified files: Fabric, Forge and NeoForge for Minecraft 26.1 through 26.4.1; Quilt shares Fabric files through 26.3 only.",
         "bullets": [
           "Update this mod alongside other installed Aztec mods before moving to Core 1.3.0. Older files may still have exact Core pins, and changing those pins is not a safe substitute for installing the correct release.",
           "Back up the world before switching versions. Existing content retains its migration paths.",
@@ -1157,7 +1341,7 @@
       "availability": "public",
       "count": 21,
       "target_scope": "The release has 21 public JARs: seven Fabric targets (shared with Quilt through 26.3), seven Forge and seven NeoForge. Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 are covered on Fabric, Forge and NeoForge; Quilt 26.4 and 26.4.1 are excluded.",
-      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending."
+      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is public for all 21 verified files: Fabric, Forge and NeoForge for Minecraft 26.1 through 26.4.1; Quilt shares Fabric files through 26.3 only."
     }
   },
   {
@@ -1194,7 +1378,7 @@
       {
         "id": "core-compatibility-update",
         "title": "Core Compatibility Bridge",
-        "paragraph": "The 1.3.2 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending.",
+        "paragraph": "The 1.3.2 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is public for all 21 verified files: Fabric, Forge and NeoForge for Minecraft 26.1 through 26.4.1; Quilt shares Fabric files through 26.3 only.",
         "bullets": [
           "Update this mod alongside other installed Aztec mods before moving to Core 1.3.0. Older files may still have exact Core pins, and changing those pins is not a safe substitute for installing the correct release.",
           "Back up the world before switching versions. Existing content retains its migration paths.",
@@ -1214,7 +1398,7 @@
       "availability": "public",
       "count": 21,
       "target_scope": "The release has 21 public JARs: seven Fabric targets (shared with Quilt through 26.3), seven Forge and seven NeoForge. Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 are covered on Fabric, Forge and NeoForge; Quilt 26.4 and 26.4.1 are excluded.",
-      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending."
+      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is public for all 21 verified files: Fabric, Forge and NeoForge for Minecraft 26.1 through 26.4.1; Quilt shares Fabric files through 26.3 only."
     }
   },
   {
@@ -1246,7 +1430,7 @@
       {
         "id": "core-compatibility-update",
         "title": "Core Compatibility Bridge",
-        "paragraph": "The 1.3.2 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending.",
+        "paragraph": "The 1.3.2 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is public for all 21 verified files: Fabric, Forge and NeoForge for Minecraft 26.1 through 26.4.1; Quilt shares Fabric files through 26.3 only.",
         "bullets": [
           "Update this mod alongside other installed Aztec mods before moving to Core 1.3.0. Older files may still have exact Core pins, and changing those pins is not a safe substitute for installing the correct release.",
           "Back up the world before switching versions. Existing content retains its migration paths.",
@@ -1266,7 +1450,7 @@
       "availability": "public",
       "count": 21,
       "target_scope": "The release has 21 public JARs: seven Fabric targets (shared with Quilt through 26.3), seven Forge and seven NeoForge. Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 are covered on Fabric, Forge and NeoForge; Quilt 26.4 and 26.4.1 are excluded.",
-      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending."
+      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is public for all 21 verified files: Fabric, Forge and NeoForge for Minecraft 26.1 through 26.4.1; Quilt shares Fabric files through 26.3 only."
     }
   },
   {
@@ -1450,7 +1634,7 @@
       "availability": "public",
       "count": 21,
       "target_scope": "The release has 21 public JARs: seven Fabric targets (shared with Quilt through 26.3), seven Forge and seven NeoForge. Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 are covered on Fabric, Forge and NeoForge; Quilt 26.4 and 26.4.1 are excluded.",
-      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending."
+      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is public for all 21 verified files: Fabric, Forge and NeoForge for Minecraft 26.1 through 26.4.1; Quilt shares Fabric files through 26.3 only."
     }
   },
   {
@@ -1562,7 +1746,7 @@
       {
         "id": "core-compatibility-update",
         "title": "Core Compatibility Bridge",
-        "paragraph": "The 1.0.5 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending.",
+        "paragraph": "The 1.0.5 version updates compatibility with Aztec’s shared Core API without changing the mod’s primary features. This published bridge declares compatible Core 1.x starting at 1.1.0; Core 1.3.0 is public for all 21 verified files: Fabric, Forge and NeoForge for Minecraft 26.1 through 26.4.1; Quilt shares Fabric files through 26.3 only.",
         "bullets": [
           "Update this mod alongside other installed Aztec mods before moving to Core 1.3.0. Older files may still have exact Core pins, and changing those pins is not a safe substitute for installing the correct release.",
           "Back up the world before switching versions. Existing content retains its migration paths.",
@@ -1582,7 +1766,7 @@
       "availability": "public",
       "count": 21,
       "target_scope": "The release has 21 public JARs: seven Fabric targets (shared with Quilt through 26.3), seven Forge and seven NeoForge. Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 are covered on Fabric, Forge and NeoForge; Quilt 26.4 and 26.4.1 are excluded.",
-      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is rolling out. The Minecraft 26.3 Fabric/Quilt file is public and verified; other Core 1.3.0 targets are pending."
+      "core_requirement": "Core 1.1.0 or a compatible newer Core 1.x release. Core 1.3.0 is public for all 21 verified files: Fabric, Forge and NeoForge for Minecraft 26.1 through 26.4.1; Quilt shares Fabric files through 26.3 only."
     }
   }
 ]
