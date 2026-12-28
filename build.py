@@ -100,7 +100,10 @@ def breadcrumb(prefix,last,mid=None):
     if mid:content+=f'<a href="{prefix or "./"}#catalog">{h(mid)}</a><span aria-hidden="true">›</span>'
     return f'<div class="breadcrumb" aria-label="Breadcrumb">{content}<span>{h(last)}</span></div>'
 def status(m):
-    return '<span class="status-tag upcoming">Upcoming Release</span>' if m['status']=='upcoming' else ('<span class="status-tag">Core 1.3.0 Available</span>' if m['status']=='released' else '<span class="status-tag">Core-based Update Available</span>')
+    published=m.get('published_release')
+    if published and published.get('version'):
+        return f'<span class="status-tag">Public release {h(published["version"])}</span>'
+    return '<span class="status-tag upcoming">Upcoming Release</span>' if m['status']=='upcoming' else '<span class="status-tag">Core-based Update Available</span>'
 def modcard(m,prefix=''):
     query=' '.join([m['name'],m['summary'],m['category'],m['overview']]+[x['title']+' '+x.get('paragraph','') for x in m['sections']+m.get('next_release',{}).get('sections',[])])
     return f'''<a class="mod-card" href="{modlink(prefix,m['slug'])}" data-mod-card data-group="{h(m['category'])}" data-search="{h(query)}">{art(m,prefix)}<div class="card-body"><div class="card-meta"><span class="category-tag">{h(m['category'])}</span>{status(m)}</div><h3>Aztec's {h(m['name'])}</h3><p>{h(m['summary'])}</p><div class="card-link"><span>Read Documentation</span><span aria-hidden="true">→</span></div></div></a>'''
