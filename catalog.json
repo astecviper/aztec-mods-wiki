@@ -286,7 +286,7 @@
       "availability": "public",
       "count": 21,
       "target_scope": "21 public JARs cover Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 on Fabric, Forge and NeoForge, sharing Fabric/Quilt files through 26.3 only. Quilt 26.4 and 26.4.1 are excluded.",
-      "core_requirement": "Foundation: no Core dependency. Match the file to your Minecraft version and loader. The new dependent versions remain pending.",
+      "core_requirement": "Foundation: no Core dependency. Match the file to your Minecraft version and loader. All eight new dependent versions are public.",
       "public_targets": [
         {
           "minecraft": "26.1",
@@ -579,6 +579,40 @@
           "If a container is upgraded, check that the network still recognizes the correct position and combined storage.",
           "Core-dependent releases use shared machine upgrades. Older standalone versions may differ."
         ]
+      },
+      {
+        "id": "workstation-conduit",
+        "title": "Workstation Conduit",
+        "paragraph": "Sorting System 1.2.0 renames Furnace Cable to Workstation Conduit. Its existing furnace_conduit registry ID and saved connections remain intact. A single conduit can operate the recognized machine’s logical inputs and outputs from any attached face.",
+        "bullets": [
+          "Select the logical input/output group in its settings. Equivalent machine slots are grouped together. Vanilla furnace-family machines expose ingredients, fuel and results; supported Aztec machines expose their appropriate groups.",
+          "Inputs: select valid items in the filter and choose Max Stock or a fixed stock target. Empty input filters insert nothing. The filter uses the same icon grid, drag selection and green selected-state indicator as ordinary container filters.",
+          "Outputs: extract finished results automatically unless a filter limits the results allowed back into storage. Empty output filters allow every valid result. Existing manual/redstone and permission controls still apply.",
+          "Ordinary extraction conduits on recognized machines extract only confirmed bottom-side outputs. Unknown machines are not treated as valid inventories.",
+          "Supported examples include vanilla furnaces, Upgraded Furnaces, Carbon Kilns and the Slick Workbench. Void Miner deposits mined resources directly into a receiving inventory below."
+        ]
+      },
+      {
+        "id": "network-crafting",
+        "title": "Craft With Your Storage Network",
+        "paragraph": "Connect a crafting table to a sorting network to use accessible ingredients from your inventory and connected storage. A stock index makes available recipes appear without waiting for a full item catalog.",
+        "bullets": [
+          "The regular recipe book includes available network ingredients. Network Items opens a searchable list with item icons and quantities.",
+          "Choose a recipe or transfer it into the crafting grid. Ingredients are removed from real inventories once on the server; stale or unavailable stock cannot be duplicated. Named and component-bearing stacks retain their identity.",
+          "The separate nine-slot return inventory below the normal crafting UI feeds the Sorting Barrel’s ordinary queue. It follows its speed, batch, routing, priority, filters, learning and overflow configuration. Unroutable items remain retrievable.",
+          "Optional JEI recipe transfer works with matching supported JEI builds. Use the recipe transfer action at a connected table. Without JEI, the native recipe book works normally. REI and EMI integration is not advertised.",
+          "Eligible unlocked Sophisticated Storage chests, barrels and shulker boxes contribute stock through supported interfaces. Locked or protected storage and upgrade slots do not. A recognized double chest counts once."
+        ]
+      },
+      {
+        "id": "storage-search-and-facades",
+        "title": "Find Items And Identify Facade Covers",
+        "paragraph": "The Storage list searches by item as well as by container name or location. A container matches when it holds the searched item or has that item in its configured filter.",
+        "bullets": [
+          "Use Highlight on a matching storage entry to locate its connected container. No matching containers appears only for an empty result.",
+          "The Facade Cover retains its frame while the center previews the associated block texture, cropped rather than squeezed to fit.",
+          "With Wood Variants installed, matching Sorting Barrel conversions preserve barrel tier, contents and linked settings. Choose the recipe for the available wood finish."
+        ]
       }
     ],
     "related": [
@@ -588,43 +622,206 @@
     ],
     "art": "assets/cards/sorting-system.gif",
     "still": "assets/cards/sorting-system-still.png",
-    "next_release": {
+    "published_release": {
       "version": "1.2.0",
-      "availability": "under-final-validation",
-      "sections": [
+      "availability": "public",
+      "count": 21,
+      "target_scope": "21 public files cover Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 on Fabric, Forge and NeoForge, sharing Fabric files with Quilt through 26.3 only. Quilt 26.4 and 26.4.1 are excluded. Follow the exact file changelog for loader and API requirements.",
+      "core_requirement": "Requires a compatible Aztec's Core. Use matching Core 1.3.0 for the current collection update; check the exact file requirements for older Core combinations.",
+      "public_targets": [
         {
-          "id": "workstation-conduit",
-          "title": "Workstation Conduit",
-          "paragraph": "Sorting System 1.2.0 renames Furnace Cable to Workstation Conduit. Its existing furnace_conduit registry ID and saved connections remain intact. A single conduit can operate the recognized machine’s logical inputs and outputs from any attached face.",
-          "bullets": [
-            "Select the logical input/output group in its settings. Equivalent machine slots are grouped together. Vanilla furnace-family machines expose ingredients, fuel and results; supported Aztec machines expose their appropriate groups.",
-            "Inputs: select valid items in the filter and choose Max Stock or a fixed stock target. Empty input filters insert nothing. The filter uses the same icon grid, drag selection and green selected-state indicator as ordinary container filters.",
-            "Outputs: extract finished results automatically unless a filter limits the results allowed back into storage. Empty output filters allow every valid result. Existing manual/redstone and permission controls still apply.",
-            "Ordinary extraction conduits on recognized machines extract only confirmed bottom-side outputs. Unknown machines are not treated as valid inventories.",
-            "Supported examples include vanilla furnaces, Upgraded Furnaces, Carbon Kilns and the Slick Workbench. Void Miner deposits mined resources directly into a receiving inventory below."
-          ]
+          "minecraft": "26.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666664,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666664",
+          "sha256": "a1f9c7471f43ffa95a1110fae14e7869a17a02cd81077c51e9322735cdb21882"
         },
         {
-          "id": "network-crafting",
-          "title": "Craft With Your Storage Network",
-          "paragraph": "Connect a crafting table to a sorting network to use accessible ingredients from your inventory and connected storage. A stock index makes available recipes appear without waiting for a full item catalog.",
-          "bullets": [
-            "The regular recipe book includes available network ingredients. Network Items opens a searchable list with item icons and quantities.",
-            "Choose a recipe or transfer it into the crafting grid. Ingredients are removed from real inventories once on the server; stale or unavailable stock cannot be duplicated. Named and component-bearing stacks retain their identity.",
-            "The separate nine-slot return inventory below the normal crafting UI feeds the Sorting Barrel’s ordinary queue. It follows its speed, batch, routing, priority, filters, learning and overflow configuration. Unroutable items remain retrievable.",
-            "Optional JEI recipe transfer works with matching supported JEI builds. Use the recipe transfer action at a connected table. Without JEI, the native recipe book works normally. REI and EMI integration is not advertised.",
-            "Eligible unlocked Sophisticated Storage chests, barrels and shulker boxes contribute stock through supported interfaces. Locked or protected storage and upgrade slots do not. A recognized double chest counts once."
-          ]
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666667,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666667",
+          "sha256": "bb358a754bf2265b2aec3bd3c39c03aaee4c30c1d825d8a462755b2328045085"
         },
         {
-          "id": "storage-search-and-facades",
-          "title": "Find Items And Identify Facade Covers",
-          "paragraph": "The Storage list searches by item as well as by container name or location. A container matches when it holds the searched item or has that item in its configured filter.",
-          "bullets": [
-            "Use Highlight on a matching storage entry to locate its connected container. No matching containers appears only for an empty result.",
-            "The Facade Cover retains its frame while the center previews the associated block texture, cropped rather than squeezed to fit.",
-            "With Wood Variants installed, matching Sorting Barrel conversions preserve barrel tier, contents and linked settings. Choose the recipe for the available wood finish."
-          ]
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666672,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666672",
+          "sha256": "a0bd8eb8d97b83a2b0817e6f4798ae39d0d7967e02cc744d59e439f7427c0499"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666679,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666679",
+          "sha256": "ddbcff0a1d2318afe335e2a1634d963c0ce1f5d4f7bf91f529a498e5d02d6e12"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666686,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666686",
+          "sha256": "cac41338eb4c3fdaca859906e373a6eed77e1639d062acbd616042273f7d7f3b"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666694,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666694",
+          "sha256": "4c9de82a49aaff01cee9f66319d6b6b5ab58d08d80a5f4593d3dfaffe6f9f438"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666700,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666700",
+          "sha256": "af4e156c4b4c5e8e22a35b83680aa3bd6ae2a369eb9d3d3aae1b435bf14ec904"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666665,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666665",
+          "sha256": "6fa2280951d8628c017ca0c7521df9f26d5285340cf0e7f2f3e81963401e94b3"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666668,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666668",
+          "sha256": "57b0f9562c136df317b3e54b023a4484f55f9f849d635cd44c4345d27beb83aa"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666675,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666675",
+          "sha256": "1347044a04b83c0689e82de1448215059db70ecfb015333da4c3a8c4ccd6f17b"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666680,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666680",
+          "sha256": "9d357537212ad74f260f19b204cf18cab756e5c6405f83dd652a785e309977f5"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666688,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666688",
+          "sha256": "aada7642eb620cc7c3e7816de640ee24fc2fdb7f2e1c52db10b5d34c4837f37b"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666696,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666696",
+          "sha256": "488ee3bfc533c62b407b4619e8f794cd47f6a561b12c8cf4c8442adbc0277b67"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666701,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666701",
+          "sha256": "4fc8acf6734f8d0bf6045b7759613bc2d4870c625cef5fd1dbb24048a168b156"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666666,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666666",
+          "sha256": "6c125b53beb4184d6989531e4c210b75a3a906b2c141be768aeadb84a2e13374"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666671,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666671",
+          "sha256": "11f66eaf109121910c292a964b384173e2baa95a69ab88f96d75a7ccff7861aa"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666677,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666677",
+          "sha256": "4e7e7684e6427877513903e5a3e3af6eba50b8c2e4995e8cae3e5ef3f9396acc"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666682,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666682",
+          "sha256": "869a5fe2d470f1f2d2dd0f2f9a70a476e94f2116dc40917350650d2cebb66731"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666690,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666690",
+          "sha256": "ca4d23a09083e2f87233b02973e84891bd9b269efb10cb629dfe92d901514f6d"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666699,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666699",
+          "sha256": "9bead671d4bd638be324b812dc5676fadb2fb1fdf99975d394933966666bee08"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666703,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-sorting-system/files/10666703",
+          "sha256": "026b2657f4c8f1f334b160335ce0a10eaba50103696afc7cd7c9d09624cfc1e2"
         }
       ]
     }
@@ -692,6 +889,18 @@
             "label": "Runebands integration guide"
           }
         ]
+      },
+      {
+        "id": "anvil-nexus",
+        "title": "Use Nexus Experience At An Anvil",
+        "paragraph": "XP Storage 1.2.0 extends the existing enchanting-network permission to nearby anvils. When the appropriate Nexus network is enabled for enchanting, an eligible anvil within the 15-block connection range draws its repair, rename or enchant-combination cost from that network.",
+        "bullets": [
+          "Join or authorize the network first. Private networks retain password and membership protections.",
+          "Enable Use for Enchanting in the network settings; there is no separate Use Nexus toggle at an anvil. The anvil shows the network name, level and experience bar in its header.",
+          "Normal vanilla item combination, level requirements and Too Expensive restrictions remain. Taking a valid result charges the exact XP cost from the network. Player XP is not used for that operation.",
+          "If the linked balance or network becomes unavailable, the operation cannot silently fall back to personal XP. Restore the connection or change the network setting deliberately.",
+          "Enchanting and anvils share the available experience pool; multiple players cannot spend the same XP twice."
+        ]
       }
     ],
     "related": [
@@ -702,21 +911,206 @@
     ],
     "art": "assets/cards/xp-storage.gif",
     "still": "assets/cards/xp-storage-still.png",
-    "next_release": {
+    "published_release": {
       "version": "1.2.0",
-      "availability": "under-final-validation",
-      "sections": [
+      "availability": "public",
+      "count": 21,
+      "target_scope": "21 public files cover Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 on Fabric, Forge and NeoForge, sharing Fabric files with Quilt through 26.3 only. Quilt 26.4 and 26.4.1 are excluded. Follow the exact file changelog for loader and API requirements.",
+      "core_requirement": "Requires a compatible Aztec's Core. Use matching Core 1.3.0 for the current collection update; check the exact file requirements for older Core combinations.",
+      "public_targets": [
         {
-          "id": "anvil-nexus",
-          "title": "Use Nexus Experience At An Anvil",
-          "paragraph": "XP Storage 1.2.0 extends the existing enchanting-network permission to nearby anvils. When the appropriate Nexus network is enabled for enchanting, an eligible anvil within the 15-block connection range draws its repair, rename or enchant-combination cost from that network.",
-          "bullets": [
-            "Join or authorize the network first. Private networks retain password and membership protections.",
-            "Enable Use for Enchanting in the network settings; there is no separate Use Nexus toggle at an anvil. The anvil shows the network name, level and experience bar in its header.",
-            "Normal vanilla item combination, level requirements and Too Expensive restrictions remain. Taking a valid result charges the exact XP cost from the network. Player XP is not used for that operation.",
-            "If the linked balance or network becomes unavailable, the operation cannot silently fall back to personal XP. Restore the connection or change the network setting deliberately.",
-            "Enchanting and anvils share the available experience pool; multiple players cannot spend the same XP twice."
-          ]
+          "minecraft": "26.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666862,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666862",
+          "sha256": "d1f51667b0c45bae3165592e81614cedd5966996ca4423f882df60d0f2ae5833"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666866,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666866",
+          "sha256": "76aa2752343d660b945518d41a23c70dbfc8061f7a273077b198ae728ad1ccd9"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666869,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666869",
+          "sha256": "9b46c9343a0c88e979d8a424f09e1f670a4092915004b95c38963463061b0da3"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666872,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666872",
+          "sha256": "8161b226211d7dac574da5a620e5a861f6c66c107f8f1c03515484bbdeb8433a"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666879,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666879",
+          "sha256": "66b91e6881905f490798a5424249a6260b78f457e8fe3637b63ad445482456b8"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666882,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666882",
+          "sha256": "112b5d36c4e6254ce9cbf0cb0f2a76295d60537b2e17aec0a8118ca89cd4d05d"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666886,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666886",
+          "sha256": "6606be72ccfb392cc17dc8592e9e0dd7a1962f2842384995d321099905d654a4"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666864,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666864",
+          "sha256": "6861433e65634908141e520523567b3be9f91eb98872f7f23840f920c4c915a8"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666867,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666867",
+          "sha256": "1c73195ad3316fbda045cc3b36a5a0dbad9262d6ffe779e6c5f09d557123eeaa"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666870,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666870",
+          "sha256": "eff1b8ed3db87ab177c62b7d7fd6e066f5a432c9d53ccdecd4033b5c40e49193"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666876,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666876",
+          "sha256": "8ed14adf1028365e2211915d2a18df318793cbc6dc8d251098ee83abbad57ce6"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666880,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666880",
+          "sha256": "92321ff71da3459c59d6b0f2d6604cb572422c8c1f56fe9f59e6020b544bce47"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666883,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666883",
+          "sha256": "6ceae083fc198824c7a0038907df6d1fb4688ce3efcd53c71ccb4a7f6ea27175"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666887,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666887",
+          "sha256": "789b8175218dfeb7cc5e4d9b5e5cf7c7534d6964df7f4cf542939d985125794c"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666865,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666865",
+          "sha256": "897441c19c27e674195320137f3f443719a8fdc1a4640877c3248bf4bd0e7e77"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666868,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666868",
+          "sha256": "c91ade835bded7c551586c489c089ae471cc6879cb31f5852665b9924b3ce1fe"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666871,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666871",
+          "sha256": "0b6ca1e841eec00cfa3d510603ba18d397ca9e912cdcac779aed3eb9c520fed1"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666878,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666878",
+          "sha256": "1d523f802f5c4e95fab0ff255ff9846eaa6b90fd87444d681ff54c1132ded6bf"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666881,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666881",
+          "sha256": "e98108ff842d58df819b33b85a8bea2057e8365c2c33c10e549c056d0c80827f"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666885,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666885",
+          "sha256": "dd887493e2a0218b1e615c358318542a56b1b7d12efaf70b5d189f0eb235bef2"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666888,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-xp-storage/files/10666888",
+          "sha256": "d8a500876ac87142f292c01ed4367f2b5ee6c7af476310811c0fd6a6f4ad84d9"
         }
       ]
     }
@@ -829,6 +1223,16 @@
         "id": "xp",
         "title": "Recover Experience",
         "paragraph": "The furnace stores XP from smelting. Take it manually, or connect a compatible Nexus network for automatic deposit. Linking to a private network requires its password in supported versions."
+      },
+      {
+        "id": "sided-automation",
+        "title": "Sided Automation And Sorting Networks",
+        "paragraph": "Upgraded Furnaces 1.0.3 exposes sided inventory automation across all six furnace tiers. Higher tiers group the ingredient and result slots behind their respective logical inputs and outputs.",
+        "bullets": [
+          "Top: raw cooking or smelting ingredients. Side faces: furnace fuel, including compatible Refined Carbon. Bottom: finished results from all output slots.",
+          "Upgrade slots are protected; fuel and upgrade items do not act as general output extraction.",
+          "With Sorting System 1.2.0 installed, connect a Workstation Conduit and configure valid input and fuel filters plus automatic finished-output extraction. The mods work independently."
+        ]
       }
     ],
     "related": [
@@ -838,19 +1242,206 @@
     ],
     "art": "assets/cards/upgraded-furnaces.gif",
     "still": "assets/cards/upgraded-furnaces-still.png",
-    "next_release": {
+    "published_release": {
       "version": "1.0.3",
-      "availability": "under-final-validation",
-      "sections": [
+      "availability": "public",
+      "count": 21,
+      "target_scope": "21 public files cover Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 on Fabric, Forge and NeoForge, sharing Fabric files with Quilt through 26.3 only. Quilt 26.4 and 26.4.1 are excluded. Follow the exact file changelog for loader and API requirements.",
+      "core_requirement": "Requires a compatible Aztec's Core. Use matching Core 1.3.0 for the current collection update; check the exact file requirements for older Core combinations.",
+      "public_targets": [
         {
-          "id": "sided-automation",
-          "title": "Sided Automation And Sorting Networks",
-          "paragraph": "Upgraded Furnaces 1.0.3 exposes sided inventory automation across all six furnace tiers. Higher tiers group the ingredient and result slots behind their respective logical inputs and outputs.",
-          "bullets": [
-            "Top: raw cooking or smelting ingredients. Side faces: furnace fuel, including compatible Refined Carbon. Bottom: finished results from all output slots.",
-            "Upgrade slots are protected; fuel and upgrade items do not act as general output extraction.",
-            "With Sorting System 1.2.0 installed, connect a Workstation Conduit and configure valid input and fuel filters plus automatic finished-output extraction. The mods work independently."
-          ]
+          "minecraft": "26.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666747,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666747",
+          "sha256": "1019d71b2d6a7f57e53ebc0b35c6c98a0e5b07529f61b92a03fb29b939ad2867"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666753,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666753",
+          "sha256": "f29a39237f2428d0c91379fe7204fb696f0453aa018439198f4f6049c19894f0"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666758,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666758",
+          "sha256": "6c6aa8094f80e8acd3df582ced618204d4917d7b420d665e63f6cf007ed6d139"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666765,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666765",
+          "sha256": "14bf482a6f0424b5019788057a722c7311fb125d2db7d73476c6075899593d9e"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666773,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666773",
+          "sha256": "9b98876f856ab2d7cc743e9949b562fee72a386a739f0c416e96870eba38ff7a"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666778,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666778",
+          "sha256": "43642af01afa6eb8da116c0a3507377165abe0dcf82445d441bb62df18417cd1"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666783,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666783",
+          "sha256": "c072d11c98c66e6c5a79a0f9ccbc5df246fff8f3ce94be5721cbe9b4e8ca7728"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666748,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666748",
+          "sha256": "5b5df26007e5798ff8ade1c13bef329aaedd1cd1bad0d0e7c62b02e981d70c0a"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666755,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666755",
+          "sha256": "275f2a7102013d5ee51a0c0aca497b68d369486c73d16b3362149f4133435d94"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666759,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666759",
+          "sha256": "01c4421fc426f0966dacd01b72804132d583b609754d33ede48861e1de4666b9"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666769,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666769",
+          "sha256": "4f491900d0a7f656ee9c1107e3c427a66df5f842eeb525a144891b0674189371"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666775,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666775",
+          "sha256": "3d85b3735eb0288d680a1340e5d675edac4305a323f3f69e3e63e82ed7a49fbf"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666780,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666780",
+          "sha256": "973f51a5ec81003875652a735430374e756f55d144282543a096a32bb5157a79"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666784,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666784",
+          "sha256": "d655b37564e6e662ca3d05bd1ca87c179d18a68fb2471e3649b853112d66259a"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666752,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666752",
+          "sha256": "aa332f6a2529a3da4dff6dc50966f03924205b8ffc80af05566ce5f1d2262594"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666757,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666757",
+          "sha256": "2ca92845f80aafed4e37e9b1e6bf58b34f846ca356a3069e14eb7964fbc5638b"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666763,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666763",
+          "sha256": "f5be7d3e23c7bfcf68290598bc55c8e51131ba3f5439c84b71b794539a353e4d"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666770,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666770",
+          "sha256": "7a7ac7f8bf22a26d2451629104731c3f320af900ec777b58020c9447646c58b2"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666776,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666776",
+          "sha256": "d0a775c3e3c173a66640b7abc793820d833bf0fc150cea6fc3621249ee250ca6"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666781,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666781",
+          "sha256": "308d32d9fb9583eae668ce0cd48e330bc609e6a6e01718b58a16ef97c0285038"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666786,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-upgraded-furnaces/files/10666786",
+          "sha256": "d2688fb3e15f2e0be6714b10f3c55bbebdb3454486ddbeccedee63c6b243cf23"
         }
       ]
     }
@@ -1017,6 +1608,127 @@
         "id": "storage",
         "title": "Storage And Output",
         "paragraph": "Connect a valid receiving inventory directly below. An absent or full receiver can prevent useful processing. Check output room before leaving a miner running."
+      },
+      {
+        "id": "dimension-workers",
+        "title": "Dimension Cards And Parallel Miner Tiers",
+        "paragraph": "Void Miner 1.1.0 requires a crafted dimension card for every active worker, including a Tier I miner working in the Overworld. Each installed card runs an independent cycle and directs its resources to a receiving inventory below.",
+        "bullets": [
+          "Tier I has one card slot, Tier II two, and Tier III three. Workers run simultaneously at normal per-worker processing speed, rather than rotating through the cards.",
+          "All workers share the fuel inventory and installed Speed, Fuel Efficiency, Fortune and Luck upgrades. Each consumes fuel separately and requires a valid card and available output capacity.",
+          "Choose Overworld, Nether or End using the Core 1.3.0 dimension cards. Empty card slots cannot mine; no default Overworld worker is free.",
+          "All tiers retain the ten-slot fuel inventory and shared upgrade row, with additional card slots for higher tiers."
+        ],
+        "table": {
+          "head": [
+            "Tier",
+            "Workers / Slots",
+            "Registry ID"
+          ],
+          "rows": [
+            [
+              "I",
+              "1",
+              "aztecs_void_miner:void_miner"
+            ],
+            [
+              "II",
+              "2",
+              "aztecs_void_miner:void_miner_2"
+            ],
+            [
+              "III",
+              "3",
+              "aztecs_void_miner:void_miner_3"
+            ]
+          ]
+        },
+        "recipes": [
+          {
+            "title": "Void Miner II",
+            "cells": [
+              "O",
+              "E",
+              "O",
+              "D",
+              "M",
+              "D",
+              "O",
+              "E",
+              "O"
+            ],
+            "legend": [
+              [
+                "O",
+                "Obsidian"
+              ],
+              [
+                "E",
+                "Eye of Ender"
+              ],
+              [
+                "D",
+                "Diamond"
+              ],
+              [
+                "M",
+                "Void Miner (Tier I)"
+              ]
+            ]
+          },
+          {
+            "title": "Void Miner III",
+            "cells": [
+              "O",
+              "E",
+              "O",
+              "D",
+              "M",
+              "D",
+              "O",
+              "E",
+              "O"
+            ],
+            "legend": [
+              [
+                "O",
+                "Crying Obsidian"
+              ],
+              [
+                "E",
+                "Echo Shard"
+              ],
+              [
+                "D",
+                "Netherite Scrap"
+              ],
+              [
+                "M",
+                "Void Miner II"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dimension-resources",
+        "title": "Prospecting Across Vanilla And Modded Biomes",
+        "paragraph": "Prospecting includes eligible ores and gems in registered vanilla and modded biomes associated with the selected dimension. Geode deposits may include mature amethyst clusters and related formations.",
+        "bullets": [
+          "Overworld cards access eligible Overworld materials; Nether cards access eligible Nether ores, including rare Ancient Debris; End cards access End Stone and eligible modded End resources. Unrelated custom dimensions do not leak into these pools.",
+          "Modded ores are selected when the generator or registered biome data exposes an eligible prospecting feature; not every modded generator is detectable.",
+          "Fortune increases applicable output quantities and Luck adjusts rarity. Ancient Debris is a rare Nether result that Fortune does not multiply. Exact yield varies with geological pools, mods and upgrades."
+        ]
+      },
+      {
+        "id": "sided-fuel",
+        "title": "Fuel Input And Shared Output",
+        "paragraph": "Feed valid furnace fuel into the ten fuel slots through the top or horizontal faces. All active workers deposit mined resources into the receiving inventory directly below.",
+        "bullets": [
+          "The bottom face never accepts fuel. It exposes spent fuel remainders where appropriate, not a regular stored mining-result slot.",
+          "Connect sorting storage to the receiving inventory to distribute mined results. A blocked destination pauses useful processing; paid pending output remains stable instead of rolling another item on each retry.",
+          "A Workstation Conduit cannot replace the required receiving inventory."
+        ]
       }
     ],
     "related": [
@@ -1024,130 +1736,206 @@
       "sorting-system",
       "upgraded-furnaces"
     ],
-    "next_release": {
+    "published_release": {
       "version": "1.1.0",
-      "availability": "under-final-validation",
-      "sections": [
+      "availability": "public",
+      "count": 21,
+      "target_scope": "21 public files cover Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 on Fabric, Forge and NeoForge, sharing Fabric files with Quilt through 26.3 only. Quilt 26.4 and 26.4.1 are excluded. Follow the exact file changelog for loader and API requirements.",
+      "core_requirement": "Requires matching Aztec's Core 1.3.0 for the dimension cards and tier mechanics.",
+      "public_targets": [
         {
-          "id": "dimension-workers",
-          "title": "Dimension Cards And Parallel Miner Tiers",
-          "paragraph": "Void Miner 1.1.0 requires a crafted dimension card for every active worker, including a Tier I miner working in the Overworld. Each installed card runs an independent cycle and directs its resources to a receiving inventory below.",
-          "bullets": [
-            "Tier I has one card slot, Tier II two, and Tier III three. Workers run simultaneously at normal per-worker processing speed, rather than rotating through the cards.",
-            "All workers share the fuel inventory and installed Speed, Fuel Efficiency, Fortune and Luck upgrades. Each consumes fuel separately and requires a valid card and available output capacity.",
-            "Choose Overworld, Nether or End using the Core 1.3.0 dimension cards. Empty card slots cannot mine; no default Overworld worker is free.",
-            "All tiers retain the ten-slot fuel inventory and shared upgrade row, with additional card slots for higher tiers."
+          "minecraft": "26.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
           ],
-          "table": {
-            "head": [
-              "Tier",
-              "Workers / Slots",
-              "Registry ID"
-            ],
-            "rows": [
-              [
-                "I",
-                "1",
-                "aztecs_void_miner:void_miner"
-              ],
-              [
-                "II",
-                "2",
-                "aztecs_void_miner:void_miner_2"
-              ],
-              [
-                "III",
-                "3",
-                "aztecs_void_miner:void_miner_3"
-              ]
-            ]
-          },
-          "recipes": [
-            {
-              "title": "Void Miner II",
-              "cells": [
-                "O",
-                "E",
-                "O",
-                "D",
-                "M",
-                "D",
-                "O",
-                "E",
-                "O"
-              ],
-              "legend": [
-                [
-                  "O",
-                  "Obsidian"
-                ],
-                [
-                  "E",
-                  "Eye of Ender"
-                ],
-                [
-                  "D",
-                  "Diamond"
-                ],
-                [
-                  "M",
-                  "Void Miner (Tier I)"
-                ]
-              ]
-            },
-            {
-              "title": "Void Miner III",
-              "cells": [
-                "O",
-                "E",
-                "O",
-                "D",
-                "M",
-                "D",
-                "O",
-                "E",
-                "O"
-              ],
-              "legend": [
-                [
-                  "O",
-                  "Crying Obsidian"
-                ],
-                [
-                  "E",
-                  "Echo Shard"
-                ],
-                [
-                  "D",
-                  "Netherite Scrap"
-                ],
-                [
-                  "M",
-                  "Void Miner II"
-                ]
-              ]
-            }
-          ]
+          "file_id": 10666787,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666787",
+          "sha256": "5adce6d51e4cc2c283dbff52a0597ae73ab46bbb9eaf0529645f0e7ba33bc9ce"
         },
         {
-          "id": "dimension-resources",
-          "title": "Prospecting Across Vanilla And Modded Biomes",
-          "paragraph": "Prospecting includes eligible ores and gems in registered vanilla and modded biomes associated with the selected dimension. Geode deposits may include mature amethyst clusters and related formations.",
-          "bullets": [
-            "Overworld cards access eligible Overworld materials; Nether cards access eligible Nether ores, including rare Ancient Debris; End cards access End Stone and eligible modded End resources. Unrelated custom dimensions do not leak into these pools.",
-            "Modded ores are selected when the generator or registered biome data exposes an eligible prospecting feature; not every modded generator is detectable.",
-            "Fortune increases applicable output quantities and Luck adjusts rarity. Ancient Debris is a rare Nether result that Fortune does not multiply. Exact yield varies with geological pools, mods and upgrades."
-          ]
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666792,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666792",
+          "sha256": "4b8a06925ad2bf24d6ba81661275d21e8ff586db72fd9dd2ce80fdb8c10dd498"
         },
         {
-          "id": "sided-fuel",
-          "title": "Fuel Input And Shared Output",
-          "paragraph": "Feed valid furnace fuel into the ten fuel slots through the top or horizontal faces. All active workers deposit mined resources into the receiving inventory directly below.",
-          "bullets": [
-            "The bottom face never accepts fuel. It exposes spent fuel remainders where appropriate, not a regular stored mining-result slot.",
-            "Connect sorting storage to the receiving inventory to distribute mined results. A blocked destination pauses useful processing; paid pending output remains stable instead of rolling another item on each retry.",
-            "A Workstation Conduit cannot replace the required receiving inventory."
-          ]
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666795,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666795",
+          "sha256": "d4613d7a2ba7b38495d4e8c682bb45e4cd57dc97e2601e035319381d31271cf0"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666800,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666800",
+          "sha256": "c65a43df852e52e02740704237c83741d1cbeeb951dac8ceab15eb7d14c1c218"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666804,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666804",
+          "sha256": "00c60b6101b58df8c7c62e81215c8a66f0332b1752458f74770360278e0c6d5c"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666808,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666808",
+          "sha256": "223ba18c1a1af858dd860d92d54202f8170e0f247813f675f2b06e074b7711ed"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666815,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666815",
+          "sha256": "ef3e359292a23b975fccdd8fe85623d8ca458d59d8aa91639b2a3f93a3e62273"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666788,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666788",
+          "sha256": "a6a6518e8ee75fce2e3b21c3d9eeb08d9c0408d24c296ada78d5f64d23fbb378"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666793,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666793",
+          "sha256": "32c2bbeda2b4084139c205be186e1871ce81d82611b21f7a469e1bac25fe9d36"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666796,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666796",
+          "sha256": "0f862beb81563b3db9d56f4ce6e0d4974dc8f97923096a3a281850b6d6ae0f33"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666802,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666802",
+          "sha256": "1b3a8934e055038ee12a96e9e87e378249013effa5a43f55e78239ca87b498f2"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666805,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666805",
+          "sha256": "c083871275db6fad2d26011d58fca408c5866de8cead6c15118d654df48856a3"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666810,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666810",
+          "sha256": "f386c7009e12186398ec00b452fbe442b86b0851771bbf3050da856833fb7120"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666816,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666816",
+          "sha256": "67ea7f99ba506eb3c763503fe467cc02c938fb2de6591aa78c51844c002f2b75"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666789,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666789",
+          "sha256": "e84607ac83b4f1148512bc6119fd9c1ea3f6e9b9bc05b8ef24b1a7db7717a98e"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666794,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666794",
+          "sha256": "be10dc4407f6162a0adeb91015d19074b81cef345b54aed74ad3f76248b03843"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666798,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666798",
+          "sha256": "39ff5e0197491fa9613d9e2074c147ff545522f50189bb5f1b5123e510ac4a39"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666803,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666803",
+          "sha256": "0c5cc452956c32fc1e8b7bf63fa746b70f5ff4084526d76665182041ec72ae7e"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666807,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666807",
+          "sha256": "84820833f5bbf993cf8fd06eeac403652f5ee0e8b6e6bcc40f4202e64f3acb81"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666812,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666812",
+          "sha256": "5c0be3372662ff8862de103b09a45c316f454552e9526aab515754fc3404b540"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666817,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666817",
+          "sha256": "789081bca497795029b36208a0e0d09a388374ed876dbc6a6772c9c6c0e2747b"
         }
       ]
     }
@@ -1205,6 +1993,16 @@
           "Useful for guiding farm movement.",
           "Check clearance and camera-facing appearance when placing it."
         ]
+      },
+      {
+        "id": "slick-automation",
+        "title": "Automate The Slick Workbench",
+        "paragraph": "Mobworks 1.0.2 exposes the Slick Workbench’s sided inventory without exposing upgrades.",
+        "bullets": [
+          "Insert an eligible block from the top; extract the completed Slick block from the bottom. Keep Phantom Membranes and available output space ready.",
+          "With Sorting System 1.2.0 installed, use a Workstation Conduit on a recognized Slick Workbench to select valid input filters and route completed blocks back to your network.",
+          "Mob Lure and Mob Reaper already provide searchable mob-selection controls in their own settings, rather than using a separate mob-head filter."
+        ]
       }
     ],
     "related": [
@@ -1214,19 +2012,206 @@
     ],
     "art": "assets/cards/mobworks.gif",
     "still": "assets/cards/mobworks-still.png",
-    "next_release": {
+    "published_release": {
       "version": "1.0.2",
-      "availability": "under-final-validation",
-      "sections": [
+      "availability": "public",
+      "count": 21,
+      "target_scope": "21 public files cover Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 on Fabric, Forge and NeoForge, sharing Fabric files with Quilt through 26.3 only. Quilt 26.4 and 26.4.1 are excluded. Follow the exact file changelog for loader and API requirements.",
+      "core_requirement": "Requires a compatible Aztec's Core. Use matching Core 1.3.0 for the current collection update; check the exact file requirements for older Core combinations.",
+      "public_targets": [
         {
-          "id": "slick-automation",
-          "title": "Automate The Slick Workbench",
-          "paragraph": "Mobworks 1.0.2 exposes the Slick Workbench’s sided inventory without exposing upgrades.",
-          "bullets": [
-            "Insert an eligible block from the top; extract the completed Slick block from the bottom. Keep Phantom Membranes and available output space ready.",
-            "With Sorting System 1.2.0 installed, use a Workstation Conduit on a recognized Slick Workbench to select valid input filters and route completed blocks back to your network.",
-            "Mob Lure and Mob Reaper already provide searchable mob-selection controls in their own settings, rather than using a separate mob-head filter."
-          ]
+          "minecraft": "26.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666638,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666638",
+          "sha256": "a8beb4c4d448411c6ae413d1fc742f684558649f0ceb8d857805af723fc48884"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666642,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666642",
+          "sha256": "d6f9ab690a4fb453ff154d657eef3f8a868c22e70592239972d92c0e5aa47642"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666646,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666646",
+          "sha256": "b4d3f46aca8c0a6b00adba5bcfb208a95869293cacb362c34ea135b753779d09"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666649,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666649",
+          "sha256": "66fc805425b5a919fec65f73b6642de0011384c50edabb81024df7d60b833825"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666652,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666652",
+          "sha256": "a0ff370455628a6e76f63b45046d9e6d56c86732c9903a1e4f709c6b2ad934f6"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666657,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666657",
+          "sha256": "b20ecf2ee6cb1b5d766ce56b4d7d71cfd666197ca48a700ba1443b6f8bdf90d2"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666661,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666661",
+          "sha256": "ca68fdd5084862a621fb972bb3f683471dd9303424c164264ddaf3d7558225c1"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666639,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666639",
+          "sha256": "abd3912f5c58b09a80e87ccff25e92e8f807f8e956e967999eddbe62e7e2b796"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666644,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666644",
+          "sha256": "ad74a1f41209d3fbd8b0c43975ba78688295e0f988e21dd51668c7d15e9b7fb0"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666647,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666647",
+          "sha256": "f37646f3b7df2f9729734140b0377725e7494e5ed0dbb66b5db7013a524af862"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666650,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666650",
+          "sha256": "081e054e2c747a02af62dab7bf10d196f4196124cf700b8e60ec924dd50d3311"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666655,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666655",
+          "sha256": "d0f99fc481c7e6ce14a3ca97c1a1c1ab1285b31c6e1936468cb9a92833caa4fe"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666658,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666658",
+          "sha256": "2310da948f829186a0e2ec646ceb6a9dfcfac3675dbaffc01d4af487a305792f"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666662,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666662",
+          "sha256": "944ad0f7db75c16ebc81c728faaf2e365d8cb979435f58f37c5710940f681062"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666640,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666640",
+          "sha256": "f4ddec91da78b7e812cfe792697eeb2f44c1dd2313c858bd3c9bcd12b6d803f7"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666645,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666645",
+          "sha256": "d9471d89e8178891893eba308dfa7b5fc5961c09f8aeb9a117ef97f661d787bf"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666648,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666648",
+          "sha256": "b01692d93a390e512b55eb9d44e8221062e3a170f8fe99ec346fc9c60b8ba68f"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666651,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666651",
+          "sha256": "c4f6e25a95abdd4113bbd23ca21ec44f19e5f6d79ed820f8955c4228c7956022"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666656,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666656",
+          "sha256": "a8ca4b95f9e2e48f12dfef8ea1a344541091436b2bf849dddc70abe65c8b8b59"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666659,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666659",
+          "sha256": "b2dc331b1e4658a3fadfb1b3067658ab5311ca3e2cb8c0d6d21ad0bffdff6950"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666663,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-mobworks/files/10666663",
+          "sha256": "76c83bb8a67336e39b87bdd4c0af61723a2bbf307414a63ea2dee7a137648513"
         }
       ]
     }
@@ -1262,6 +2247,11 @@
         "id": "upgrades",
         "title": "Pot Upgrades",
         "paragraph": "Tree Pots has upgrade slots and tiered progression. Compatible new Core-dependent releases use common upgrade items; older standalone releases may have separate Tree Pots-specific upgrades."
+      },
+      {
+        "id": "compatibility-update",
+        "title": "Compatibility And Safe Updates",
+        "paragraph": "Tree Pots 1.0.7 aligns Core integration and loader compatibility with the collection. Existing pots retain their growth and harvest mechanics. Install the matching file for your Minecraft and loader version; follow the exact requirements for optional integration."
       }
     ],
     "related": [
@@ -1271,14 +2261,206 @@
     ],
     "art": "assets/cards/tree-pots.gif",
     "still": "assets/cards/tree-pots-still.png",
-    "next_release": {
+    "published_release": {
       "version": "1.0.7",
-      "availability": "under-final-validation",
-      "sections": [
+      "availability": "public",
+      "count": 21,
+      "target_scope": "21 public files cover Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 on Fabric, Forge and NeoForge, sharing Fabric files with Quilt through 26.3 only. Quilt 26.4 and 26.4.1 are excluded. Follow the exact file changelog for loader and API requirements.",
+      "core_requirement": "Requires a compatible Aztec's Core. Use matching Core 1.3.0 for the current collection update; check the exact file requirements for older Core combinations.",
+      "public_targets": [
         {
-          "id": "compatibility-update",
-          "title": "Compatibility And Safe Updates",
-          "paragraph": "Tree Pots 1.0.7 aligns Core integration and loader compatibility with the collection. Existing pots retain their growth and harvest mechanics. Install the matching file for your Minecraft and loader version; follow the exact requirements for optional integration."
+          "minecraft": "26.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666704,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666704",
+          "sha256": "bde82c8bc707aad1860b8a17bf2aca6e44688aa6b649f279f83e49ef97556371"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666708,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666708",
+          "sha256": "48f4d662d91d3ee371b5bfe956551f746e645d2e8be1f399ffd8b081ce414f75"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666715,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666715",
+          "sha256": "e754c3d56d8a5ec632849b307cfa31ba16d0a244ee20d905e58af15db7ff8e7e"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666721,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666721",
+          "sha256": "4844b1354a6f481670868a8061944ac9515420d7e03a11e68859a11f4317a4b5"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666725,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666725",
+          "sha256": "b434758b07409d76cbf404798124d24fa276612fb4adf643ce6870cbfa81fb2e"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666733,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666733",
+          "sha256": "5d09a6be811d378d5afdf145181b38c17db3f5a38c99305edb7927bd4feaaa9f"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666739,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666739",
+          "sha256": "95089cc37d5e32330db098cf4a17f2c5f51963729c119df3a56d59a5c95c25d6"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666706,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666706",
+          "sha256": "53825b93e1f7907f7efcb89809d4b6d8559540c593eed681cc8734c6614783b1"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666710,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666710",
+          "sha256": "a1c69e82791d65e32c73abf2c3c9369cdabb8f7406ecde32ca0ff8e786e3539f"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666718,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666718",
+          "sha256": "a6e9880919da4b2525e2fd009a2a960d0be36f8d0a0db99b6d30861c469c6a39"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666722,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666722",
+          "sha256": "bda4caa1dbda7647419671a45ff7bd697c597496d33bc74306078e580c589a2b"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666727,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666727",
+          "sha256": "8513adc32eaf391a29415924398dbbf7c9212f1920a31902d04bf098a8b1e222"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666737,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666737",
+          "sha256": "ad4f2e82506591543f7faea3ed06d7adb0969f4142cabc2995a0858c50b356c1"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666740,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666740",
+          "sha256": "2e4dc60a04a7b346bd9be0e758fff3001a40ff23fda1333db7d0d8306ed26617"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666707,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666707",
+          "sha256": "14ce69f8bb7cd242fadd5857c1ed3a45c5250440df0d725086dc09386d3bd2f0"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666712,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666712",
+          "sha256": "cbc16abacdcc088d688e49d98bd5840df40c093b3aa94e16a8de7413734c877d"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666719,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666719",
+          "sha256": "c5031c5a929e5977b85e7ddfeec3ff72e218108497bc94dfb3e8753145321505"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666723,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666723",
+          "sha256": "4342a0fce9f38db8d6ce263a7f396d82cb40b1eb308e5dc153f6047184f0a711"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666729,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666729",
+          "sha256": "ddf53083eb83f79acbe9eddde2f65514f628c0ba588fcdb884dd38670edef922"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666738,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666738",
+          "sha256": "cb9cd9705c583ad8bbff7a040d75f8450c242ba33a9a8f213489a6c068d8549d"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666746,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-tree-pots/files/10666746",
+          "sha256": "6b3422c637699ad75900fd4036f39714f196a50172c601e52bf9fbfe3aa1cd80"
         }
       ]
     }
@@ -1488,6 +2670,18 @@
           "The subtle red tint near a trapped chest's clasp identifies it without changing the clasp itself.",
           "Bamboo campfires use clean bamboo-specific styling rather than recolored log artwork."
         ]
+      },
+      {
+        "id": "bookshelves",
+        "title": "Wooden Bookshelves That Power Enchanting",
+        "paragraph": "Wood Variants 1.1.0 adds matching bookshelves to the existing wood families. Each gives the same enchanting power as a vanilla bookshelf, so a room built from mixed wood finishes still powers the enchanting table.",
+        "bullets": [
+          "Craft a vanilla Bookshelf with the corresponding wood planks (or Bamboo Planks) to convert it to that finish.",
+          "Oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, pale oak, crimson, warped and bamboo are supported where the wood exists. Poplar is included on Minecraft 26.3 and later where that wood is registered.",
+          "Position shelves as in vanilla: leave the required empty gap around the enchanting table. Each shelf provides one enchanting-power unit. Obstructions can block it.",
+          "Bookshelves drop books unless mined with Silk Touch. The variants use vanilla-style behavior and creative items remain grouped by wood finish.",
+          "With Sorting System installed, supported conversions let all four Sorting Barrel tiers match compatible wood variants without losing linked contents or filters."
+        ]
       }
     ],
     "related": [
@@ -1495,21 +2689,206 @@
       "botanical-paintings",
       "sorting-system"
     ],
-    "next_release": {
+    "published_release": {
       "version": "1.1.0",
-      "availability": "under-final-validation",
-      "sections": [
+      "availability": "public",
+      "count": 21,
+      "target_scope": "21 public files cover Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 on Fabric, Forge and NeoForge, sharing Fabric files with Quilt through 26.3 only. Quilt 26.4 and 26.4.1 are excluded. Follow the exact file changelog for loader and API requirements.",
+      "core_requirement": "Requires a compatible Aztec's Core. Use matching Core 1.3.0 for the current collection update; check the exact file requirements for older Core combinations.",
+      "public_targets": [
         {
-          "id": "bookshelves",
-          "title": "Wooden Bookshelves That Power Enchanting",
-          "paragraph": "Wood Variants 1.1.0 adds matching bookshelves to the existing wood families. Each gives the same enchanting power as a vanilla bookshelf, so a room built from mixed wood finishes still powers the enchanting table.",
-          "bullets": [
-            "Craft a vanilla Bookshelf with the corresponding wood planks (or Bamboo Planks) to convert it to that finish.",
-            "Oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, pale oak, crimson, warped and bamboo are supported where the wood exists. Poplar is included on Minecraft 26.3 and later where that wood is registered.",
-            "Position shelves as in vanilla: leave the required empty gap around the enchanting table. Each shelf provides one enchanting-power unit. Obstructions can block it.",
-            "Bookshelves drop books unless mined with Silk Touch. The variants use vanilla-style behavior and creative items remain grouped by wood finish.",
-            "With Sorting System installed, supported conversions let all four Sorting Barrel tiers match compatible wood variants without losing linked contents or filters."
-          ]
+          "minecraft": "26.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666819,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666819",
+          "sha256": "7563db34518380e4f8d949d723346b7ae8756b9989d4818ee61a9f574fef3a7f"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666825,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666825",
+          "sha256": "eacd4ba60dd663e6029d0e07f0a2889cb2291092065c7c2d1d6b6edc4b0760a4"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666830,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666830",
+          "sha256": "e4cf39b663554c070f5442589ec72bc6f20f74dafac7c7bf694dffa5a932ceb5"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666835,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666835",
+          "sha256": "85809099f4a8d73d9116d13df89642e9b60533ac8fb45b7fec92017fa1149647"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666839,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666839",
+          "sha256": "54a89fcf816c8723530c5fe803de96a8a10a9a230b30c0f456fc64cbc975e52a"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666844,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666844",
+          "sha256": "c9ac015b3348b6f1873d5bf981e4d0288b7e2e20f5186af78bb05823dd0a6801"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666849,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666849",
+          "sha256": "f7884a1fd567a08bd65085c98a9c23bad239de8db7b583a2a216c1e24228fba6"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666821,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666821",
+          "sha256": "409cdc96fee1b646c5c48883404b15bff03d5e22cc1ee381366a0b023366658d"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666827,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666827",
+          "sha256": "714fa075f97efdace2447d88c0f2633a626814bfda29b9174de39ba7528f5fe5"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666831,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666831",
+          "sha256": "acf0e4668656b4e70c31a9edcfb1b9fcc47fae71fbe384f2c779ffbfbedcf8b0"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666837,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666837",
+          "sha256": "eb07e65df136ed630ac491e7926dda4d532b736eb8663eb47309adcd1f17f046"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666841,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666841",
+          "sha256": "8e792b7d0419f5b0d8a7a371b1cfcb6df9b26fa0aedc54a919753d1064ab00a0"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666846,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666846",
+          "sha256": "e41a8a3be323676090f21ab8197258db9e84f6a609ceab282b42b73bab3b1087"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666857,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666857",
+          "sha256": "1b76b5b99631cdf5a0e2b76f5b5429735e839d9e717b875a318c408d6b7ff5fe"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666824,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666824",
+          "sha256": "3ffb4d32092dbd5f5a1ccff33313297d8a42811fdfa4f0388e80e2d0b85f594c"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666828,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666828",
+          "sha256": "68f7534e94ed8c5b76071d6cc61db76aee4f3522ffa783066881a617acfd43a8"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666833,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666833",
+          "sha256": "2ba624a93ebfa6b0eed9d16421c0722612ab08873a4295e63f6bb7d6ccc61b4f"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666838,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666838",
+          "sha256": "b5b85a3e0e0b88867dd9c32375de73e43059641669cd3c3e4cd834806762f40e"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666842,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+          "sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666847,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666847",
+          "sha256": "b3a58f31fb656749f3b69b89f4ad2c73223ac5a3d020a2848c57678b26192a7f"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666861,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666861",
+          "sha256": "a0f2e7fbf57d084deea11a3e9ea184eacdc0f04f3a688bce62f4925b04920dae"
         }
       ]
     }
@@ -1671,6 +3050,16 @@
         "id": "difficulty",
         "title": "Difficulty And Compatibility",
         "paragraph": "Recent versions avoid spawning the Cinderspawn on Peaceful difficulty and improve behavior and visibility in multiplayer. Match the server and client versions, and review the release changelog for precise compatibility."
+      },
+      {
+        "id": "cinderheart-trade",
+        "title": "Trade Spare Cinderhearts",
+        "paragraph": "Cinderspawn 0.1.4 gives spare Cinderhearts a use after reaching the permanent health cap. A Master Cleric can purchase a Cinderheart for 20 emeralds, up to two trades per restock.",
+        "bullets": [
+          "A Master Cleric selects trades from its expanded vanilla pool. Not every Master Cleric will offer this trade.",
+          "The original Cinderheart still grants 2.5 permanent hearts per use, up to four uses (+10 hearts total). Trading a spare heart does not increase the limit.",
+          "The new offer does not replace the full vanilla trade list."
+        ]
       }
     ],
     "related": [
@@ -1680,19 +3069,206 @@
     ],
     "art": "assets/cards/cinderspawn.gif",
     "still": "assets/cards/cinderspawn-still.png",
-    "next_release": {
+    "published_release": {
       "version": "0.1.4",
-      "availability": "under-final-validation",
-      "sections": [
+      "availability": "public",
+      "count": 21,
+      "target_scope": "21 public files cover Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 on Fabric, Forge and NeoForge, sharing Fabric files with Quilt through 26.3 only. Quilt 26.4 and 26.4.1 are excluded. Follow the exact file changelog for loader and API requirements.",
+      "core_requirement": "Requires a compatible Aztec's Core. Use matching Core 1.3.0 for the current collection update; check the exact file requirements for older Core combinations.",
+      "public_targets": [
         {
-          "id": "cinderheart-trade",
-          "title": "Trade Spare Cinderhearts",
-          "paragraph": "Cinderspawn 0.1.4 gives spare Cinderhearts a use after reaching the permanent health cap. A Master Cleric can purchase a Cinderheart for 20 emeralds, up to two trades per restock.",
-          "bullets": [
-            "A Master Cleric selects trades from its expanded vanilla pool. Not every Master Cleric will offer this trade.",
-            "The original Cinderheart still grants 2.5 permanent hearts per use, up to four uses (+10 hearts total). Trading a spare heart does not increase the limit.",
-            "The new offer does not replace the full vanilla trade list."
-          ]
+          "minecraft": "26.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666613,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666613",
+          "sha256": "16ae96b11e253791fb434d7aaced7de51e7b23081801e3088d08c0827bd90813"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666617,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666617",
+          "sha256": "b19aa9d3437f218b649a6f2ad307d8392d4bac22c89befa3b36f5545c2c3d280"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666620,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666620",
+          "sha256": "a0c05a99e1f08c7de178197883944aa38ed38fc65836ccfe67693463f9ff0e25"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666625,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666625",
+          "sha256": "4a79b35bb0b60c41899bf6c919d0460fa1a2a1098109e48f5fbde5d715fd7c79"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Fabric",
+            "Quilt"
+          ],
+          "file_id": 10666628,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666628",
+          "sha256": "209c7609778893a1e1b7d991324c117cd79cc30d10d03fde549fe426b7018151"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666631,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666631",
+          "sha256": "8b00cedfe658386a49e99dc42c187ce6199fc269d6cf6e06107efb6dbcfa042a"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Fabric"
+          ],
+          "file_id": 10666634,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666634",
+          "sha256": "1189c30519b30cdfe1fe3729de07c98ffb4e87010035480dc38d8b8342876525"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666614,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666614",
+          "sha256": "e68c8d30e514e00a99a91468db8980a2765db9a1b3f7c28428b17f8e7d4390aa"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666618,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666618",
+          "sha256": "f221a66519d64ffeb9869c02e835d93657496b6e374e062860f308de7777c8b2"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666622,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666622",
+          "sha256": "b7bb4ab3853740e75bd1ccf4b23b90de5589162fe27f124e2c9f5018f8d22ee5"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666626,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666626",
+          "sha256": "af2238d09bae189326ef8e09c3d5eb304c197bc6b2238eaea6a0c7bdac114837"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666629,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666629",
+          "sha256": "79a5b981e13d42314f7bb872754c61e73d3a6b810f4a74be56667b617011e6e1"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666632,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666632",
+          "sha256": "5a92b54510ca9b180fd0f317d2971cfb9e16db121408d56af4692483d1a06966"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "Forge"
+          ],
+          "file_id": 10666636,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666636",
+          "sha256": "f52752019b9a6ab9965143c0294134e4936d42b0b956d00d63f702fa0a00899e"
+        },
+        {
+          "minecraft": "26.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666616,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666616",
+          "sha256": "83aafec1432c9e9dc2f9dc6cb71d824f346913e7d4044cfc2510c0a8c18d0032"
+        },
+        {
+          "minecraft": "26.1.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666619,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666619",
+          "sha256": "41d9e56579e9ea8ecff4aeab0d2db251757623a4e3006eac75b67ff79b292b25"
+        },
+        {
+          "minecraft": "26.1.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666624,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666624",
+          "sha256": "3b68149cb69bbc2e7805f2caa5b51de30af8f780d33ee9ab4c69addd6ca0cb4f"
+        },
+        {
+          "minecraft": "26.2",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666627,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666627",
+          "sha256": "a16d8044f7d19665ca9cbeaf7b66bc14d6a4da01f7147e0a1840b4096998f515"
+        },
+        {
+          "minecraft": "26.3",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666630,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666630",
+          "sha256": "8f570a6cb59a7e93b82071c72621b82ab8e4003f8b1829d8c85f33126a640ce4"
+        },
+        {
+          "minecraft": "26.4",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666633,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666633",
+          "sha256": "586b9215669bac4fadda2de36d8f8c28c09723580be94cfef05e8a2ebfdc007f"
+        },
+        {
+          "minecraft": "26.4.1",
+          "loaders": [
+            "NeoForge"
+          ],
+          "file_id": 10666637,
+          "url": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-cinderspawn/files/10666637",
+          "sha256": "8d6c531e11f8dd6feb5491509f9a2eb43e308fe1fe50aa8a3e78aae887adad09"
         }
       ]
     }
