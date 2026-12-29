@@ -124,15 +124,16 @@ def render_table(t):
     rows=''.join('<tr>'+''.join(f'<td>{h(x)}</td>' for x in row)+'</tr>' for row in t['rows'])
     return f'<div class="table-wrap"><table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
 def recipe(r):
-    labels=dict(r['legend'])
-    cells=''.join(f'<span class="slot" title="{h(labels.get(c,"Empty"))}" aria-label="{h(labels.get(c,"Empty"))}">{h(c)}</span>' for c in r['cells'])
-    legend=''.join(f'<div><b>{h(k)}</b><span>{h(v)}</span></div>' for k,v in r['legend'])
-    return f'<div class="recipe"><h3>{h(r["title"])}</h3><div class="recipe-content"><div class="recipe-grid" role="img" aria-label="{h("Crafting grid for "+r["title"])}">{cells}</div><div class="recipe-legend">{legend}</div></div></div>'
+    from recipe_cards import RECIPES, render
+    return render(RECIPES[r['title']], '../../', guide=True)
 def section(s):
     out=f'<section><h2 id="{h(s["id"])}">{h(s["title"])}</h2>'
     if s.get('paragraph'):out+=f'<p>{h(s["paragraph"])}</p>'
     if s.get('table'):out+=render_table(s['table'])
-    if s.get('recipes'):out+='<div class="recipe-list">'+''.join(recipe(r) for r in s['recipes'])+'</div>'
+    if s.get('recipes'):out+='<div class="mc-recipes">'+''.join(recipe(r) for r in s['recipes'])+'</div>'
+    if s['id']=='bookshelves':
+        from recipe_cards import RECIPES, guide_cards
+        out+=guide_cards([RECIPES['Oak Bookshelf']])
     if s.get('bullets'):out+='<ul>'+''.join(f'<li>{h(x)}</li>' for x in s['bullets'])+'</ul>'
     if s.get('links'):
         def section_link(link):

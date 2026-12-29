@@ -1,0 +1,918 @@
+{
+  "recipes": [
+    {
+      "recipe_id": "aztec_core:overworld_upgrade",
+      "cells": [
+        "minecraft:obsidian",
+        "minecraft:iron_ingot",
+        "minecraft:obsidian",
+        "minecraft:stone",
+        "minecraft:deepslate",
+        "minecraft:redstone",
+        "minecraft:obsidian",
+        "minecraft:iron_ingot",
+        "minecraft:obsidian"
+      ],
+      "count": 1,
+      "id": "aztecs_core:overworld_upgrade",
+      "title": "Overworld Dimension Upgrade",
+      "slug": "core",
+      "version": "1.3.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666877",
+      "verified_sha256": "e74d42d6a6de33c2d761c84e61fce8f8a576d4f6e429b0b78a402d03084c71a9",
+      "checked_targets": 21,
+      "condition": "Requires Void Miner to be installed."
+    },
+    {
+      "recipe_id": "aztec_core:nether_upgrade",
+      "cells": [
+        "minecraft:obsidian",
+        "minecraft:blaze_rod",
+        "minecraft:obsidian",
+        "minecraft:quartz_block",
+        "minecraft:magma_cream",
+        "minecraft:redstone_block",
+        "minecraft:obsidian",
+        "minecraft:blaze_rod",
+        "minecraft:obsidian"
+      ],
+      "count": 1,
+      "id": "aztecs_core:nether_upgrade",
+      "title": "Nether Upgrade",
+      "slug": "core",
+      "version": "1.3.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666877",
+      "verified_sha256": "e74d42d6a6de33c2d761c84e61fce8f8a576d4f6e429b0b78a402d03084c71a9",
+      "checked_targets": 21,
+      "condition": "Requires Void Miner to be installed."
+    },
+    {
+      "recipe_id": "aztec_core:end_upgrade",
+      "cells": [
+        "minecraft:obsidian",
+        "minecraft:ender_pearl",
+        "minecraft:obsidian",
+        "minecraft:end_stone",
+        "minecraft:chorus_fruit",
+        "minecraft:redstone_block",
+        "minecraft:obsidian",
+        "minecraft:ender_pearl",
+        "minecraft:obsidian"
+      ],
+      "count": 1,
+      "id": "aztecs_core:end_upgrade",
+      "title": "End Dimension Upgrade",
+      "slug": "core",
+      "version": "1.3.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-aztec-core/files/10666877",
+      "verified_sha256": "e74d42d6a6de33c2d761c84e61fce8f8a576d4f6e429b0b78a402d03084c71a9",
+      "checked_targets": 21,
+      "condition": "Requires Void Miner to be installed."
+    },
+    {
+      "recipe_id": "aztec_void_miner:void_miner",
+      "cells": [
+        "minecraft:obsidian",
+        "minecraft:deepslate",
+        "minecraft:obsidian",
+        "minecraft:amethyst_shard",
+        "aztecs_void_miner:void_miner_core",
+        "minecraft:amethyst_shard",
+        "minecraft:obsidian",
+        "minecraft:deepslate",
+        "minecraft:obsidian"
+      ],
+      "count": 1,
+      "id": "aztecs_void_miner:void_miner",
+      "title": "Void Miner",
+      "slug": "void-miner",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666807",
+      "verified_sha256": "84820833f5bbf993cf8fd06eeac403652f5ee0e8b6e6bcc40f4202e64f3acb81",
+      "checked_targets": 21,
+      "condition": ""
+    },
+    {
+      "recipe_id": "aztecs_void_miner:void_miner_core",
+      "cells": [
+        "minecraft:diamond",
+        "minecraft:echo_shard",
+        "minecraft:diamond",
+        null,
+        "minecraft:blast_furnace",
+        null,
+        "minecraft:diamond",
+        "minecraft:echo_shard",
+        "minecraft:diamond"
+      ],
+      "count": 1,
+      "id": "aztecs_void_miner:void_miner_core",
+      "title": "Void Miner Core",
+      "slug": "void-miner",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666807",
+      "verified_sha256": "84820833f5bbf993cf8fd06eeac403652f5ee0e8b6e6bcc40f4202e64f3acb81",
+      "checked_targets": 21,
+      "condition": ""
+    },
+    {
+      "recipe_id": "aztecs_void_miner:void_miner_2",
+      "cells": [
+        "minecraft:obsidian",
+        "minecraft:ender_eye",
+        "minecraft:obsidian",
+        "minecraft:diamond",
+        "aztecs_void_miner:void_miner",
+        "minecraft:diamond",
+        "minecraft:obsidian",
+        "minecraft:ender_eye",
+        "minecraft:obsidian"
+      ],
+      "count": 1,
+      "id": "aztecs_void_miner:void_miner_2",
+      "title": "Void Miner II",
+      "slug": "void-miner",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666807",
+      "verified_sha256": "84820833f5bbf993cf8fd06eeac403652f5ee0e8b6e6bcc40f4202e64f3acb81",
+      "checked_targets": 21,
+      "condition": ""
+    },
+    {
+      "recipe_id": "aztecs_void_miner:void_miner_3",
+      "cells": [
+        "minecraft:crying_obsidian",
+        "minecraft:echo_shard",
+        "minecraft:crying_obsidian",
+        "minecraft:netherite_scrap",
+        "aztecs_void_miner:void_miner_2",
+        "minecraft:netherite_scrap",
+        "minecraft:crying_obsidian",
+        "minecraft:echo_shard",
+        "minecraft:crying_obsidian"
+      ],
+      "count": 1,
+      "id": "aztecs_void_miner:void_miner_3",
+      "title": "Void Miner III",
+      "slug": "void-miner",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecs-void-miner/files/10666807",
+      "verified_sha256": "84820833f5bbf993cf8fd06eeac403652f5ee0e8b6e6bcc40f4202e64f3acb81",
+      "checked_targets": 21,
+      "condition": ""
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:acacia_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:acacia_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:acacia_bookshelf",
+      "title": "Acacia Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 21,
+      "minecraft_range": "26.1 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:bamboo_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:bamboo_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:bamboo_bookshelf",
+      "title": "Bamboo Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 21,
+      "minecraft_range": "26.1 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:birch_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:birch_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:birch_bookshelf",
+      "title": "Birch Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 21,
+      "minecraft_range": "26.1 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:cherry_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:cherry_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:cherry_bookshelf",
+      "title": "Cherry Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 21,
+      "minecraft_range": "26.1 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:crimson_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:crimson_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:crimson_bookshelf",
+      "title": "Crimson Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 21,
+      "minecraft_range": "26.1 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:dark_oak_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:dark_oak_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:dark_oak_bookshelf",
+      "title": "Dark Oak Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 21,
+      "minecraft_range": "26.1 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:jungle_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:jungle_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:jungle_bookshelf",
+      "title": "Jungle Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 21,
+      "minecraft_range": "26.1 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:mangrove_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:mangrove_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:mangrove_bookshelf",
+      "title": "Mangrove Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 21,
+      "minecraft_range": "26.1 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:oak_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:oak_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:oak_bookshelf",
+      "title": "Oak Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 21,
+      "minecraft_range": "26.1 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:pale_oak_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:pale_oak_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:pale_oak_bookshelf",
+      "title": "Pale Oak Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 21,
+      "minecraft_range": "26.1 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:poplar_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:poplar_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:poplar_bookshelf",
+      "title": "Poplar Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 9,
+      "minecraft_range": "26.3 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:spruce_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:spruce_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:spruce_bookshelf",
+      "title": "Spruce Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 21,
+      "minecraft_range": "26.1 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    },
+    {
+      "recipe_id": "aztecs_wood_variants:warped_bookshelf",
+      "cells": [
+        "minecraft:bookshelf",
+        "minecraft:warped_planks",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "count": 1,
+      "id": "aztecs_wood_variants:warped_bookshelf",
+      "title": "Warped Bookshelf",
+      "slug": "wood-variants",
+      "version": "1.1.0",
+      "file": "https://www.curseforge.com/minecraft/mc-mods/aztecvipers-wood-variants/files/10666842",
+      "verified_sha256": "c3e149ec9cce2b286f3d6fde29b4742b77716a330322243213d62c395f499330",
+      "checked_targets": 21,
+      "minecraft_range": "26.1 to 26.4.1",
+      "condition": "Shapeless transmutation, preserving compatible components such as custom names.",
+      "type": "transmute"
+    }
+  ],
+  "names": {
+    "minecraft:obsidian": "Obsidian",
+    "minecraft:iron_ingot": "Iron Ingot",
+    "minecraft:stone": "Stone",
+    "minecraft:deepslate": "Deepslate",
+    "minecraft:redstone": "Redstone Dust",
+    "minecraft:blaze_rod": "Blaze Rod",
+    "minecraft:quartz_block": "Block of Quartz",
+    "minecraft:magma_cream": "Magma Cream",
+    "minecraft:redstone_block": "Block of Redstone",
+    "minecraft:ender_pearl": "Ender Pearl",
+    "minecraft:end_stone": "End Stone",
+    "minecraft:chorus_fruit": "Chorus Fruit",
+    "minecraft:diamond": "Diamond",
+    "minecraft:echo_shard": "Echo Shard",
+    "minecraft:blast_furnace": "Blast Furnace",
+    "minecraft:amethyst_shard": "Amethyst Shard",
+    "minecraft:ender_eye": "Eye of Ender",
+    "minecraft:crying_obsidian": "Crying Obsidian",
+    "minecraft:netherite_scrap": "Netherite Scrap",
+    "aztecs_core:overworld_upgrade": "Overworld Dimension Upgrade",
+    "aztecs_core:nether_upgrade": "Nether Upgrade",
+    "aztecs_core:end_upgrade": "End Dimension Upgrade",
+    "aztecs_void_miner:void_miner": "Void Miner",
+    "aztecs_void_miner:void_miner_core": "Void Miner Core",
+    "aztecs_void_miner:void_miner_2": "Void Miner II",
+    "aztecs_void_miner:void_miner_3": "Void Miner III",
+    "minecraft:bookshelf": "Bookshelf",
+    "aztecs_wood_variants:acacia_bookshelf": "Acacia Bookshelf",
+    "minecraft:acacia_planks": "Acacia Planks",
+    "aztecs_wood_variants:bamboo_bookshelf": "Bamboo Bookshelf",
+    "minecraft:bamboo_planks": "Bamboo Planks",
+    "aztecs_wood_variants:birch_bookshelf": "Birch Bookshelf",
+    "minecraft:birch_planks": "Birch Planks",
+    "aztecs_wood_variants:cherry_bookshelf": "Cherry Bookshelf",
+    "minecraft:cherry_planks": "Cherry Planks",
+    "aztecs_wood_variants:crimson_bookshelf": "Crimson Bookshelf",
+    "minecraft:crimson_planks": "Crimson Planks",
+    "aztecs_wood_variants:dark_oak_bookshelf": "Dark Oak Bookshelf",
+    "minecraft:dark_oak_planks": "Dark Oak Planks",
+    "aztecs_wood_variants:jungle_bookshelf": "Jungle Bookshelf",
+    "minecraft:jungle_planks": "Jungle Planks",
+    "aztecs_wood_variants:mangrove_bookshelf": "Mangrove Bookshelf",
+    "minecraft:mangrove_planks": "Mangrove Planks",
+    "aztecs_wood_variants:oak_bookshelf": "Oak Bookshelf",
+    "minecraft:oak_planks": "Oak Planks",
+    "aztecs_wood_variants:pale_oak_bookshelf": "Pale Oak Bookshelf",
+    "minecraft:pale_oak_planks": "Pale Oak Planks",
+    "aztecs_wood_variants:poplar_bookshelf": "Poplar Bookshelf",
+    "minecraft:poplar_planks": "Poplar Planks",
+    "aztecs_wood_variants:spruce_bookshelf": "Spruce Bookshelf",
+    "minecraft:spruce_planks": "Spruce Planks",
+    "aztecs_wood_variants:warped_bookshelf": "Warped Bookshelf",
+    "minecraft:warped_planks": "Warped Planks"
+  },
+  "icons": {
+    "minecraft:obsidian": {
+      "src": "assets/items/atlas-003.png",
+      "x": "-1322",
+      "y": "-662",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:iron_ingot": {
+      "src": "assets/items/atlas-001.png",
+      "x": "-1454",
+      "y": "-1718",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:stone": {
+      "src": "assets/items/atlas-005.png",
+      "x": "-1718",
+      "y": "-1850",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:deepslate": {
+      "src": "assets/items/atlas-005.png",
+      "x": "-1058",
+      "y": "-2",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:redstone": {
+      "src": "assets/items/atlas-003.png",
+      "x": "-398",
+      "y": "-1718",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:blaze_rod": {
+      "src": "assets/items/atlas-006.png",
+      "x": "-266",
+      "y": "-134",
+      "width": "1980",
+      "height": "1188"
+    },
+    "minecraft:quartz_block": {
+      "src": "assets/items/atlas-005.png",
+      "x": "-1190",
+      "y": "-1454",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:magma_cream": {
+      "src": "assets/items/atlas-004.png",
+      "x": "-1190",
+      "y": "-1850",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:redstone_block": {
+      "src": "assets/items/atlas-006.png",
+      "x": "-266",
+      "y": "-662",
+      "width": "1980",
+      "height": "1188"
+    },
+    "minecraft:ender_pearl": {
+      "src": "assets/items/atlas-003.png",
+      "x": "-398",
+      "y": "-1058",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:end_stone": {
+      "src": "assets/items/recipe-cards/end_stone.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:chorus_fruit": {
+      "src": "assets/items/recipe-cards/chorus_fruit.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:diamond": {
+      "src": "assets/items/atlas-001.png",
+      "x": "-1322",
+      "y": "-2",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:echo_shard": {
+      "src": "assets/items/atlas-002.png",
+      "x": "-1718",
+      "y": "-662",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:blast_furnace": {
+      "src": "assets/items/atlas-004.png",
+      "x": "-662",
+      "y": "-794",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:amethyst_shard": {
+      "src": "assets/items/atlas-001.png",
+      "x": "-1718",
+      "y": "-134",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:ender_eye": {
+      "src": "assets/items/atlas-003.png",
+      "x": "-662",
+      "y": "-2",
+      "width": "1980",
+      "height": "1980"
+    },
+    "minecraft:crying_obsidian": {
+      "src": "assets/items/recipe-cards/crying_obsidian.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:netherite_scrap": {
+      "src": "assets/items/atlas-003.png",
+      "x": "-926",
+      "y": "-1190",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_core:overworld_upgrade": {
+      "src": "assets/items/recipe-cards/overworld_upgrade.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "aztecs_core:nether_upgrade": {
+      "src": "assets/items/atlas-001.png",
+      "x": "-1190",
+      "y": "-134",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_core:end_upgrade": {
+      "src": "assets/items/recipe-cards/end_upgrade.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "aztecs_void_miner:void_miner": {
+      "src": "assets/items/atlas-003.png",
+      "x": "-1190",
+      "y": "-1322",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_void_miner:void_miner_core": {
+      "src": "assets/items/atlas-006.png",
+      "x": "-266",
+      "y": "-266",
+      "width": "1980",
+      "height": "1188"
+    },
+    "aztecs_void_miner:void_miner_2": {
+      "src": "assets/items/recipe-cards/void_miner_2.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "aztecs_void_miner:void_miner_3": {
+      "src": "assets/items/recipe-cards/void_miner_3.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:bookshelf": {
+      "src": "assets/items/recipe-cards/bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "aztecs_wood_variants:acacia_bookshelf": {
+      "src": "assets/items/recipe-cards/acacia_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:acacia_planks": {
+      "src": "assets/items/atlas-001.png",
+      "x": "-794",
+      "y": "-1586",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_wood_variants:bamboo_bookshelf": {
+      "src": "assets/items/recipe-cards/bamboo_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:bamboo_planks": {
+      "src": "assets/items/atlas-004.png",
+      "x": "-134",
+      "y": "-1850",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_wood_variants:birch_bookshelf": {
+      "src": "assets/items/recipe-cards/birch_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:birch_planks": {
+      "src": "assets/items/atlas-005.png",
+      "x": "-1322",
+      "y": "-794",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_wood_variants:cherry_bookshelf": {
+      "src": "assets/items/recipe-cards/cherry_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:cherry_planks": {
+      "src": "assets/items/atlas-001.png",
+      "x": "-1850",
+      "y": "-1190",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_wood_variants:crimson_bookshelf": {
+      "src": "assets/items/recipe-cards/crimson_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:crimson_planks": {
+      "src": "assets/items/atlas-005.png",
+      "x": "-1190",
+      "y": "-1718",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_wood_variants:dark_oak_bookshelf": {
+      "src": "assets/items/recipe-cards/dark_oak_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:dark_oak_planks": {
+      "src": "assets/items/atlas-006.png",
+      "x": "-2",
+      "y": "-398",
+      "width": "1980",
+      "height": "1188"
+    },
+    "aztecs_wood_variants:jungle_bookshelf": {
+      "src": "assets/items/recipe-cards/jungle_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:jungle_planks": {
+      "src": "assets/items/atlas-003.png",
+      "x": "-1058",
+      "y": "-1322",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_wood_variants:mangrove_bookshelf": {
+      "src": "assets/items/recipe-cards/mangrove_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:mangrove_planks": {
+      "src": "assets/items/atlas-004.png",
+      "x": "-398",
+      "y": "-1322",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_wood_variants:oak_bookshelf": {
+      "src": "assets/items/recipe-cards/oak_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:oak_planks": {
+      "src": "assets/items/atlas-005.png",
+      "x": "-1058",
+      "y": "-1058",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_wood_variants:pale_oak_bookshelf": {
+      "src": "assets/items/recipe-cards/pale_oak_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:pale_oak_planks": {
+      "src": "assets/items/atlas-002.png",
+      "x": "-926",
+      "y": "-2",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_wood_variants:poplar_bookshelf": {
+      "src": "assets/items/recipe-cards/poplar_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:poplar_planks": {
+      "src": "assets/items/atlas-001.png",
+      "x": "-794",
+      "y": "-1058",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_wood_variants:spruce_bookshelf": {
+      "src": "assets/items/recipe-cards/spruce_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:spruce_planks": {
+      "src": "assets/items/atlas-001.png",
+      "x": "-530",
+      "y": "-1058",
+      "width": "1980",
+      "height": "1980"
+    },
+    "aztecs_wood_variants:warped_bookshelf": {
+      "src": "assets/items/recipe-cards/warped_bookshelf.png",
+      "x": "0",
+      "y": "0",
+      "width": "128",
+      "height": "128"
+    },
+    "minecraft:warped_planks": {
+      "src": "assets/items/atlas-001.png",
+      "x": "-1190",
+      "y": "-1190",
+      "width": "1980",
+      "height": "1980"
+    }
+  }
+}
