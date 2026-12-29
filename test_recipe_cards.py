@@ -3,6 +3,7 @@ import re,json,subprocess,hashlib
 from urllib.parse import urlsplit,unquote
 from html.parser import HTMLParser
 from recipe_cards import *
+from recipe_arrow import ARROW
 class Page(HTMLParser):
  def __init__(self): super().__init__(convert_charrefs=True); self.links=[]; self.ids=set()
  def handle_starttag(self,tag,attrs):

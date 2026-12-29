@@ -19,7 +19,7 @@ def slot(item,prefix,count=1):
 def item_url(r,prefix):
     ns,key=r['id'].split(':')
     return prefix+f'mods/{r["slug"]}/items/{ns}/{key}/'
-ARROW='<svg class="mc-arrow" viewBox="0 0 27 18" role="presentation" aria-hidden="true" shape-rendering="crispEdges"><path fill="#757575" d="M0 6h15V0h3v3h3v3h3v3h3v3h-3v3h-3v3h-3v-6H0z"/><path fill="#fff" d="M1 7h15V1h2v3h3v3h3v3h2v1h-3v3h-3v3h-2v-6H1z"/></svg>'
+from recipe_arrow import ARROW
 def render(r,prefix,guide=False):
     count=r['count']; title=h(r['title']); arrange='Arrange ingredients in any order' if r.get('type')=='transmute' else 'Shaped crafting'; mc_range=h(r.get('minecraft_range','26.1 to 26.4.1'))
     heading=title if guide else 'Crafting Table'
