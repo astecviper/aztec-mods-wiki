@@ -237,7 +237,11 @@
         const ok=(!kindField||kindField.value==='all'||kindField.value===card.dataset.kind)&&(!modField||modField.value==='all'||modField.value===card.dataset.mod)&&statusOk(card)&&terms.every(t=>normalize(card.dataset.search||'').includes(t));
         showCard(card,ok);if(ok)visible++;
       }
-      itemCount.textContent=visible+' of '+itemCards.length+' entries';
+      const isAlias=card=>(((card.querySelector('.item-card-status')||{}).textContent||'').includes('Legacy Alias'));
+      const itemTotal=itemCards.filter(card=>!isAlias(card)).length;
+      const visibleItems=itemCards.filter(card=>!card.hidden&&!isAlias(card)).length;
+      const visibleAliases=itemCards.filter(card=>!card.hidden&&isAlias(card)).length;
+      itemCount.textContent=visibleItems+' of '+itemTotal+' items'+(visibleAliases?' · '+visibleAliases+' legacy alias page'+(visibleAliases===1?'':'s'):'');
       itemEmpty.hidden=visible!==0;
     }
     const statusField=document.getElementById('item-status');function statusOk(card){if(!statusField||statusField.value==='all')return true;const label=(card.querySelector('.item-card-status')||{}).textContent||card.dataset.search||'';if(statusField.value==='legacy')return label.includes('Legacy');if(statusField.value==='upcoming')return label.includes('Upcoming');return label.includes('Published');}itemField.addEventListener('input',filterItems);kindField?.addEventListener('change',filterItems);modField?.addEventListener('change',filterItems);statusField?.addEventListener('change',filterItems);

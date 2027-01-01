@@ -79,7 +79,9 @@ for path,slug,p in [(ROOT/'items/index.html',None,'../'),(ROOT/'mods/core/items/
         if item_url(r,p) not in s:cards.append(catalog_card(r,p))
     s=s[:start]+''.join(cards)+s[start:]
     count=s.count('data-item-card data-kind=')
-    s=re.sub(r'(id="item-count"[^>]*>)\d+ entries',lambda m:m.group(1)+f'{count} entries',s)
+    aliases=s.count('>Legacy Alias</span>')
+    label=f'{count-aliases} items' if aliases else f'{count} entries'
+    s=re.sub(r'(id="item-count"[^>]*>)[^<]+',lambda m:m.group(1)+label,s)
     write(path,s)
 # Regenerate only changed search entries using the same visible HTML content pattern.
 search=ROOT/'assets/search-index.json'; index=json.loads(read(search)); by_url={e['url']:e for e in index}

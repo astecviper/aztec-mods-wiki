@@ -2902,7 +2902,7 @@
     "color": "#b9a9ed",
     "cf": "aztecvipers-runebands",
     "summary": "Discover collectible enchanted rings for exploration, combat, mobility and everyday magic.",
-    "overview": "Runebands introduces loot-discovered rings and expandable ring-slot capacity. Each ring grants a particular passive effect or ability, with a selection of craftable upgrades for some discovered rings.",
+    "overview": "Runebands introduces loot-discovered rings and expandable ring-slot capacity. Each ring grants a particular passive effect or ability, with a selection of craftable upgrades for some discovered rings. Runebands 1.2.3 defines 61 canonical items: 57 rings, 3 caches, and 1 Runeband Socket. This count comes from Runebands 1.2.3, not from the older 49-ring gallery label.",
     "start": [
       "Explore and obtain rings through their supported loot sources.",
       "Equip a discovered ring using the ring-slot interface or the supported right-click equipping controls.",
@@ -2959,7 +2959,7 @@
       {
         "id": "companions",
         "title": "Companions And Effects",
-        "paragraph": "Companion rings summon allies. Some recent builds adjust allied targeting so friendly defenders do not treat companions as hostile mobs. Updated ring-only effects can remain active without cluttering the potion-effect HUD; actual potions retain their own display."
+        "paragraph": "Companion rings summon allies. Some recent builds adjust allied targeting so friendly defenders do not treat companions as hostile mobs. Updated ring-only effects can remain active without cluttering the potion-effect HUD; actual potions retain their own display. The Experience Tether Ring needs XP Storage. The Cinder Orb Ring and the Cinderspawn Companion Ring need Cinderspawn. None of the three can be obtained or works without its companion mod."
       },
       {
         "id": "movement",
@@ -2969,7 +2969,7 @@
       {
         "id": "experience-tether",
         "title": "Experience Tether Ring And XP Storage",
-        "paragraph": "The Experience Tether Ring from Runebands sends collected experience orbs directly into a linked ordinary XP Obelisk while the ring is equipped. XP Storage must be installed alongside Runebands. The ring links to the normal XP Obelisk block, not a Nexus XP Obelisk or a Nexus network.",
+        "paragraph": "The Experience Tether Ring from Runebands sends collected experience orbs directly into a linked ordinary XP Obelisk while the ring is equipped. The Experience Tether Ring needs XP Storage. It cannot be obtained or work without XP Storage. The ring links to the normal XP Obelisk block, not a Nexus XP Obelisk or a Nexus network.",
         "bullets": [
           "Hold the Experience Tether Ring and use it on an XP Obelisk to link it. The item tooltip shows the linked block’s coordinates and dimension; use the ring on another ordinary XP Obelisk to change its link.",
           "Equip the linked ring in an available ring slot, then collect XP orbs as usual. Successful deposits go to the obelisk instead of the player’s experience bar; the ring does not move XP already stored in the player.",
