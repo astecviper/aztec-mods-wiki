@@ -34,7 +34,7 @@ for r in DATA['recipes']:
 for p in [ROOT/'mods/core/index.html',ROOT/'mods/void-miner/index.html',ROOT/'mods/wood-variants/index.html']:
  s=p.read_text(encoding='utf8'); assert 'class="recipe-list"' not in s
 for path in ['items/index.html','mods/core/items/index.html','mods/void-miner/items/index.html','mods/wood-variants/items/index.html']:
- s=(ROOT/path).read_text(encoding='utf8'); count=s.count('data-item-card data-kind='); assert f'>{count} entries</span>' in s,(path,count)
+ s=(ROOT/path).read_text(encoding='utf8'); count=s.count('data-item-card data-kind='); aliases=s.count('>Legacy Alias</span>'); expected=f'>{count-aliases} items</span>' if aliases else f'>{count} entries</span>'; assert expected in s,(path,count,aliases)
  urls=re.findall(r'<a class="item-card"[^>]*href="([^"]+)"',s); assert len(urls)==len(set(urls)),path
 search=json.loads((ROOT/'assets/search-index.json').read_text(encoding='utf8')); urls=[e['url'] for e in search]; assert len(urls)==len(set(urls))
 for r in DATA['recipes']:assert item_url(r,'') in urls
