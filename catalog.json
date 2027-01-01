@@ -67,7 +67,7 @@
           "Shared Fuel Efficiency Upgrades I–V extend each iron nugget to 5, 6, 8, 10 and 12 batches respectively.",
           "The Carbon Kiln itself qualifies Core to show both Speed and Fuel Efficiency I–V in the upgrade catalog, even without Upgraded Furnaces or Void Miner. Unrelated consumer-only upgrades remain conditional.",
           "Refined Carbon provides 9,600 fuel ticks (48 standard furnace smelts). Craft nine into a Refined Carbon Block for 86,400 ticks (432 standard furnace smelts), or craft the block back into nine Refined Carbon. These are base values before consumer-machine upgrades.",
-          "Core 1.2.0 is released. Botanical Paintings 1.3.1, Decorative Pots 1.3.2, Keepsake Totems 1.0.4, and Wild World 1.3.1 are public and accept Aztec's Core 1.1.0 or 1.2.0. Older exact Core 1.1.0-pinned builds of those mods do not accept Core 1.2.0.",
+          "Core 1.2.0 is released. Current public Botanical Paintings 1.3.2, Decorative Pots 1.3.3, Keepsake Totems 1.0.5, and Wild World 1.3.2 accept Aztec's Core 1.1.0 or later, below 2.0.0. Older exact Core 1.1.0-pinned builds of those mods do not accept Core 1.2.0.",
           "Forward migration and restart of existing Core-based saves were verified across all 26 supported Minecraft and loader profiles. Back up before updating and verify a copy of your own world first. Do not downgrade Core after placing a Carbon Kiln or storing Refined Carbon or a Refined Carbon Block: older Core versions do not recognize the new registry IDs. To return to the old version, restore your untouched pre-update backup instead of opening the upgraded world."
         ],
         "links": [
@@ -286,7 +286,7 @@
       "availability": "public",
       "count": 21,
       "target_scope": "21 public JARs cover Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1 on Fabric, Forge and NeoForge, sharing Fabric/Quilt files through 26.3 only. Quilt 26.4 and 26.4.1 are excluded.",
-      "core_requirement": "Foundation: no Core dependency. Match the file to your Minecraft version and loader. All eight new dependent versions are public.",
+      "core_requirement": "Foundation: no Core dependency. Match the file to your Minecraft version and loader. All current dependent releases are public. Most accept Aztec's Core 1.1.0 or later, below 2.0.0. Void Miner 1.1.0 needs Core 1.3.0 or later.",
       "public_targets": [
         {
           "minecraft": "26.1",
@@ -1189,12 +1189,12 @@
       {
         "id": "refined-carbon-fuel",
         "title": "Carbon Kiln And Refined Carbon Fuel",
-        "paragraph": "Core 1.2.0 now provides the Carbon Kiln, a separate workstation for turning coal or charcoal into Refined Carbon. The station belongs to Core rather than to Upgraded Furnaces. Upgraded Furnaces 1.0.2 is public, accepts Aztec's Core 1.1.0 or later below 2.0.0, and its changelog says it supports shared Refined Carbon fuel from Core 1.2.0.",
+        "paragraph": "Core 1.2.0 now provides the Carbon Kiln, a separate workstation for turning coal or charcoal into Refined Carbon. The station belongs to Core rather than to Upgraded Furnaces. Upgraded Furnaces 1.0.2 was released with a changelog saying it supports shared Refined Carbon fuel from Core 1.2.0. The current public Upgraded Furnaces is 1.0.3.",
         "bullets": [
           "Craft a Carbon Kiln using the matching Core release. Add coal or charcoal to its input slots and iron nuggets to its single charge slot, then collect the Refined Carbon from its output.",
           "Place Refined Carbon or a Refined Carbon Block into the upgraded furnace's normal fuel slot. Their base fuel values are 9,600 and 86,400 ticks respectively (48 and 432 standard furnace smelts).",
           "Your upgraded furnace's applicable speed and fuel-efficiency upgrades affect its actual smelting throughput and fuel usage. Kiln upgrades affect refining separately.",
-          "Core 1.2.0 is public. Use Upgraded Furnaces 1.0.2 with Core 1.1.0 or later, below 2.0.0. Older exact Core 1.1.0-pinned files cannot be mixed with Core 1.2.0.",
+          "Core 1.2.0 is public. The current public Upgraded Furnaces is 1.0.3. Older exact Core 1.1.0-pinned files cannot be mixed with Core 1.2.0.",
           "Back up your world before updating. Forward migration and restart passed qualification across all 26 supported Minecraft and loader profiles, but once you place a Carbon Kiln or store the new fuel, do not downgrade Core on that save. Older Core does not recognize these new IDs; restore your pre-update backup if you need to revert."
         ],
         "links": [
